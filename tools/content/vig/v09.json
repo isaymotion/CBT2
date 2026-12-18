@@ -1,0 +1,72 @@
+[
+ {
+  "id": "v9-1",
+  "case": "Alan",
+  "q": "Alan spent 45 minutes on hold and was then refused an exchange. He told himself he had to punish the agent and teach the company a lesson, and he swore at two staff. Which strategy targets his belief that lashing out is a good plan?",
+  "options": [
+   "Know your triggers",
+   "Question the utility of angry responses",
+   "Provide yourself with adequate time",
+   "Relax with deep relaxation"
+  ],
+  "answer": 1,
+  "why": "The book says anger justifies its own actions, and asks us to check whether lashing out really works. Knowing your triggers is useful for planning ahead but does not challenge the urge to punish.",
+  "page": 151
+ },
+ {
+  "id": "v9-2",
+  "case": "Rick",
+  "q": "Rick finds the basement lights on and thinks, 'The kids never turn them off.' He then recalls it has happened only twice this week and feels less annoyed, though he still wants more consistency. Which strategy did he use?",
+  "options": [
+   "Examine your thoughts",
+   "Talk yourself down",
+   "Remember your larger goal",
+   "Notice other states of physical discomfort"
+  ],
+  "answer": 0,
+  "why": "Rick checked the thought against the facts, which is the book's advice to look for thinking errors behind anger. Talking yourself down uses calming phrases and does not test whether the thought is accurate.",
+  "page": 149
+ },
+ {
+  "id": "v9-3",
+  "case": "Martin",
+  "q": "Martin has been kept awake by a neighbour's loud music four nights this week and said nothing. Tonight he pounds on the door and screams. Which strategy would have served him better earlier in the week?",
+  "options": [
+   "Breathe with your anger",
+   "Observe the anger",
+   "Assert your needs as the problem happens",
+   "Practise acceptance of how things are"
+  ],
+  "answer": 2,
+  "why": "The book says swallowed anger builds up and then bursts out, and that a violated need is better handled as it happens. Acceptance would ask him to let go of the problem rather than address it.",
+  "page": 153
+ },
+ {
+  "id": "v9-4",
+  "case": "Gene",
+  "q": "Gene notices that most evenings after dinner he is short with his family. By stepping out of autopilot he sees this pattern and plans ahead for that time of day. Which strategy did he use?",
+  "options": [
+   "Question your 'shoulds'",
+   "Practise acceptance of how things are",
+   "Notice other states of physical discomfort",
+   "Learn your patterns through mindful awareness"
+  ],
+  "answer": 3,
+  "why": "The book describes Gene using mindful awareness to see when he tends toward irritability, so he could prepare for those times. Looking at physical discomfort is about states such as hunger or pain, which the case does not mention.",
+  "page": 154
+ },
+ {
+  "id": "v9-5",
+  "case": "",
+  "q": "Mang Tonyo drives a jeepney. When a motorcycle cuts in front of him, he is sure the rider is 'just a reckless jerk' and fumes for the next hour. Which strategy best targets this thought?",
+  "options": [
+   "Remember the costs of excessive anger",
+   "Talk yourself down with calming phrases",
+   "Know your triggers",
+   "Question your explanations of others' behaviour"
+  ],
+  "answer": 3,
+  "why": "The book notes we blame others' mistakes on their character, and asks us to look for a kinder, more accurate explanation, such as an urgent reason. Talking yourself down calms the body but leaves the character judgement in place.",
+  "page": 151
+ }
+]

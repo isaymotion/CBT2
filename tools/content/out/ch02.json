@@ -1120,5 +1120,245 @@
    }
   ]
  },
- "extras": {}
+ "extras": {
+  "principles": [
+   {
+    "id": "specific",
+    "name": "Be specific",
+    "explain": "Word the goal so that you can tell when you have met it. Make it as objective and measurable as you can.",
+    "page": 20
+   },
+   {
+    "id": "gear",
+    "name": "Find the right gear",
+    "explain": "Pitch the goal between too hard, which discourages you, and too easy, which bores you. A stretch that takes steady work is the sweet spot.",
+    "page": 20
+   },
+   {
+    "id": "care",
+    "name": "Choose goals you care about",
+    "explain": "Be clear about your reason for the goal and how life will be better once you reach it. Make sure it is your own and not someone else's wish for you.",
+    "page": 20
+   },
+   {
+    "id": "realistic",
+    "name": "Be realistic",
+    "explain": "Do not try to change everything at once. Plan for what you can keep up over months, hold a standard while being kind to yourself, and be patient as recovery unfolds.",
+    "page": 21
+   },
+   {
+    "id": "control",
+    "name": "Keep it within your control",
+    "explain": "In relationships, set goals about what you will do, not about how the other person should change.",
+    "page": 23
+   }
+  ],
+  "checks": [
+   "Does this goal inspire me?",
+   "Could I tell clearly when I have met it?",
+   "Is it pitched at a fair level of difficulty, not too hard and not too easy?"
+  ],
+  "keepGoing": [
+   "Put your goals in writing so they stay in mind.",
+   "Keep the list where you will see it, and look it over several times in the next few days.",
+   "Share your goals with a supportive person, who can offer a view and help you stay answerable.",
+   "Add new goals to the list as you think of them."
+  ],
+  "lifeAreas": [
+   {
+    "id": "relationships",
+    "name": "Relationships",
+    "page": 22,
+    "note": "The book treats close relationships as the biggest influence on wellbeing. Start with a partner if you have one, then children, parents and friends.",
+    "prompts": [
+     "With your partner, what is good right now, and what is hard?",
+     "Does each of you get what you need from the other?",
+     "How do you handle conflict: do you dodge it at any price, or do arguments get out of hand?",
+     "Are you content with your intimacy, and do you have enough time together?",
+     "In each of your other close relationships, what would you like to change, especially in ways that are up to you?",
+     "Has anxiety, low mood or anger pulled you away from the people close to you?"
+    ]
+   },
+   {
+    "id": "faith",
+    "name": "Faith and meaning",
+    "page": 23,
+    "note": "Meaning tends to come from being connected to something larger than ourselves: family, a faith community, nature or a contemplative practice.",
+    "prompts": [
+     "What do you value above everything else?",
+     "Do your days line up with what you care about most?",
+     "Do you feel a need for a bigger purpose in your life?",
+     "Picture yourself ten years on: what would you hope your closest people say about you?"
+    ]
+   },
+   {
+    "id": "work",
+    "name": "Education and work",
+    "page": 24,
+    "note": "Work or study can meet needs for competence, autonomy and connection with others.",
+    "prompts": [
+     "Do you enjoy your work or studies, and do they give you a sense of purpose?",
+     "Is anxiety, low mood or another problem getting in the way of your work?",
+     "Is the level of challenge about right: neither boring nor overwhelming?"
+    ]
+   },
+   {
+    "id": "health",
+    "name": "Physical health",
+    "page": 24,
+    "note": "Body and mind affect each other. The book looks at general health, movement, substances, nutrition and sleep.",
+    "prompts": [
+     "General: how do you feel in your body these days, and is it getting better, worse or staying put? Are you managing a major illness, or is a medical visit overdue?",
+     "Movement: how often do you move your body in a week? Does low mood make you less active, and does inactivity drag your mood down?",
+     "Alcohol, tobacco or other drugs: what part do they play in your life? Do you reach for them when feelings are hard, and do you want to change how you use them?",
+     "Nutrition: how happy are you with your usual meals? Has anyone suggested a change, or is there one you keep putting off?",
+     "Sleep: how well do you sleep, and do late nights leave you relying on coffee to get through the day? Is there anything you would change?"
+    ]
+   },
+   {
+    "id": "home",
+    "name": "Responsibilities at home",
+    "page": 27,
+    "note": "",
+    "prompts": [
+     "Are any household tasks piling up?",
+     "Which home projects do you keep postponing?",
+     "Is something stopping you from keeping on top of them?"
+    ]
+   },
+   {
+    "id": "leisure",
+    "name": "Recreation and leisure",
+    "page": 27,
+    "note": "Rest and enjoyment are part of a good life, not an extra.",
+    "prompts": [
+     "How do you most enjoy spending your spare hours?",
+     "Is there any time left to unwind after work and chores?",
+     "Has low mood or worry pushed aside your favourite pastimes?"
+    ]
+   }
+  ],
+  "jeffGoals": {
+   "page": 28,
+   "goals": [
+    "Meet up with friends every week.",
+    "Sleep seven to eight hours each night.",
+    "Exercise four times a week, 30 minutes or more each time.",
+    "Find work he feels more excited about.",
+    "Return to woodworking on a regular basis."
+   ],
+   "note": "Some of his goals are more specific than others. The book allows a rough placeholder goal for now, to be sharpened later, so that nothing important is left off the list."
+  },
+  "problems": [
+   {
+    "id": "vague",
+    "name": "Too vague to measure",
+    "principle": "specific"
+   },
+   {
+    "id": "hard",
+    "name": "Too much to keep up",
+    "principle": "realistic"
+   },
+   {
+    "id": "easy",
+    "name": "Too easy to inspire",
+    "principle": "gear"
+   },
+   {
+    "id": "others",
+    "name": "Depends on someone else changing",
+    "principle": "control"
+   },
+   {
+    "id": "notmine",
+    "name": "Not really my own goal",
+    "principle": "care"
+   }
+  ],
+  "goalDrill": [
+   {
+    "id": "g1",
+    "area": "health",
+    "goal": "Be healthier.",
+    "problem": "vague",
+    "why": "There is no way to tell when this has been reached.",
+    "rewrite": "Walk for 30 minutes after duty on three set days each week."
+   },
+   {
+    "id": "g2",
+    "area": "relationships",
+    "goal": "Be a better son.",
+    "problem": "vague",
+    "why": "A wish, not yet a goal. It needs an action you can count.",
+    "rewrite": "Call my parents every Sunday evening and visit them once a month."
+   },
+   {
+    "id": "g3",
+    "area": "relationships",
+    "goal": "Spend more time with my children.",
+    "problem": "vague",
+    "why": "How much more, and doing what? An objective version shows when it is met.",
+    "rewrite": "Eat dinner with my children, phones away, on at least four evenings a week."
+   },
+   {
+    "id": "g4",
+    "area": "health",
+    "goal": "Exercise for an hour every single day starting tomorrow, with no days off.",
+    "problem": "hard",
+    "why": "It may last a few days, but it ignores what it takes to keep going week after week. Once a day is missed and the streak breaks, restarting gets harder.",
+    "rewrite": "Exercise for 30 minutes on three days a week, and add more once that is steady."
+   },
+   {
+    "id": "g5",
+    "area": "home",
+    "goal": "This month I will sleep eight hours every night, cook every meal, save half my pay and repaint the whole house.",
+    "problem": "hard",
+    "why": "Trying to change everything at once drains reserves that are already low and sets up a sense of failure.",
+    "rewrite": "This month, be in bed by 11 p.m. on work nights. Add the next goal once this one is steady."
+   },
+   {
+    "id": "g6",
+    "area": "work",
+    "context": "A resident who already reads every day sets this goal.",
+    "goal": "Read one page of my review book each week.",
+    "problem": "easy",
+    "why": "For this person the goal asks almost nothing, so it will not motivate. The book compares it to coasting in too low a gear.",
+    "rewrite": "Read one chapter of my review book each week and answer its practice questions."
+   },
+   {
+    "id": "g7",
+    "area": "leisure",
+    "context": "Someone who used to paint every weekend, and misses it, sets this goal.",
+    "goal": "Look at my paint box once this year.",
+    "problem": "easy",
+    "why": "It is far below what steady effort could reach, so it gives nothing to work towards.",
+    "rewrite": "Paint for one hour every Saturday morning."
+   },
+   {
+    "id": "g8",
+    "area": "relationships",
+    "goal": "My partner will stop criticising me.",
+    "problem": "others",
+    "why": "The outcome rests on what the partner does. A goal about your own action is within reach.",
+    "rewrite": "This week, tell my partner calmly what kind of feedback helps me."
+   },
+   {
+    "id": "g9",
+    "area": "work",
+    "goal": "My officemates will include me more.",
+    "problem": "others",
+    "why": "You cannot set a goal for other people's behaviour. You can set one for the step you will take.",
+    "rewrite": "Invite one colleague to lunch each week."
+   },
+   {
+    "id": "g10",
+    "area": "work",
+    "goal": "Enrol in a master's programme because my parents expect it, although I have no interest in it.",
+    "problem": "notmine",
+    "why": "A goal that means nothing to you is hard to keep working at. A goal should be yours, with a reason you can state.",
+    "rewrite": "Decide what I want from further study, then set a goal whose reason I can put in my own words."
+   }
+  ]
+ }
 }

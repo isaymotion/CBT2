@@ -1,0 +1,44 @@
+[
+ {
+  "id": "v11-1",
+  "case": "Zach",
+  "q": "Six months after a low point, Zach and his wife work out what helped him most: seeing friends, exercise and a kinder view of himself. He writes this down and draws how the parts support one another, with healthy thinking at the centre. Which strategy is this?",
+  "options": [
+   "Write down a plan of what helps",
+   "Plan ahead for setbacks",
+   "Practise gratitude each day",
+   "Choose a Think, Act, Be slogan"
+  ],
+  "answer": 0,
+  "why": "The book advises writing down the behaviours and mind-set that help, and showing how they reinforce each other. A slogan is only a short reminder and does not record what helped or how the parts connect.",
+  "page": 183
+ },
+ {
+  "id": "v11-2",
+  "case": "Zach",
+  "q": "As autumn days shorten, Zach knows he tends to exercise and see friends less in winter. He joins an indoor pool, books time with friends and tells his wife his plan so she can check in. Which strategy is he using?",
+  "options": [
+   "Serve others in small daily ways",
+   "Write down a plan of what helps",
+   "Plan ahead for setbacks with support from someone",
+   "Engage with the real world"
+  ],
+  "answer": 2,
+  "why": "Zach foresaw a risky season, made specific plans for it and shared them with someone who could support him, which is the book's advice for staying well. A written plan of what helps records what helps but does not by itself prepare for a known risk period.",
+  "page": 186
+ },
+ {
+  "id": "v11-3",
+  "case": "",
+  "q": "Rina has finished working through the book. When she gets upset, she cannot stop to read her notes. She wants a few words she can recall quickly to bring her tools to mind. Which strategy does the book suggest?",
+  "options": [
+   "Plan ahead for setbacks",
+   "Track sleep for two weeks",
+   "Write down a plan of what helps",
+   "Choose a short slogan such as Think, Act, Be"
+  ],
+  "answer": 3,
+  "why": "The book suggests a short, memorable phrase such as Think, Act, Be to recall the tools that helped. A written plan is useful too, but it is a record to read, not something to recall in a few words.",
+  "page": 185
+ }
+]

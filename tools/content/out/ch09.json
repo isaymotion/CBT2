@@ -1515,6 +1515,22 @@
    "Swallowed frustration that has built up over time",
    "Underlying conditions: depression, PTSD, GAD, OCD",
    "Habits of selective attention, biased thinking and rumination"
+  ],
+  "angerMeditation": {
+   "steps": [
+    "Start with a few moments of basic breath meditation (page 95). Feel the body and any sensations from toes to head.",
+    "Picture as vividly as you can the circumstances that made you angry, and open to the emotions they stir.",
+    "Notice where anger shows in the body, such as a tight jaw or a knot in the stomach. Breathe with these sensations, bring compassion, and make room for the emotion. Do not resist the feelings or criticise yourself for them.",
+    "Practise witnessing your experience, observing emotions without getting fully tangled in them. If being the observer is hard, that is fine. If you feel overwhelmed at any point, gently shift attention to the breath until anger's grip loosens.",
+    "Keep breathing with the sensations as long as you like, noticing how emotions change. When intensity eases, return to the breath before opening your eyes, and notice how you feel."
+   ],
+   "why": "The meditation trains a pause between feeling angry and reacting, which gives more choice in handling strong emotions.",
+   "page": 156
+  },
+  "costPrompts": [
+   "What has anger cost your peace of mind?",
+   "How has it affected your closest relationships?",
+   "How has it affected your work?"
   ]
  }
 }

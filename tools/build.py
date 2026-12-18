@@ -12,9 +12,11 @@ def must(s, a, b, n=1):
 chs = [json.load(open(f, encoding='utf-8')) for f in sorted(glob.glob(W + '/content/out/ch*.json'))]
 chs.sort(key=lambda c: c['n'])
 chapters, cards, quiz, gloss, tech, tl = [], [], [], [], [], {}
-seen_terms = set()
+seen_terms = set(); nvig = 0
 for c in chs:
     n = c['n']
+    vf = W + '/content/vig/v%02d.json' % n   # case vignettes are kept in their own files
+    if os.path.exists(vf): c['extras']['vignettes'] = json.load(open(vf, encoding='utf-8')); nvig += len(c['extras']['vignettes'])
     chapters.append({k: c[k] for k in ('n', 'title', 'short', 'pages', 'strapline', 'objectives', 'sections', 'highYield', 'cases', 'homework', 'extras')})
     for i, x in enumerate(c['cards']): cards.append({'id': 'c%d-%d' % (n, i + 1), 'ch': n, 'q': x['q'], 'a': x['a'], 'page': x['page']})
     for i, x in enumerate(c['quiz']): quiz.append({'id': 'q%d-%d' % (n, i + 1), 'ch': n, 'q': x['q'], 'options': x['options'], 'answer': x['answer'], 'why': x['why'], 'page': x['page']})
@@ -42,12 +44,19 @@ nav = """    { label: 'Chapters', href: '#/chapters', icon: 'book', group: 'Stud
     { label: 'High-yield', href: '#/highyield', icon: 'star', group: 'Study' },
     { label: 'Glossary', href: '#/glossary', icon: 'abc', group: 'Study' },
     { label: 'Strategy finder', href: '#/finder', icon: 'compass', group: 'Practise' },
+    { label: 'Case vignettes', href: '#/vignettes', icon: 'users', group: 'Practise' },
     { label: 'Thinking error drill', href: '#/errors', icon: 'alert', group: 'Practise' },
-    { label: 'Thought record trainer', href: '#/record', icon: 'note', group: 'Practise' },
-    { label: 'Downward arrow and core beliefs', href: '#/arrow', icon: 'arrowdown', group: 'Practise' },
-    { label: 'Activation planner', href: '#/activate', icon: 'sun', group: 'Practise' },
-    { label: 'Exposure ladder', href: '#/ladder', icon: 'ladder', group: 'Practise' },
     { label: 'Homework checklist', href: '#/homework', icon: 'check', group: 'Practise' },
+    { label: 'Goal-setting workshop', href: '#/goals', icon: 'target', group: 'Tools by chapter' },
+    { label: 'Activation planner', href: '#/activate', icon: 'sun', group: 'Tools by chapter' },
+    { label: 'Thought record trainer', href: '#/record', icon: 'note', group: 'Tools by chapter' },
+    { label: 'Downward arrow and core beliefs', href: '#/arrow', icon: 'arrowdown', group: 'Tools by chapter' },
+    { label: 'Mindfulness practice', href: '#/practice', icon: 'clock', group: 'Tools by chapter' },
+    { label: 'Stay on task', href: '#/ontask', icon: 'list', group: 'Tools by chapter' },
+    { label: 'Exposure ladder', href: '#/ladder', icon: 'ladder', group: 'Tools by chapter' },
+    { label: 'Anger toolkit', href: '#/anger', icon: 'flame', group: 'Tools by chapter' },
+    { label: 'Self-care and gratitude', href: '#/selfcare', icon: 'heart', group: 'Tools by chapter' },
+    { label: 'My staying-well plan', href: '#/plan', icon: 'shield', group: 'Tools by chapter' },
     { label: 'Tagalog', href: '#/tagalog', icon: 'chat', group: 'Teach' },
 """
 a = must(a, "    { label: 'Example screen', href: '#/example', icon: 'star', group: 'Screens' },\n", nav)
@@ -102,7 +111,7 @@ about_extra = ("'<h2>About the content</h2><div class=\"card\"><ul class=\"prose
  "        '<li>Every chapter guide, card and question is paraphrased from <em>Cognitive Behavioral Therapy Made Simple</em> (Seth J. Gillihan, 2018) and carries the book page so you can read the original.</li>' +\n"
  "        '<li>Practice sheets (thought records, chains, planners, ladders) stay on this device and are included in your backup. Do not enter patient names or identifying details.</li>' +\n"
  "        '<li>The Tagalog text is a draft pending Dr. Navarro’s review.</li>' +\n"
- "        '<li>Coming in 1.1: goal-setting workshop, anger and procrastination toolkits, guided practice timers, case vignettes, self-care review and gratitude log, and a staying-well plan.</li></ul></div>' +\n"
+ "        '<li>The guided timers and worksheets are for learning the exercises yourself before you teach them. They are not a treatment programme.</li></ul></div>' +\n"
  "      '<h2>Urgent help</h2><div class=\"callout callout--caution\"><p class=\"callout__title\">This app is a study aid, not treatment</p>The book advises seeking professional help for severe symptoms or thoughts of self-harm. In the Philippines: NCMH Crisis Hotline 1553 (landline), 0917-899-8727 or 0919-057-1553, open 24 hours; emergency 911; or go to the nearest emergency room.</div>' +\n"
  "      '<h2>' + esc(t('about.tips')) + '</h2>")
 a = rd(R + '/js/app.js')
@@ -114,6 +123,20 @@ wr(R + '/data/changelog.js', """/* What's new. Newest entry FIRST. version = sem
    Optional per item: href (an in-app '#/...' link) shown as "Open". Add an entry for every release,
    then bump APP_META.version, VERSION in sw.js, and "Latest version" in the footer / README. */
 window.APP_CHANGELOG = [
+  {
+    version: '1.1.0',
+    date: '2026-12-18',
+    title: 'Ten new practice tools',
+    items: [
+      { type: 'feature', text: 'Goal-setting workshop (Chapter 2): what makes a goal work, questions for six life areas, a “fix the goal” drill and a sheet for your own goals.', href: '#/goals' },
+      { type: 'feature', text: 'Mindfulness practice: guided timers for breath meditation, mindful walking and other everyday practices, the anger meditation and progressive muscle relaxation, plus a myth drill.', href: '#/practice' },
+      { type: 'feature', text: 'Stay on task (Chapter 7): drivers of procrastination, replies to permission-giving thoughts, a to-do list with priority and due date, and a 25-minute focus timer.', href: '#/ontask' },
+      { type: 'feature', text: 'Anger toolkit (Chapter 9): the anger model, “should” rewrites, calming phrases, your triggers, and an anger diagram with a plan in advance.', href: '#/anger' },
+      { type: 'feature', text: 'Case vignettes: %d short cases across all chapters. Choose the strategy that fits best.', href: '#/vignettes' },
+      { type: 'feature', text: 'Self-care review, sleep guidelines, stress plan and gratitude log (Chapter 10), and a printable staying-well plan (Conclusion).', href: '#/selfcare' },
+      { type: 'update', text: 'The menu now groups the worksheets and timers under “Tools by chapter”, and each chapter page links to its own tools.' }
+    ]
+  },
   {
     version: '1.0.1',
     date: '2026-12-18',
@@ -136,6 +159,6 @@ window.APP_CHANGELOG = [
     ]
   }
 ];
-""")
+""" % nvig)
 
-print('built: %d chapters, %d cards, %d quiz, %d glossary, %d strategies' % (len(chapters), len(cards), len(quiz), len(gloss), len(tech)))
+print('built: %d chapters, %d cards, %d quiz, %d glossary, %d strategies, %d vignettes' % (len(chapters), len(cards), len(quiz), len(gloss), len(tech), nvig))

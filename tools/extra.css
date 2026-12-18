@@ -205,3 +205,16 @@ a.filter[aria-pressed="true"]{background:var(--ink);color:var(--paper);border-co
 .tl2 .card__k .badge{margin-left:6px;vertical-align:1px}
 .lead{margin:0 0 14px}
 @media print{.no-print,.actions,.crumb,.site-foot,.filters{display:none !important}.card{border:0;padding:0}textarea.field,input.field{border:0;border-bottom:1px solid #999;border-radius:0}}
+
+/* ----- release 1.1: guided practice player ----- */
+.player{background:var(--surface);border:1px solid var(--rule);border-top:6px solid var(--accent);border-radius:var(--r-lg);padding:clamp(18px,3.5vw,30px);margin-bottom:18px;text-align:center}
+.player .tally{text-align:left}
+.player__k{font:800 .78rem/1.2 var(--sans);text-transform:uppercase;letter-spacing:.08em;color:var(--ink-3);margin:6px 0 10px}
+.player__t{font:400 clamp(1.15rem,2.6vw,1.45rem)/1.5 var(--serif);margin:0 auto 14px;max-width:34ch;min-height:4.5em;display:flex;align-items:center;justify-content:center}
+.player__clock{font:700 clamp(2.6rem,9vw,3.8rem)/1 var(--sans);font-variant-numeric:tabular-nums;letter-spacing:-.02em;margin:0 0 16px;color:var(--ink)}
+.player .actions{justify-content:center;margin-bottom:0}
+.iv summary .pg,.iv summary .badge{margin-left:auto}
+.iv .skills{margin-bottom:12px}
+.iv .card__k{margin:10px 0 6px}
+textarea.field{overflow:hidden;resize:none}
+@media print{.player,details.iv:not([open]){display:none}.skill__b{border-color:#999}}

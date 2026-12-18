@@ -1,0 +1,72 @@
+[
+ {
+  "id": "v6-1",
+  "case": "Matt",
+  "q": "Matt grew more irritated each night as his baby kept waking. On the next night, he took a breath and reminded himself that this was simply how things were at that moment. He then noticed the tender reality of the moment, and he kept the agreed bedtime routine. Which strategy did he use?",
+  "options": [
+   "Sitting meditation on the breath",
+   "Accept the moment",
+   "Mindful walking with curiosity",
+   "Notice where the mind is"
+  ],
+  "answer": 1,
+  "why": "Replacing resisting thoughts with a plain acknowledgement, while holding preferences lightly and keeping the sensible plan, is the book's acceptance practice. Noticing where the mind is would only name that it is resisting, not change the response.",
+  "page": 89
+ },
+ {
+  "id": "v6-2",
+  "case": "The author (walk home)",
+  "q": "The author was walking home from the train when he found himself picturing his child gravely ill, and he felt anxious. He had not planned a mindfulness exercise. Which strategy did he use at the moment he caught himself?",
+  "options": [
+   "Mindful yoga or tai chi",
+   "Mindfulness in behavioural activation",
+   "Accept the moment",
+   "Come back to the present moment"
+  ],
+  "answer": 3,
+  "why": "He noticed his mind had gone into an imagined future, then returned to what was real, such as the light, the birds and his healthy children. Accepting the moment applies to a frustrating situation, not to a drifting mind.",
+  "page": 88
+ },
+ {
+  "id": "v6-3",
+  "case": "The author (difficult supervisor)",
+  "q": "The author spent months trying to make sense of an unreasonable supervisor. He then accepted that she was simply a difficult person. He stopped being surprised, and it became clear he should look for work elsewhere. Which strategy freed him?",
+  "options": [
+   "Accept the moment instead of fighting reality",
+   "Mindful daily activity with six principles",
+   "Sitting meditation on the breath",
+   "Mindful walking with curiosity"
+  ],
+  "answer": 0,
+  "why": "Stopping the fight against how things are relieves stress and lets us respond sensibly, and for him that meant finding another job. The book says this is acceptance, not apathy.",
+  "page": 90
+ },
+ {
+  "id": "v6-4",
+  "case": "Ben",
+  "q": "Ben has cycled for ten years and never failed a climb. Even so, he spends half of each ride dreading the hills. On his next ride he gave full, curious attention to each part of the ride and treated worried thoughts as just thoughts. Which strategy was this?",
+  "options": [
+   "Sitting meditation on the breath",
+   "Other meditations such as body scan",
+   "Mindful daily activity using six principles",
+   "Mindful yoga or tai chi"
+  ],
+  "answer": 2,
+  "why": "Ben brought open, interested attention to an ordinary activity and let thoughts come and go, which reduced his dread. Sitting meditation is a formal practice done on a set focus, not during a ride.",
+  "page": 96
+ },
+ {
+  "id": "v6-5",
+  "case": "",
+  "q": "Aileen, a ward nurse, wants a short formal mindfulness practice. She plans to sit in a quiet room for five minutes each morning with her phone away. She worries that she is bad at it because her mind wanders. Which strategy should she follow?",
+  "options": [
+   "Mindful walking on the ward",
+   "Mindful daily activity while eating",
+   "Mindful yoga or tai chi",
+   "Sitting meditation on the breath"
+  ],
+  "answer": 3,
+  "why": "The book's starter plan for sitting meditation is five minutes of following the breath and returning each time the mind wanders, without self-criticism. Wandering is part of the practice, not a sign of failure.",
+  "page": 95
+ }
+]

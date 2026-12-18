@@ -1,0 +1,72 @@
+[
+ {
+  "id": "v10-1",
+  "case": "John",
+  "q": "John skips lunch, lives on vending-machine snacks and caffeine, skips the gym, and then criticises himself each morning. He is effectively giving himself bad instructions. Which strategy does the chapter offer for changing this?",
+  "options": [
+   "Stress awareness check",
+   "Practise gratitude each day",
+   "Coach yourself like someone you love",
+   "Serve others in small daily ways"
+  ],
+  "answer": 2,
+  "why": "The book says John is acting as his own coach and asks whether a caring coach would direct him this way. The chapter's answer is to plan your life as you would for someone you love. A stress awareness check would help him notice tension but does not change the instructions he gives himself.",
+  "page": 160
+ },
+ {
+  "id": "v10-2",
+  "case": "",
+  "q": "Nurse Dado lies awake for hours in bed, so he sleeps in on his days off and naps in the afternoon. At night he dreads another bad sleep. Which strategy fits best?",
+  "options": [
+   "Follow CBT-I sleep guidelines, such as fixed wake time",
+   "Track sleep for two weeks to find his need",
+   "Plan to eat for mental health",
+   "Make a stress-management plan"
+  ],
+  "answer": 0,
+  "why": "The book says sleeping in and napping often make poor sleep worse, and CBT-I guidelines address these habits and the worry about sleep. Tracking sleep helps find how much sleep is needed, but his problem is the habits that keep him awake.",
+  "page": 163
+ },
+ {
+  "id": "v10-3",
+  "case": "",
+  "q": "Mark scrolls social media in bed and during meals. He often feels worse about his own life after seeing others' posts, and he sleeps badly. Which strategy does the book suggest?",
+  "options": [
+   "Progressive muscle relaxation with a cue word",
+   "Spend time in nature",
+   "Practise gratitude each day",
+   "Engage with the real world by setting limits on screens"
+  ],
+  "answer": 3,
+  "why": "The book links heavy phone and social media use to lower happiness, comparison and worse sleep, and suggests limits such as technology-free mealtimes. Gratitude may lift mood, but it does not reduce the screen use itself.",
+  "page": 173
+ },
+ {
+  "id": "v10-4",
+  "case": "",
+  "q": "Teacher Rowena often feels her shoulders tighten in heavy traffic. She wants to learn to relax quickly on cue whenever tension rises. Which strategy fits best?",
+  "options": [
+   "Coach yourself like someone you love",
+   "Progressive muscle relaxation with a cue word on exhaling",
+   "Serve others in small daily ways",
+   "Engage with the real world"
+  ],
+  "answer": 1,
+  "why": "The book teaches tensing and releasing muscle groups, then pairing the relaxed state with a word on each exhale so the body can relax on cue. Coaching yourself kindly is helpful, but it does not train a quick physical release.",
+  "page": 170
+ },
+ {
+  "id": "v10-5",
+  "case": "",
+  "q": "Lito has been low and has not exercised for months. He says gyms bore him. Which strategy does the book recommend to get him moving?",
+  "options": [
+   "CBT-I sleep guidelines",
+   "Stress awareness check",
+   "Practise gratitude each day",
+   "Find enjoyable movement and schedule it"
+  ],
+  "answer": 3,
+  "why": "The book says to use the behavioural activation steps, find activities you enjoy even if they are not called exercise, and schedule them, starting gradually. A stress awareness check builds noticing but does not get him moving.",
+  "page": 167
+ }
+]

@@ -1,0 +1,20 @@
+[
+ {"id":"v1-1","case":"",
+  "q":"Marites, a bank teller in Quezon City, had a panic attack on a bridge and now takes long detours to avoid every bridge. Her fear of the next attack is growing. Which strategy does chapter 1 point to as a powerful tool for her?",
+  "options":["Rearrange her routine to reduce anger","Face fears step by step (exposure)","Get more active to lift low mood","Notice worry and question beliefs about it"],
+  "answer":1,
+  "why":"The book says repeated, gradual practice in feared situations makes them less scary, and avoiding bridges only keeps the fear going. Noticing worry fits constant \"what if\" thinking, not a clear avoided place.",
+  "page":12},
+ {"id":"v1-2","case":"",
+  "q":"Ramon commutes by jeepney and arrives at work furious every morning because he leaves late and gets stuck in traffic. He does not blame the other drivers; the late start is the real problem. He wants a practical change that stops the day starting in a rush. Which strategy fits best?",
+  "options":["Catch and test automatic thoughts","Calm the body with muscle relaxation","Face fears step by step (exposure)","Rearrange life to reduce anger and stress"],
+  "answer":3,
+  "why":"Chapter 1 suggests structuring life to reduce anger, for example leaving earlier so you feel less stressed and impatient on the road. Testing thoughts is the nearest option, but his thoughts are not the problem here.",
+  "page":15},
+ {"id":"v1-3","case":"",
+  "q":"Lorna, a ward nurse, has felt low for weeks. She has stopped going to her choir practice and her weekend walks with friends, and she feels worse each week. She wants to start with one technique this week. Which one does chapter 1 suggest?",
+  "options":["Get more active by re-engaging with life","Notice worry and question beliefs about it","Face fears step by step (exposure)","Calm the body with breathing and relaxation"],
+  "answer":0,
+  "why":"The book describes depression as a spiral of pulling back from activities, and says getting more active lifts mood and self-view. It also suggests starting there for a first week. Relaxation targets tension, which is not her main problem.",
+  "page":11}
+]

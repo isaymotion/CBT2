@@ -1,6 +1,6 @@
 import asyncio, sys, subprocess, time, json
 from playwright.async_api import async_playwright
-ROUTES = ['#/', '#/chapters', '#/chapter/1', '#/chapter/4', '#/chapter/8', '#/review', '#/review/4', '#/quiz', '#/quiz/4', '#/highyield', '#/glossary', '#/finder', '#/errors', '#/errors/drill', '#/record', '#/arrow', '#/activate', '#/activate/plan', '#/activate/log', '#/ladder', '#/ladder/safety', '#/ladder/types', '#/homework', '#/tagalog', '#/tagalog/4', '#/about', '#/whats-new', '#/search/anxiety']
+ROUTES = ['#/', '#/chapters', '#/chapter/1', '#/chapter/4', '#/chapter/8', '#/review', '#/review/4', '#/quiz', '#/quiz/4', '#/highyield', '#/glossary', '#/finder', '#/errors', '#/errors/drill', '#/record', '#/arrow', '#/activate', '#/activate/plan', '#/activate/log', '#/ladder', '#/ladder/safety', '#/ladder/types', '#/homework', '#/tagalog', '#/tagalog/4', '#/chapter/2', '#/chapter/10', '#/goals', '#/goals/drill', '#/goals/mine', '#/practice', '#/practice/sitting-meditation', '#/practice/pmr', '#/practice/anger-meditation', '#/practice/mindful-walking', '#/practice/myths', '#/ontask', '#/ontask/list', '#/ontask/focus', '#/anger', '#/anger/shoulds', '#/anger/mine', '#/vignettes', '#/vignettes/all', '#/vignettes/9', '#/selfcare', '#/selfcare/sleep', '#/selfcare/gratitude', '#/plan', '#/about', '#/whats-new', '#/search/anxiety']
 async def main():
     srv = subprocess.Popen([sys.executable, '-m', 'http.server', '8765', '--directory', '/home/claude/cbt2'], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
     time.sleep(1)

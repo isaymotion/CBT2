@@ -1,0 +1,72 @@
+[
+ {
+  "id": "v8-1",
+  "case": "Joe",
+  "q": "Joe thought it would be terrible if listeners saw he was nervous during a talk. He then accepted that they might notice his shaky voice, but recalled that other nervous speakers had not lowered his opinion of them. Which strategy did Joe use?",
+  "options": [
+   "Reassess the likelihood of danger",
+   "Let go of safety behaviours",
+   "Reassess the severity of threat",
+   "Embrace life's built-in uncertainty"
+  ],
+  "answer": 2,
+  "why": "Joe did not argue that people would miss his nerves. He judged that being noticed would not be a big deal, which is about how bad the outcome is. Reassessing likelihood would ask how probable the outcome is.",
+  "page": 132
+ },
+ {
+  "id": "v8-2",
+  "case": "Lily",
+  "q": "Lily believed colleagues would ignore or criticise her if she spoke in meetings. She wrote down what she expected, spoke up, and afterwards wrote down what really happened beside her prediction. Which strategy is this?",
+  "options": [
+   "Test your predictions",
+   "Reassess the likelihood of danger with evidence",
+   "Why worry? Question the value of worry",
+   "Embrace life's built-in uncertainty"
+  ],
+  "answer": 0,
+  "why": "The book describes writing a specific forecast, trying it out, and recording the real outcome so that evidence against the fear is remembered. Reassessing likelihood weighs evidence on paper but does not set up a real-life experiment.",
+  "page": 133
+ },
+ {
+  "id": "v8-3",
+  "case": "Jason",
+  "q": "Jason is afraid of driving. He lists driving tasks, rates how distressing each feels from 0 to 10, and orders them from sitting in a parked car to driving the expressway alone. Which strategy is he using?",
+  "options": [
+   "Train the breath",
+   "Let go of safety behaviours",
+   "Reassess the likelihood of danger",
+   "Build and climb an exposure hierarchy"
+  ],
+  "answer": 3,
+  "why": "Jason lists feared situations, rates them and arranges them so he can work upward step by step, which is the book's exposure plan. Training the breath may help along the way but is not this ladder of steps.",
+  "page": 139
+ },
+ {
+  "id": "v8-4",
+  "case": "",
+  "q": "Nurse Paolo fears going blank when he gives a case report, so he reads every word from his printed script and never looks at the audience. His report sounds stiff. Which strategy does the book recommend?",
+  "options": [
+   "Remember that anxiety is not dangerous",
+   "Let go of safety behaviours and test his prediction",
+   "Accept that what you are afraid of could happen",
+   "Focus on the present using the senses"
+  ],
+  "answer": 1,
+  "why": "Reading a full script is a safety behaviour. The book says it keeps the fear alive and can harm performance, and that dropping it while testing the prediction shows whether it was needed. Accepting the feared outcome is useful, but it does not deal with the script.",
+  "page": 134
+ },
+ {
+  "id": "v8-5",
+  "case": "",
+  "q": "At a barangay fiesta, Lucia meets new people but spends the whole time listening to her own heartbeat and wondering how she looks. Her anxiety climbs. Which strategy fits best?",
+  "options": [
+   "Why worry? Question the value of worry",
+   "Build and climb an exposure hierarchy",
+   "Direct your attention outward to what is around her",
+   "Reassess the severity of threat"
+  ],
+  "answer": 2,
+  "why": "The book says social anxiety pulls attention onto ourselves, and that turning it outward, for example noticing what people nearby are doing, breaks that self-focus. A hierarchy plans graded practice but does not shift her attention in the moment.",
+  "page": 136
+ }
+]

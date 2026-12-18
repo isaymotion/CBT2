@@ -1,0 +1,44 @@
+[
+ {
+  "id": "v2-1",
+  "case": "Jeff",
+  "q": "Jeff, recovering from depression after a long illness, pictured what the people closest to him would say about him in ten years. He wanted them to mention his love for them and his zest for life. Which strategy was he using to shape his meaning goals?",
+  "options": [
+   "Strengths inventory before setting goals",
+   "Life domain review across six areas",
+   "Picture loved ones describing you in ten years",
+   "Write, display and share your goals"
+  ],
+  "answer": 2,
+  "why": "Imagining how those who know you best would describe you in ten years is the book's exercise for shaping goals about faith and meaning, and Jeff used it. A domain review asks what is going well in each area, not how others would describe you.",
+  "page": 23
+ },
+ {
+  "id": "v2-2",
+  "case": "",
+  "q": "Grace, a teacher in Cavite, writes the goal \"My husband should be more loving.\" She cannot make him change, and the goal leaves her feeling stuck. How should she rewrite it?",
+  "options": [
+   "Frame the goal around what she controls",
+   "Find the right gear of difficulty",
+   "List her strengths before setting any goal",
+   "Imagine how he will describe her in ten years"
+  ],
+  "answer": 0,
+  "why": "The book says goals about what others do are less in our control than goals about our own actions, such as communicating our needs. A strengths list is useful but does not fix a goal that depends on someone else.",
+  "page": 23
+ },
+ {
+  "id": "v2-3",
+  "case": "",
+  "q": "Paolo, a medical clerk, sets the goal \"be a better student.\" After two weeks he cannot tell whether he has met it. Which strategy from chapter 2 fixes this problem most directly?",
+  "options": [
+   "Set realistic, sustainable goals with self-compassion",
+   "Check that the goal is really his own",
+   "Find the right level of challenge",
+   "Make the goal specific and measurable"
+  ],
+  "answer": 3,
+  "why": "The book advises making goals specific and objective so you can tell when you have reached them, like reading a set number of books to a child instead of being more involved. Realistic pacing is useful, but it does not solve the vagueness.",
+  "page": 20
+ }
+]

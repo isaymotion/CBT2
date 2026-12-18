@@ -1,0 +1,72 @@
+[
+ {
+  "id": "v7-1",
+  "case": "Alec",
+  "q": "Alec has a paper due tomorrow and keeps watching pet videos. He finally drafts an outline of the paper. Which strategy would best keep his motivation going as he writes each section?",
+  "options": [
+   "Use a calendar to protect time",
+   "Track your progress by crossing off sections",
+   "Work next to others who are working",
+   "Use shorter, uninterrupted Pomodoro sessions"
+  ],
+  "answer": 1,
+  "why": "The book says Alec could have outlined the paper and crossed off each section, so that seeing his progress rewards him. A calendar helps plan the start, but it does not give the reward of visible progress.",
+  "page": 114
+ },
+ {
+  "id": "v7-2",
+  "case": "",
+  "q": "Marites, a ward nurse, must write a hard e-mail to her head nurse about a schedule change. She keeps putting it off because she does not know what to say. Which strategy fits best?",
+  "options": [
+   "Decide to start, and work out the wording as you go",
+   "Use external reminders such as an alarm",
+   "Create a distraction-free zone",
+   "Give yourself small rewards"
+  ],
+  "answer": 0,
+  "why": "The book says not knowing how to do something often causes delay, and figuring it out is part of the task, so she should commit to starting. Reminders only prompt her to begin and do not deal with the 'what do I say' problem.",
+  "page": 109
+ },
+ {
+  "id": "v7-3",
+  "case": "",
+  "q": "Mang Rey runs a sari-sari store. He keeps saying he will count his stock 'later, when I feel like it'. Days pass and the feeling never comes. Which strategy answers this thought best?",
+  "options": [
+   "Work next to others who are working",
+   "Use external reminders",
+   "Commit to starting a task imperfectly",
+   "Acknowledge you probably won't feel like doing it later, either"
+  ],
+  "answer": 3,
+  "why": "The book says we usually will not want to do a task later any more than now, so there is no magic moment to wait for. Working beside others adds pressure, but it does not correct the belief that makes him wait.",
+  "page": 109
+ },
+ {
+  "id": "v7-4",
+  "case": "",
+  "q": "Joan is reviewing for her board exam and must write a short reflection paper. She rewrites the first sentence again and again because it has to be perfect, and so writes nothing. Which strategy fits best?",
+  "options": [
+   "Create a distraction-free zone",
+   "Use a calendar",
+   "Commit to starting a task imperfectly",
+   "Finish a task, even if it's hard"
+  ],
+  "answer": 2,
+  "why": "The book links procrastination to perfectionism and says the answer is to embrace imperfection, for example by planning an imperfect opening paragraph. A calendar sets a time but does not loosen her standard.",
+  "page": 113
+ },
+ {
+  "id": "v7-5",
+  "case": "",
+  "q": "Grace has 10 minutes before her shift starts and needs to review a handover note. She is tempted to open social media 'just for a quick look', which usually turns into half an hour. Which strategy is best here?",
+  "options": [
+   "Return to your intended focus",
+   "Do not start internet use when time is short",
+   "Use a calendar",
+   "Track your progress"
+  ],
+  "answer": 1,
+  "why": "The book advises that when time is short it is better not to start online at all, because stopping is harder than not starting. Returning to focus is for after the mind has already drifted, which has not happened yet.",
+  "page": 116
+ }
+]

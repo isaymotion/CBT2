@@ -1438,6 +1438,93 @@
    "Decreased reactivity, with a pause to choose a response that fits our goals and values",
    "Makes us safer and less distracted in activities like driving",
    "Has been found to change the brain"
-  ]
+  ],
+  "mythDrill": [
+   {
+    "id": "m1",
+    "statement": "Mindfulness is basically a religious or cult practice.",
+    "isTrue": false,
+    "why": "It features in some religious traditions, but simply being present in our lives belongs to no faith and can be practised without any religious, mystical or New Age commitment. It does not conflict with religion either, and can help us live out our own beliefs and values more fully."
+   },
+   {
+    "id": "m2",
+    "statement": "Mindfulness can be practised without any religious commitment.",
+    "isTrue": true,
+    "why": "It features in some religious traditions, but simply being present in our lives belongs to no faith and can be practised without any religious, mystical or New Age commitment. It does not conflict with religion either, and can help us live out our own beliefs and values more fully."
+   },
+   {
+    "id": "m3",
+    "statement": "Mindfulness has no scientific backing.",
+    "isTrue": false,
+    "why": "Many careful studies, with more every year, show benefits for conditions such as anxiety and depression, and it has even been linked to changes in the brain."
+   },
+   {
+    "id": "m4",
+    "statement": "Careful studies have found mindfulness helpful for conditions such as anxiety and depression.",
+    "isTrue": true,
+    "why": "Many careful studies, with more every year, show benefits for conditions such as anxiety and depression, and it has even been linked to changes in the brain."
+   },
+   {
+    "id": "m5",
+    "statement": "Being mindful means living mostly inside your own head.",
+    "isTrue": false,
+    "why": "It means making contact with basic experience and dropping the stories we build around it, staying aware and open to whatever we find."
+   },
+   {
+    "id": "m6",
+    "statement": "Mindfulness means connecting with direct experience and loosening the stories we add to it.",
+    "isTrue": true,
+    "why": "It means making contact with basic experience and dropping the stories we build around it, staying aware and open to whatever we find."
+   },
+   {
+    "id": "m7",
+    "statement": "Mindfulness means giving up efforts to make the world better.",
+    "isTrue": false,
+    "why": "In mindfulness, acceptance means not denying reality and seeing things as they are. That can spark change, such as acting against poverty in our community."
+   },
+   {
+    "id": "m8",
+    "statement": "Accepting reality as it is can be the starting point for changing it.",
+    "isTrue": true,
+    "why": "In mindfulness, acceptance means not denying reality and seeing things as they are. That can spark change, such as acting against poverty in our community."
+   },
+   {
+    "id": "m9",
+    "statement": "Mindfulness is a sign of weakness.",
+    "isTrue": false,
+    "why": "Letting go is difficult. Giving up habits of brooding over the past and dreading the future takes effort and determination; mindfulness steers our strength where it helps."
+   },
+   {
+    "id": "m10",
+    "statement": "Letting go of brooding about the past and dreading the future takes effort and determination.",
+    "isTrue": true,
+    "why": "Letting go is difficult. Giving up habits of brooding over the past and dreading the future takes effort and determination; mindfulness steers our strength where it helps."
+   },
+   {
+    "id": "m11",
+    "statement": "A mindful person should not set goals.",
+    "isTrue": false,
+    "why": "Planning and goal-setting are compatible with mindfulness; accepting reality can prompt action, and we can be present while planning."
+   },
+   {
+    "id": "m12",
+    "statement": "You can plan and set goals while staying present.",
+    "isTrue": true,
+    "why": "Planning and goal-setting are compatible with mindfulness; accepting reality can prompt action, and we can be present while planning."
+   },
+   {
+    "id": "m13",
+    "statement": "Mindfulness and meditation are the same thing.",
+    "isTrue": false,
+    "why": "Meditation is one common way, but countless activities offer practice. Formal practice gives concentrated training that carries into daily life and leads to more spontaneous mindful moments."
+   },
+   {
+    "id": "m14",
+    "statement": "Everyday activities, not only meditation, can be mindfulness practice.",
+    "isTrue": true,
+    "why": "Meditation is one common way, but countless activities offer practice. Formal practice gives concentrated training that carries into daily life and leads to more spontaneous mindful moments."
+   }
+  ],
+  "mythPage": 97
  }
 }
