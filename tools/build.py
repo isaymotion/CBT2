@@ -1,6 +1,6 @@
 """Assemble CBT Made Simple from the pristine shell (work/base), study.js, extra CSS and the chapter JSON."""
 import json, os, re, sys, glob
-W = '/home/claude/work'; R = '/home/claude/cbt2'
+W = os.environ.get('CMS_WORK') or os.path.dirname(os.path.abspath(__file__)); R = os.environ.get('CMS_REPO', '/home/claude/cbt2')
 rd = lambda p: open(p, encoding='utf-8').read()
 def wr(p, s):
     os.makedirs(os.path.dirname(p), exist_ok=True); open(p, 'w', encoding='utf-8').write(s)
@@ -114,6 +114,14 @@ wr(R + '/data/changelog.js', """/* What's new. Newest entry FIRST. version = sem
    Optional per item: href (an in-app '#/...' link) shown as "Open". Add an entry for every release,
    then bump APP_META.version, VERSION in sw.js, and "Latest version" in the footer / README. */
 window.APP_CHANGELOG = [
+  {
+    version: '1.0.1',
+    date: '2026-12-18',
+    title: 'New app icon',
+    items: [
+      { type: 'update', text: 'New app icon. If you installed the app before, remove it from your home screen and add it again to see the new icon.' }
+    ]
+  },
   {
     version: '1.0.0',
     date: '2026-12-18',
