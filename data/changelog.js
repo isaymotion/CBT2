@@ -1,0 +1,19 @@
+/* What's new. Newest entry FIRST. version = semver string (also the key for the unseen badge),
+   date = ISO YYYY-MM-DD. Item type: feature | update | correction | content.
+   Optional per item: href (an in-app '#/...' link) shown as "Open". Add an entry for every release,
+   then bump APP_META.version, VERSION in sw.js, and "Latest version" in the footer / README. */
+window.APP_CHANGELOG = [
+  {
+    version: '1.0.0',
+    date: '2026-12-18',
+    title: 'First release',
+    items: [
+      { type: 'content', text: 'Study guides for all ten chapters and the conclusion of Cognitive Behavioral Therapy Made Simple, paraphrased with book page numbers, high-yield points, cases and a section list.', href: '#/chapters' },
+      { type: 'feature', text: 'Flashcards with spaced repetition, a quiz for every chapter, a glossary with tap-to-define terms, and search.', href: '#/review' },
+      { type: 'feature', text: 'Strategy finder: every strategy sorted by Think, Act and Be and by problem, each with steps and a patient explanation in English and Tagalog.', href: '#/finder' },
+      { type: 'feature', text: 'Thinking error drill, thought record trainer, and downward arrow and core belief builder.', href: '#/errors' },
+      { type: 'feature', text: 'Activation planner with values and activities and a daily log with mood rating; exposure ladder with two anxiety drills.', href: '#/activate' },
+      { type: 'feature', text: 'Homework checklist for every chapter and Tagalog teaching points for each chapter (drafts for review).', href: '#/homework' }
+    ]
+  }
+];

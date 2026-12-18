@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="14" fill="#6E501C"/>
+  <!-- The CBT triangle: thoughts, feelings and behaviours, each linked to the other two -->
+  <path d="M32 16L49 46H15z" fill="none" stroke="#FBF6EF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="32" cy="16" r="5" fill="#FBF6EF"/><circle cx="49" cy="46" r="5" fill="#FBF6EF"/><circle cx="15" cy="46" r="5" fill="#FBF6EF"/>
+</svg>
