@@ -1,0 +1,1578 @@
+{
+ "n": 4,
+ "title": "Identify and Break Negative Thought Patterns",
+ "short": "Thought patterns",
+ "pages": "52-69",
+ "strapline": "How to catch the negative automatic thoughts that drive distress, trace them to their root, and test them against the facts with a simple five-step plan.",
+ "objectives": [
+  "After this chapter you can explain why thoughts, not events alone, shape our emotions and behaviour.",
+  "After this chapter you can name the three clues that a problematic thought is at work.",
+  "After this chapter you can recognise the 13 thinking errors in the book's table and give an example of each.",
+  "After this chapter you can record an event, the thoughts it triggered, and the emotions and behaviours that followed.",
+  "After this chapter you can use the downward arrow technique to reach the more upsetting belief beneath a thought.",
+  "After this chapter you can guide a patient through the five steps of following the facts to build a more accurate thought."
+ ],
+ "sections": [
+  {
+   "id": "be-your-own-friend",
+   "title": "Introduction: be a friend to yourself",
+   "pages": "52-53",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Chapter 3 dealt with behaviour. This chapter turns to the second core skill of CBT: paying attention to our thoughts."
+    },
+    {
+     "t": "callout",
+     "kind": "example",
+     "title": "Susan's hard year",
+     "text": "Susan's workload had grown and she had discovered a serious betrayal in her marriage. She slept badly for months and felt overwhelmed and depressed. After her boss said her work was slipping, she cried at lunch with her friend Cathy and called herself inept. Cathy pointed out that Susan's heavier load came from being respected and promoted. This fresh view lifted Susan's mood."
+    },
+    {
+     "t": "p",
+     "text": "The author invites the reader to play Cathy's role for themselves. That means **listening closely to what we tell ourselves** so we can catch the lies and half-truths that strongly affect our emotions."
+    },
+    {
+     "t": "p",
+     "text": "We spot errors in someone else's thinking far more easily than in our own. Had the roles been reversed, Susan would easily have shown Cathy that she was doing better than she believed. Because we have **blind spots** about our own thinking, the chapter offers a structured way to monitor and challenge negative thought patterns."
+    }
+   ]
+  },
+  {
+   "id": "power-of-thoughts",
+   "title": "The power of thoughts",
+   "pages": "53-54",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Although a thought has no physical form, it carries great weight. How we read one disappointment can colour a whole day. Thoughts also steer behaviour: whether we forgive or take revenge, engage or pull back, keep going or quit. Whatever a person is struggling with, thoughts have probably helped cause or prolong the distress."
+    },
+    {
+     "t": "p",
+     "text": "CBT calls these distressing thoughts **negative automatic thoughts**, because they arrive without any effort on our part. Particular triggers set them off, almost as though the mind acts on its own."
+    },
+    {
+     "t": "p",
+     "text": "Thoughts can also help us heal if we **harness** them. Harnessing means bringing something under control so you can use it for your own purposes. This chapter and the next show how to stop thoughts from tearing us down and use them to build ourselves up."
+    },
+    {
+     "t": "callout",
+     "kind": "example",
+     "title": "Susan's fender bender",
+     "text": "Driving home in the rain, Susan rear-ended another car. Her first thought was that she had messed up again and her insurance would go up. Then she asked what she would say to Cathy in the same spot: it was raining, she was tired and rushing, she is human. Susan relaxed, felt proud that she had stayed calm with the grumpy driver, and saw that her positive manner had softened him."
+    },
+    {
+     "t": "p",
+     "text": "Thinking often serves us well and helps us decide wisely. At other times it is **skewed**. Psychologists have shown many biases built into the human mind, and they become stronger during intense emotional states such as anger or depression. For example, we may believe someone is trying to embarrass us when they mean no harm. The more often we make such thinking errors, the more likely we are to develop problems such as severe anxiety."
+    }
+   ]
+  },
+  {
+   "id": "clues",
+   "title": "How to identify problematic thoughts",
+   "pages": "55",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Negative thoughts do not label themselves. We tend to treat our thoughts as a neutral view of reality, so a thought like 'I am such a disappointment' can feel as factual as 'the earth is round'. So we need to out-think our own thinking. Fortunately the mind can also notice and evaluate its own thoughts."
+    },
+    {
+     "t": "p",
+     "text": "Out of the constant stream of thoughts, which ones deserve attention? The book gives three clues:"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Clue",
+      "What it looks like",
+      "Why it matters"
+     ],
+     "rows": [
+      [
+       "An abrupt slide into a negative mood",
+       "Sudden sadness, a spike of anxiety, or a rush of resentment",
+       "Paying attention at that moment usually reveals the thoughts driving the change"
+      ],
+      [
+       "A bad feeling that lingers",
+       "Feeling snappy for hours, or a heavy dread that follows you around",
+       "Being stuck in an emotion suggests thought patterns are keeping it going"
+      ],
+      [
+       "Difficulty acting on what you intend",
+       "Plans left undone, or excuses made to dodge something frightening",
+       "Thoughts can block action; for example, a student delays a paper because they think it will not be any good. The right thoughts can push us to act"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "thinking-errors",
+   "title": "Thinking errors (cognitive distortions)",
+   "pages": "56-57",
+   "blocks": [
+    {
+     "t": "callout",
+     "kind": "box",
+     "title": "Thinking errors",
+     "text": "Aaron T. Beck, David D. Burns and other psychiatrists drew up catalogues of biased thinking called **cognitive distortions**. The book summarises 13 common ones in a table. The examples below are new ones written for this guide."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Thinking error",
+      "Description",
+      "Example"
+     ],
+     "rows": [
+      [
+       "Black-and-white thinking",
+       "Seeing things in all-or-nothing, extreme terms",
+       "If my case presentation has one mistake, I am a complete failure."
+      ],
+      [
+       "Shoulding",
+       "Treating how we want things to be as how they must be",
+       "I should never feel tired on duty."
+      ],
+      [
+       "Overgeneralization",
+       "Taking one instance and applying it to every situation",
+       "I missed one jeepney, so nothing goes my way today."
+      ],
+      [
+       "Catastrophizing",
+       "Seeing a situation as far worse than it really is",
+       "The consultant frowned at my note, so I will be kicked out of residency."
+      ],
+      [
+       "Discounting the positive",
+       "Brushing aside evidence that contradicts our negative automatic thoughts",
+       "The patient thanked me only because thanking doctors is polite."
+      ],
+      [
+       "Emotional reasoning",
+       "Assuming our feelings give us reliable information",
+       "I feel guilty, so I must have done something wrong."
+      ],
+      [
+       "Fortune telling",
+       "Making predictions from very little information",
+       "The bank will surely reject my loan application."
+      ],
+      [
+       "Mind reading",
+       "Assuming we know what someone else is thinking",
+       "My co-resident thinks I am lazy because I asked for help."
+      ],
+      [
+       "Personalization",
+       "Believing events unrelated to us are really about us",
+       "The nurse sounded curt, so I must have annoyed her."
+      ],
+      [
+       "Entitlement",
+       "Expecting a certain result because of what we did or our position",
+       "After all my overtime, the department owes me the best rotation."
+      ],
+      [
+       "Outsourcing happiness",
+       "Letting outside factors have the final say on our emotions",
+       "I can only be happy if my family approves of my choices."
+      ],
+      [
+       "False sense of helplessness",
+       "Believing we have less power than we really do",
+       "There is nothing I can do to improve my sleep."
+      ],
+      [
+       "False sense of responsibility",
+       "Believing we have more power than we really do",
+       "If I were a better doctor, none of my patients would relapse."
+      ]
+     ]
+    },
+    {
+     "t": "callout",
+     "kind": "key",
+     "title": "Why learn the list",
+     "text": "In Step 3 of following the facts you will check a thought against this table, so it is worth knowing well."
+    }
+   ]
+  },
+  {
+   "id": "finding-the-thought",
+   "title": "Tips for working out what you are thinking",
+   "pages": "58",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Sometimes the thought is obvious once we ask what we are thinking. Other times it is hidden. Three tips help:"
+    },
+    {
+     "t": "steps",
+     "items": [
+      "Remember the thought may be about the **past, present or future**. Past: 'I embarrassed myself last week.' Present: 'I am losing this argument.' Future: 'I will not cope with the next shift.'",
+      "Give yourself **space** to find what is on your mind: find a quiet spot for a moment, shut your eyes and replay the event, or breathe slowly a few times.",
+      "Know that thoughts may come as **impressions or images** rather than words, for example a mental picture of fumbling a speech, a flash of a crash, or an unclear feeling of falling short."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "recording-thoughts",
+   "title": "Recording your thoughts",
+   "pages": "58-60",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "If you are new to CBT, or out of practice, the author advises spending time simply **recording thoughts and their effects** before trying to challenge them. Often people begin to adjust their thinking on their own just by becoming more aware of it. Once we notice the stories we tell ourselves, the mind finds it easier to see what is untrue."
+    },
+    {
+     "t": "p",
+     "text": "We usually assume events directly cause our emotions or actions and skip over the **interpretation** in between. CBT works to identify the thought that sits between an event and an emotion or behaviour."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Event",
+      "Thought(s)",
+      "Emotion or behaviour"
+     ],
+     "rows": [
+      [
+       "Susan's critical performance review",
+       "I'm messing everything up.",
+       "Sadness"
+      ],
+      [
+       "Invitation to meet a friend (while trying to go out more)",
+       "I will run out of things to say.",
+       "Turns down the invitation"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "text": "Susan was aware only of the review and her sadness. The review itself had no power over her; her reading of what it meant drove her feelings. Once the thought is known, the emotion makes complete sense. The same link applies between thoughts and behaviours."
+    },
+    {
+     "t": "callout",
+     "kind": "box",
+     "title": "Thought recording template",
+     "text": "Over the coming days, whenever an emotional challenge arises, write down the **Event**, the **Thought(s)** it triggered, and the resulting **Emotion(s)** and **Behavior(s)**. The book offers a blank form online at its publisher's website."
+    },
+    {
+     "t": "p",
+     "text": "Identifying thoughts takes practice. Skill improves quickly, but there is always more to learn about what our minds are doing."
+    },
+    {
+     "t": "callout",
+     "kind": "key",
+     "title": "Why one thought can grow",
+     "text": "In the **CBT model**, thoughts, feelings and behaviours each affect the others. The feelings and actions a thought produces then feed back into further thoughts. So a single negative thought can be **amplified** as its effects echo through our emotions and behaviour."
+    }
+   ]
+  },
+  {
+   "id": "downward-arrow",
+   "title": "Getting to the bottom of your thoughts: the downward arrow",
+   "pages": "61-62",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Sometimes we find a thought but cannot see why it upsets us so much. In the book's example, a person dressing in the morning decides their shirt looks too small. Their mood drops sharply, they feel ashamed and depressed, and they change clothes. The thought does not seem to explain such strong feelings, and it is not even an error, since they do need a bigger shirt."
+    },
+    {
+     "t": "p",
+     "text": "When a thought and its effects do not match, the **downward arrow technique** helps find the real negative automatic thought. Usually a more upsetting belief lies underneath. We ask what the thought means, then what that means, drawing an arrow down to each new answer."
+    },
+    {
+     "t": "steps",
+     "items": [
+      "The shirt is too tight, which means...",
+      "I have overeaten lately, which means...",
+      "I lack self-control, which means...",
+      "I will never get where I want to be."
+     ]
+    },
+    {
+     "t": "p",
+     "text": "Each step down reaches a more distressing thought, and the last two are deeply discouraging. Now the shame and low mood make sense. Use this technique whenever you need to dig deeper to find the actual negative automatic thought."
+    }
+   ]
+  },
+  {
+   "id": "common-themes",
+   "title": "Common themes in our thoughts",
+   "pages": "63",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Different kinds of thoughts lead to different patterns of feeling and behaviour. The book describes three themes:"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Theme",
+      "Example thought (new)",
+      "Feeling",
+      "Behaviour"
+     ],
+     "rows": [
+      [
+       "Hopelessness",
+       "Nothing will ever get better for me.",
+       "Depression, worthlessness, inadequacy, loss",
+       "Withdrawal"
+      ],
+      [
+       "Threat",
+       "I am going to fail my board exam.",
+       "Anxiety, danger, uncertainty",
+       "Self-protection"
+      ],
+      [
+       "Injustice",
+       "My senior blamed me for something I did not do.",
+       "Anger, mistreatment, rule violation",
+       "Retaliation"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "text": "Our emotions are an important **clue to the type of thought** we had. For example, anger suggests we believe we have been mistreated."
+    },
+    {
+     "t": "callout",
+     "kind": "box",
+     "title": "Typical thoughts by condition (new examples)",
+     "text": "Anxiety: What if I faint during rounds? People will notice my hands shaking and think I am weak. Depression: I fail at everything. I am a burden to my family. Anger: I am always the one left with the extra work. They treat me like I know nothing."
+    }
+   ]
+  },
+  {
+   "id": "breaking-patterns",
+   "title": "Breaking negative thought patterns",
+   "pages": "64",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Once you are good at noticing the thoughts tied to negative emotions, the next step is to examine those thoughts closely."
+    },
+    {
+     "t": "callout",
+     "kind": "example",
+     "title": "George's evaluations",
+     "text": "George, a psychology graduate student, taught his first class and was upset by several negative comments in his course evaluations. He came away thinking most were critical and began to doubt he could become a professor. On a second look he counted roughly ten positive comments for every negative one, and most criticisms were things he already knew and could improve, such as presenting more dynamically. He began to feel there was still hope for his career."
+    },
+    {
+     "t": "p",
+     "text": "The main strategy is to **compare our thoughts with reality**. Is the thought reasonable, or a poor reflection of the situation? This is not about wearing **rose-colored glasses** or fooling ourselves that things are better than they are. We only check whether our thoughts match the evidence."
+    }
+   ]
+  },
+  {
+   "id": "follow-the-facts",
+   "title": "Follow the facts: the five-step plan",
+   "pages": "65-68",
+   "blocks": [
+    {
+     "t": "steps",
+     "items": [
+      "**Gather evidence that backs the thought.** Are there real reasons to believe it? George did have a few critical evaluations. Be as objective as you can: include all the evidence and do not let a negative mood colour how you read it.",
+      "**Gather evidence that goes against the thought.** What does the thought ignore, as George ignored most of his positive evaluations? Or did you notice it but downplay it, as George did when he called the positive comments 'just a few' and 'just being nice'? Counting gave him an objective measure. Also ask what you would point out to a friend in your situation.",
+      "**Check the thought for thinking errors.** Compare the original thought with the evidence and check for errors from the table. Also check whether you got the facts right but misread their meaning. George was right that his teaching needed work, but he catastrophized by deciding he was not cut out to be a professor. Ask whether, even if it is true, it really deserves the weight you give it. Write down any errors.",
+      "**Build a more accurate, useful alternative.** Change the thought so it fits reality and is backed by facts. Avoid a generic self-affirmation or a simple rebuttal. If George told himself he was an amazing teacher, it would carry little weight because it is only an opinion he does not believe. No need to trick yourself; follow the facts and write the alternative thought down.",
+      "**Watch for and record what the new thought does to your feelings and actions.** Be honest, even if nothing improves. Knowing what helps you and what does not is useful."
+     ]
+    },
+    {
+     "t": "callout",
+     "kind": "example",
+     "title": "Kayla's thought record",
+     "text": "Kayla, a working mother of four, forgot to call her mother on her 65th birthday. She thought she was so inconsiderate, felt guilty and sad, and kept putting off calling to apologise. Weighing the evidence, she saw she had remembered every other year, does kind things for friends' birthdays, was busy taking her sick daughter to the doctor that day, had meant to call, and now cared deeply about her mother's feelings. She named the error as overgeneralization, built a fairer view (she was busy, she can set reminders, it is not the end of the world, and her mother understood), and her guilt and sadness lifted."
+    },
+    {
+     "t": "callout",
+     "kind": "box",
+     "title": "Evidence form",
+     "text": "The blank form has five spaces: evidence that supports the thought, evidence that goes against it, any thinking errors found, a more accurate and helpful alternative view, and the effects of the new thought. A copy is available online from the publisher."
+    },
+    {
+     "t": "p",
+     "text": "At first it is best to follow the written structure. With practice, the formal writing can be set aside and faulty thinking caught and corrected **in real time**."
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "title": "Chapter summary and homework",
+   "pages": "68-69",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "This chapter taught two crucial skills: recognising negative thought patterns and breaking them. You learned to look for clues, listen closely to what your mind is saying, and test thoughts against reality."
+    },
+    {
+     "t": "p",
+     "text": "With practice you will likely notice **recurring themes** in your thoughts. These themes point to **underlying beliefs** that give rise to negative automatic thoughts, the topic of Chapter 5."
+    },
+    {
+     "t": "steps",
+     "items": [
+      "Stay alert to signs that negative automatic thoughts are active, for instance a sudden fall in mood.",
+      "Practise recording negative automatic thoughts on the form (event, thoughts, emotions, behaviours).",
+      "Use the downward arrow whenever you must dig for the thought that is really distressing you.",
+      "When spotting thoughts feels easy, apply the five-step plan to check how accurate they are.",
+      "With experience, begin catching and sorting out your thoughts as they happen, with no need to write.",
+      "Return to full written records when a thought is especially tough or your skills feel rusty."
+     ]
+    }
+   ]
+  }
+ ],
+ "highYield": [
+  {
+   "text": "Negative automatic thoughts are distressing thoughts that come without effort, cued by triggers.",
+   "page": 53
+  },
+  {
+   "text": "Thoughts affect mood and behaviour, and likely play a role in causing or prolonging most distress.",
+   "page": 53
+  },
+  {
+   "text": "We spot errors in others' thinking more easily than in our own; asking what you would tell a friend gets around these blind spots.",
+   "page": 53
+  },
+  {
+   "text": "Thinking biases are stronger during extreme emotions such as anger or depression, and frequent thinking errors raise the risk of problems like severe anxiety.",
+   "page": 54
+  },
+  {
+   "text": "Three clues to a problematic thought: a sudden negative shift in emotion, a feeling you cannot shake, and struggling to act on your goals.",
+   "page": 55
+  },
+  {
+   "text": "The book's table lists 13 thinking errors (cognitive distortions), drawing on Beck, Burns and others.",
+   "page": 56
+  },
+  {
+   "text": "Thoughts may concern past, present or future, and may come as images or vague impressions rather than words.",
+   "page": 58
+  },
+  {
+   "text": "Events do not cause emotions directly; our interpretation sits between event and emotion or behaviour.",
+   "page": 59
+  },
+  {
+   "text": "Beginners should record thoughts and their effects before trying to challenge them; awareness alone often starts to shift thinking.",
+   "page": 58
+  },
+  {
+   "text": "Because thoughts, feelings and behaviours affect each other, one negative thought can be amplified.",
+   "page": 60
+  },
+  {
+   "text": "Use the downward arrow when a thought and its emotional effect do not match; ask what the thought means until you reach the deeper belief.",
+   "page": 61
+  },
+  {
+   "text": "Emotions point to thought themes: hopelessness with depression and withdrawal, threat with anxiety and self-protection, injustice with anger and retaliation.",
+   "page": 63
+  },
+  {
+   "text": "The goal is to compare thoughts with reality, not to wear rose-colored glasses.",
+   "page": 64
+  },
+  {
+   "text": "Five steps: evidence for, evidence against, thinking errors, a more accurate and helpful thought, then the effects of the new thought.",
+   "page": 65
+  },
+  {
+   "text": "A new thought must be backed by facts; a generic self-affirmation carries little weight if you do not believe it.",
+   "page": 66
+  },
+  {
+   "text": "Start with the written form; with practice, catch and correct thoughts in real time, returning to writing for harder thoughts.",
+   "page": 68
+  }
+ ],
+ "cases": [
+  {
+   "name": "Susan",
+   "page": 52,
+   "summary": "After a hard year of more work, a marital betrayal and poor sleep, Susan was told her performance was slipping and felt inept. Her friend Cathy reminded her that the heavier load came from her promotion. Later, after a minor car accident, Susan asked what she would tell Cathy and found a kinder, more accurate view of herself.",
+   "lesson": "Treat yourself as a good friend would; we see errors in others' thinking more easily than in our own. Her review also shows that the interpretation, not the event, drives the emotion."
+  },
+  {
+   "name": "Cathy",
+   "page": 52,
+   "summary": "Susan's friend who listened over lunch and pointed out facts Susan had missed, such as her promotion and greater responsibilities.",
+   "lesson": "An outside, caring perspective helps us see evidence our negative thoughts ignore; the reader is invited to be this friend to themselves."
+  },
+  {
+   "name": "George",
+   "page": 64,
+   "summary": "A psychology graduate student upset by negative comments on his first course evaluations began to doubt his future as a professor. Recounting showed about ten positive comments for each negative one, and the criticisms were fixable.",
+   "lesson": "Compare thoughts with the facts; counting gives an objective measure, and true facts can still be catastrophized."
+  },
+  {
+   "name": "Kayla",
+   "page": 66,
+   "summary": "A working mother of four forgot to call her mother on her 65th birthday, called herself inconsiderate, felt guilty and sad, and kept avoiding the call. Using the evidence form she found the overgeneralization and built a fairer view.",
+   "lesson": "A full worked example of the five-step plan; the new thought relieved guilt and sadness."
+  }
+ ],
+ "techniques": [
+  {
+   "id": "c4-spot-the-clues",
+   "name": "Spot the clues",
+   "strand": "think",
+   "problems": [
+    "general",
+    "depression",
+    "anxiety",
+    "anger",
+    "procrastination"
+   ],
+   "what": "Watch for three signals that a negative automatic thought is active: a sudden negative mood shift, a feeling you cannot shake, or trouble acting on your goals. These moments are the best times to look for the thought.",
+   "how": [
+    "Notice a sudden drop in mood, a jolt of anxiety or a surge of resentment.",
+    "Notice when a negative feeling has lasted for hours.",
+    "Notice when you are avoiding plans or fears.",
+    "At that moment, ask what you are telling yourself."
+   ],
+   "page": 55,
+   "patient_en": "Our thoughts do not announce themselves, so we look for signals. If your mood suddenly drops, a bad feeling will not go away, or you keep avoiding something you planned, that is a good moment to pause and ask what is going through your mind.",
+   "patient_tl": "Hindi po nagpapakilala ang mga iniisip natin, kaya naghahanap tayo ng mga senyales. Kapag biglang bumaba ang mood ninyo, may masamang pakiramdam na hindi mawala-wala, o paulit-ulit ninyong iniiwasan ang isang bagay na balak ninyo, iyon po ang magandang sandali para huminto at tanungin ang sarili, ano ba ang iniisip ko ngayon?"
+  },
+  {
+   "id": "c4-find-the-thought",
+   "name": "Find the hidden thought",
+   "strand": "think",
+   "problems": [
+    "general"
+   ],
+   "what": "When the thought is not obvious, look across time, give yourself space, and accept that thoughts may be images or impressions.",
+   "how": [
+    "Check whether the thought is about the past, present or future.",
+    "Find a quiet place, close your eyes and replay the moment, or take a few slow breaths.",
+    "Look for pictures or vague feelings, not only words."
+   ],
+   "page": 58,
+   "patient_en": "Sometimes it is hard to tell what we are thinking. Go somewhere quiet, close your eyes and replay what just happened, or take a few slow breaths. The thought may be about the past, now, or the future, and it might be a picture in your mind rather than words.",
+   "patient_tl": "Minsan po mahirap malaman kung ano talaga ang iniisip natin. Pumunta po kayo sa tahimik na lugar, pumikit at balikan sa isip ang nangyari, o huminga nang dahan-dahan nang ilang beses. Puwedeng tungkol sa nakaraan, ngayon, o sa hinaharap ang iniisip, at minsan larawan sa isip ito at hindi salita."
+  },
+  {
+   "id": "c4-thought-record",
+   "name": "Record event, thought, emotion and behaviour",
+   "strand": "think",
+   "problems": [
+    "general",
+    "depression",
+    "anxiety",
+    "anger"
+   ],
+   "what": "Write down the event, the thoughts it triggered, and the emotions and behaviours that followed. This reveals the interpretation that sits between an event and our reaction, and awareness alone often starts to shift thinking.",
+   "how": [
+    "When an emotional challenge happens, note the event.",
+    "Write the thought or thoughts that came up.",
+    "Write the emotions you felt.",
+    "Write what you did.",
+    "Repeat over several days before trying to challenge the thoughts."
+   ],
+   "page": 59,
+   "patient_en": "We often think a situation made us feel bad, but it is really what we told ourselves about it. For the next few days, when something upsets you, write down what happened, what you thought, how you felt, and what you did. Just noticing these often starts to help.",
+   "patient_tl": "Madalas po nating isipin na ang pangyayari mismo ang nagpasama ng loob natin, pero ang totoo, ang sinabi natin sa sarili tungkol dito ang may epekto. Sa susunod na ilang araw, kapag may nakapagpabigat ng loob ninyo, isulat po ninyo kung ano ang nangyari, ano ang naisip ninyo, ano ang naramdaman, at ano ang ginawa ninyo. Kadalasan, nakakatulong na ang pagpansin pa lang."
+  },
+  {
+   "id": "c4-downward-arrow",
+   "name": "Downward arrow technique",
+   "strand": "think",
+   "problems": [
+    "depression",
+    "anxiety",
+    "self-criticism",
+    "general"
+   ],
+   "what": "When a thought seems too mild to explain a strong feeling, repeatedly ask what it means to uncover the more upsetting belief underneath.",
+   "how": [
+    "Write the first thought you noticed.",
+    "Ask: if this is true, what does it mean?",
+    "Write the answer below with an arrow.",
+    "Repeat until you reach a thought that explains the strength of the feeling."
+   ],
+   "page": 61,
+   "patient_en": "Sometimes a small thought brings a big feeling. When that happens, we ask, and what would that mean? and keep asking. Step by step we usually find a deeper, more painful belief, and then the feeling makes sense.",
+   "patient_tl": "Minsan po, maliit na isip lang pero ang bigat ng nararamdaman. Kapag ganoon, tinatanong natin, kung totoo iyan, ano ang ibig sabihin noon? at paulit-ulit nating itatanong. Unti-unti, kadalasan may mas malalim at mas masakit na paniniwala sa ilalim, at doon natin naiintindihan kung bakit ganoon kabigat ang pakiramdam."
+  },
+  {
+   "id": "c4-name-the-error",
+   "name": "Name the thinking error",
+   "strand": "think",
+   "problems": [
+    "general",
+    "depression",
+    "anxiety",
+    "anger",
+    "self-criticism"
+   ],
+   "what": "Compare a thought with the list of 13 common cognitive distortions to see where it is biased, and check whether true facts have been given an exaggerated meaning.",
+   "how": [
+    "Read the thought slowly.",
+    "Check it against the thinking errors table.",
+    "Ask: even if the facts are right, does the situation mean what I assumed, and how bad is it really?",
+    "Write down any errors you find."
+   ],
+   "page": 65,
+   "patient_en": "Our minds make common mistakes, like expecting the worst or assuming we know what others think. When you look at a thought, check whether one of these mistakes is in it. Even if the facts are true, ask how bad it really is.",
+   "patient_tl": "May mga karaniwang mali po ang isip natin, gaya ng pag-iisip agad ng pinakamasama o pag-aakalang alam natin ang iniisip ng iba. Kapag tinitingnan ninyo ang isang isip, alamin kung may ganitong mali dito. Kahit totoo pa ang nangyari, itanong po ninyo, ganoon ba talaga kasama ito?"
+  },
+  {
+   "id": "c4-friend-perspective",
+   "name": "What would I tell a friend?",
+   "strand": "think",
+   "problems": [
+    "self-criticism",
+    "depression",
+    "general"
+   ],
+   "what": "Because we see others' thinking more clearly than our own, imagine a friend in your situation and what you would point out to them.",
+   "how": [
+    "Picture a friend facing the same situation.",
+    "Ask what you would say to them and what evidence you would remind them of.",
+    "Apply the same words and evidence to yourself."
+   ],
+   "page": 53,
+   "patient_en": "We are often much kinder and fairer to friends than to ourselves. Imagine your good friend went through this exact thing. What would you tell them? Try saying the same thing to yourself.",
+   "patient_tl": "Kadalasan po, mas mabait at mas patas tayo sa kaibigan kaysa sa sarili natin. Isipin po ninyo na ang matalik ninyong kaibigan ang nakaranas nito. Ano ang sasabihin ninyo sa kanya? Subukan po ninyong sabihin din iyon sa sarili ninyo."
+  },
+  {
+   "id": "c4-follow-the-facts",
+   "name": "Follow the facts (five-step plan)",
+   "strand": "think",
+   "problems": [
+    "depression",
+    "anxiety",
+    "anger",
+    "self-criticism",
+    "general"
+   ],
+   "what": "A written plan to test a thought against reality: gather evidence for and against, look for errors, build a fact-based alternative, and note its effects. It is not forced positive thinking, only matching thoughts to evidence.",
+   "how": [
+    "List evidence that supports the thought, objectively.",
+    "List evidence that does not support it, including what you ignored or downplayed.",
+    "Look for thinking errors and exaggerated meanings.",
+    "Write a more accurate, helpful thought based on the facts.",
+    "Record honestly any effect on your feelings and behaviour."
+   ],
+   "page": 65,
+   "patient_en": "We will check your thought like a detective. First, what facts support it? Then, what facts do not? Do we see a thinking mistake? Then we write a fairer thought that fits the facts, not just a nice slogan, and notice how it changes how you feel and act.",
+   "patient_tl": "Susuriin po natin ang inyong iniisip na parang detective. Una, anong mga patunay ang sumusuporta dito? Pangalawa, ano naman ang hindi sumusuporta? May nakikita ba tayong mali sa pag-iisip? Tapos, magsusulat tayo ng mas patas na isip na tugma sa mga facts, hindi lang basta magandang salita, at papansinin natin kung paano nito binabago ang nararamdaman at ginagawa ninyo."
+  },
+  {
+   "id": "c4-real-time-correction",
+   "name": "Catch and correct in real time",
+   "strand": "think",
+   "problems": [
+    "general"
+   ],
+   "what": "After practice with the written form, catch and correct faulty thinking in the moment without writing, returning to the form for harder thoughts or a tune-up.",
+   "how": [
+    "Practise the written form until the steps feel familiar.",
+    "When a negative thought appears, run through the steps mentally.",
+    "Go back to writing for difficult thoughts or when skills feel rusty."
+   ],
+   "page": 68,
+   "patient_en": "At first we write everything down. With practice, you can do the same checking in your head as things happen. If a thought is really heavy, go back to writing it out.",
+   "patient_tl": "Sa umpisa po, isusulat natin lahat. Kapag nasanay na kayo, magagawa na ninyo ang pagsusuring ito sa isip habang nangyayari ang mga bagay. Kung talagang mabigat ang isang isip, balikan po ninyo ang pagsusulat."
+  }
+ ],
+ "homework": [
+  {
+   "id": "c4h1",
+   "text": "Stay alert to signs that negative automatic thoughts are active, for instance a sudden fall in mood.",
+   "page": 68
+  },
+  {
+   "id": "c4h2",
+   "text": "Practise recording negative automatic thoughts using the event, thoughts, emotions and behaviours form.",
+   "page": 68
+  },
+  {
+   "id": "c4h3",
+   "text": "Use the downward arrow whenever you must dig for the thought that is really distressing you.",
+   "page": 68
+  },
+  {
+   "id": "c4h4",
+   "text": "When spotting thoughts feels easy, apply the five-step plan to check how accurate they are.",
+   "page": 68
+  },
+  {
+   "id": "c4h5",
+   "text": "With experience, begin catching and sorting out your thoughts as they happen, with no need to write.",
+   "page": 68
+  },
+  {
+   "id": "c4h6",
+   "text": "Return to full written records when a thought is especially tough or your skills feel rusty.",
+   "page": 68
+  }
+ ],
+ "glossary": [
+  {
+   "term": "Negative automatic thoughts",
+   "def": "Distressing thoughts that arise without effort, often cued by particular triggers.",
+   "page": 53
+  },
+  {
+   "term": "Harness",
+   "def": "To bring something under control so you can use it; here, making thoughts work for us.",
+   "page": 53
+  },
+  {
+   "term": "Thinking errors",
+   "def": "Common biased ways of thinking, also called cognitive distortions, that skew how we see a situation.",
+   "page": 56
+  },
+  {
+   "term": "Cognitive distortions",
+   "def": "The name Beck, Burns and others gave to lists of thinking errors.",
+   "page": 56
+  },
+  {
+   "term": "Interpretation",
+   "def": "The meaning we give an event; it sits between the event and our emotion or behaviour and drives the response.",
+   "page": 59
+  },
+  {
+   "term": "Thought record",
+   "def": "A written log of an event, the thoughts it triggered, and the resulting emotions and behaviours.",
+   "page": 60
+  },
+  {
+   "term": "CBT model",
+   "def": "The idea that thoughts, feelings and behaviours each affect the others, so a single thought can be amplified.",
+   "page": 60
+  },
+  {
+   "term": "Downward arrow technique",
+   "def": "Asking repeatedly what a thought means, drawing an arrow to each answer, to uncover the deeper upsetting belief.",
+   "page": 61
+  },
+  {
+   "term": "Thought themes",
+   "def": "Types of thoughts, such as hopelessness, threat and injustice, that link to typical patterns of feeling and behaviour.",
+   "page": 63
+  },
+  {
+   "term": "Evidence for and against",
+   "def": "The facts that support and do not support a thought, gathered objectively in steps 1 and 2 of following the facts.",
+   "page": 65
+  },
+  {
+   "term": "Follow the facts",
+   "def": "The five-step plan to test a thought against reality and arrive at a more accurate, helpful thought.",
+   "page": 65
+  },
+  {
+   "term": "Generic self-affirmation",
+   "def": "A positive statement not supported by facts; the book warns it carries little weight because we do not really believe it.",
+   "page": 66
+  },
+  {
+   "term": "Underlying beliefs",
+   "def": "Deeper beliefs, suggested by recurring themes, that give rise to negative automatic thoughts; covered in Chapter 5.",
+   "page": 68
+  }
+ ],
+ "cards": [
+  {
+   "q": "What are negative automatic thoughts?",
+   "a": "Distressing thoughts that arrive without any effort, set off by certain cues, as though the mind acted by itself.",
+   "page": 53
+  },
+  {
+   "q": "Why does the author ask you to be like Cathy to yourself?",
+   "a": "Because we spot errors in others' thinking more easily than our own; treating ourselves like a caring friend helps us catch lies and half-truths.",
+   "page": 53
+  },
+  {
+   "q": "What does 'harness' mean in the context of thoughts?",
+   "a": "To control thoughts so they can be used to help us heal and build ourselves up.",
+   "page": 53
+  },
+  {
+   "q": "When are thinking biases especially strong?",
+   "a": "During extreme emotional states such as anger or depression.",
+   "page": 54
+  },
+  {
+   "q": "What happens when we make thinking errors often?",
+   "a": "We become more likely to experience conditions such as severe anxiety.",
+   "page": 54
+  },
+  {
+   "q": "Name the three clues that a problematic thought may be present.",
+   "a": "A sudden shift toward negative emotion, a negative feeling you cannot shake, and struggling to act in line with your goals.",
+   "page": 55
+  },
+  {
+   "q": "Why are negative thoughts hard to catch?",
+   "a": "We assume our thoughts are an impartial view of reality, so a thought like 'I am a disappointment' feels as factual as a scientific fact.",
+   "page": 55
+  },
+  {
+   "q": "Who developed the lists of thinking errors called cognitive distortions?",
+   "a": "Psychiatrists Aaron T. Beck, David D. Burns and others.",
+   "page": 56
+  },
+  {
+   "q": "Define emotional reasoning.",
+   "a": "Assuming our feelings give us useful, accurate information about reality.",
+   "page": 56
+  },
+  {
+   "q": "How do a false sense of helplessness and a false sense of responsibility differ?",
+   "a": "Helplessness is believing we have less power than we do; responsibility is believing we have more power than we do.",
+   "page": 57
+  },
+  {
+   "q": "Define outsourcing happiness.",
+   "a": "Giving outside factors the final say over our emotions.",
+   "page": 57
+  },
+  {
+   "q": "Define entitlement as a thinking error.",
+   "a": "Expecting a certain outcome because of our actions or position.",
+   "page": 57
+  },
+  {
+   "q": "Give the three tips for working out what you are thinking.",
+   "a": "Remember thoughts can be about past, present or future; give yourself space (quiet place, eyes closed replay, slow breaths); and expect images or impressions, not only words.",
+   "page": 58
+  },
+  {
+   "q": "Why record thoughts before challenging them?",
+   "a": "For beginners it builds awareness; often thinking starts to shift just from noticing the stories we tell ourselves.",
+   "page": 58
+  },
+  {
+   "q": "What usually gets skipped when we explain our reactions?",
+   "a": "The interpretation between the event and the emotion or behaviour.",
+   "page": 59
+  },
+  {
+   "q": "In Susan's review, what drove her sadness?",
+   "a": "Not the review itself but her thought that she was messing everything up.",
+   "page": 59
+  },
+  {
+   "q": "Why can one negative thought be amplified?",
+   "a": "Thoughts, feelings and behaviours affect one another, so a thought's effects echo back into further thoughts.",
+   "page": 60
+  },
+  {
+   "q": "When should you use the downward arrow technique?",
+   "a": "When there seems to be a mismatch between a thought and the strength of its effects.",
+   "page": 61
+  },
+  {
+   "q": "What question drives the downward arrow?",
+   "a": "What does this thought mean? asked again for each answer.",
+   "page": 62
+  },
+  {
+   "q": "Where did the shirt example's downward arrow end?",
+   "a": "At a belief that the person will never get where they want to be, after passing through overeating and a lack of self-control.",
+   "page": 62
+  },
+  {
+   "q": "Which feeling and behaviour go with the threat theme?",
+   "a": "Anxiety, danger and uncertainty, with self-protection.",
+   "page": 63
+  },
+  {
+   "q": "Your patient feels angry. What type of thought should you look for?",
+   "a": "A thought that they have been mistreated or treated unjustly.",
+   "page": 63
+  },
+  {
+   "q": "What is the main strategy for breaking negative thought patterns?",
+   "a": "Comparing our thoughts to reality to see if they match the evidence.",
+   "page": 64
+  },
+  {
+   "q": "How did George get an objective measure of his evaluations?",
+   "a": "He counted the comments and found about ten positive for each negative.",
+   "page": 65
+  },
+  {
+   "q": "In Step 1, what two mistakes should you avoid?",
+   "a": "Skipping available evidence and filtering the evidence through a negative lens.",
+   "page": 65
+  },
+  {
+   "q": "Why would 'I'm actually an amazing teacher' not help George?",
+   "a": "It is just an opinion he does not believe, not a thought backed by facts.",
+   "page": 66
+  },
+  {
+   "q": "Why record honestly even when the new thought did not help?",
+   "a": "It is useful to learn what works for you and what does not.",
+   "page": 66
+  },
+  {
+   "q": "Which thinking error did Kayla identify?",
+   "a": "Overgeneralization: she assumed one mistake defined her as a person.",
+   "page": 67
+  },
+  {
+   "q": "What comes after mastering the written form?",
+   "a": "Catching and correcting faulty thinking in real time, returning to writing for harder thoughts.",
+   "page": 68
+  },
+  {
+   "q": "What do recurring themes in thoughts point to?",
+   "a": "Underlying beliefs that give rise to negative automatic thoughts, covered in the next chapter.",
+   "page": 68
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Which best describes negative automatic thoughts?",
+   "options": [
+    "Thoughts we choose deliberately to cope",
+    "Distressing thoughts that arise without effort when triggered",
+    "Memories of traumatic events",
+    "Beliefs that are always false"
+   ],
+   "answer": 1,
+   "why": "The book calls them automatic because they come with no effort and are cued by triggers.",
+   "page": 53
+  },
+  {
+   "q": "Which is NOT one of the book's three clues that a problematic thought is present?",
+   "options": [
+    "A sudden shift toward negative emotion",
+    "A negative feeling you cannot shake",
+    "Struggling to act in line with goals",
+    "Feeling calm after a good day"
+   ],
+   "answer": 3,
+   "why": "The three clues are a sudden negative shift, a lingering negative feeling and trouble acting on goals.",
+   "page": 55
+  },
+  {
+   "q": "A resident says: 'I feel like an impostor, so I must not belong in this program.' Which thinking error is this?",
+   "options": [
+    "Emotional reasoning",
+    "Personalization",
+    "Shoulding",
+    "Entitlement"
+   ],
+   "answer": 0,
+   "why": "She treats a feeling as proof of a fact, which is emotional reasoning.",
+   "page": 56
+  },
+  {
+   "q": "A nurse thinks: 'The charge nurse is quiet today; I must have upset her.' Which error fits best?",
+   "options": [
+    "Fortune telling",
+    "Catastrophizing",
+    "Personalization",
+    "Discounting the positive"
+   ],
+   "answer": 2,
+   "why": "She assumes an event unrelated to her is about her.",
+   "page": 57
+  },
+  {
+   "q": "'If I were more careful, none of my patients would ever get worse.' This thought shows:",
+   "options": [
+    "False sense of helplessness",
+    "Outsourcing happiness",
+    "Black-and-white thinking",
+    "False sense of responsibility"
+   ],
+   "answer": 3,
+   "why": "It assumes far more power over outcomes than one actually has.",
+   "page": 57
+  },
+  {
+   "q": "Which statement about thoughts matches the chapter?",
+   "options": [
+    "They are always in words",
+    "They are only about the present",
+    "They may come as images or impressions",
+    "They cannot be noticed by the mind"
+   ],
+   "answer": 2,
+   "why": "The book notes thoughts may be images or vague impressions and may concern past, present or future.",
+   "page": 58
+  },
+  {
+   "q": "Why does the book recommend recording thoughts before challenging them for beginners?",
+   "options": [
+    "Awareness alone can start to shift thinking and builds skill",
+    "Challenging thoughts is harmful",
+    "Records are required for diagnosis",
+    "Writing replaces the need for any other technique"
+   ],
+   "answer": 0,
+   "why": "Noticing our stories helps the mind recognise what is untrue, and builds the base for challenging.",
+   "page": 58
+  },
+  {
+   "q": "In CBT, what links an event to an emotion?",
+   "options": [
+    "The event's severity",
+    "Our interpretation of the event",
+    "Our level of sleep",
+    "Other people's reactions"
+   ],
+   "answer": 1,
+   "why": "The interpretation between event and emotion drives the response.",
+   "page": 59
+  },
+  {
+   "q": "A patient notices 'My hair looks messy' and then feels deep shame and skips class. The best next step is:",
+   "options": [
+    "Tell her the thought is untrue",
+    "Name it as catastrophizing",
+    "Skip the thought and focus on behaviour",
+    "Use the downward arrow to ask what it means"
+   ],
+   "answer": 3,
+   "why": "A mismatch between a mild thought and strong feelings calls for the downward arrow to find the deeper belief.",
+   "page": 61
+  },
+  {
+   "q": "Which theme is linked with withdrawal?",
+   "options": [
+    "Threat",
+    "Injustice",
+    "Hopelessness",
+    "Entitlement"
+   ],
+   "answer": 2,
+   "why": "Hopelessness goes with depression and withdrawal.",
+   "page": 63
+  },
+  {
+   "q": "A patient keeps getting angry at co-workers. According to the chapter, which type of thought is most likely present?",
+   "options": [
+    "That she has been mistreated",
+    "That she is in danger",
+    "That she will never feel well",
+    "That she is responsible for everything"
+   ],
+   "answer": 0,
+   "why": "Anger suggests a belief of being mistreated, the injustice theme.",
+   "page": 63
+  },
+  {
+   "q": "What is the main strategy to break negative thought patterns?",
+   "options": [
+    "Replace them with positive affirmations",
+    "Suppress them",
+    "Distract yourself",
+    "Compare them with reality"
+   ],
+   "answer": 3,
+   "why": "The book says the main strategy is to check whether thoughts match the evidence, not rose-colored glasses.",
+   "page": 64
+  },
+  {
+   "q": "George counted about ten positive comments for each negative one. Which step does this mainly illustrate?",
+   "options": [
+    "Evidence against the thought",
+    "Noticing the effects of the new thought",
+    "Recording emotions",
+    "The downward arrow"
+   ],
+   "answer": 0,
+   "why": "He found the evidence his thought ignored or downplayed, which is Step 2.",
+   "page": 65
+  },
+  {
+   "q": "George was right that his teaching needed work but concluded he could not be a professor. What error did he make?",
+   "options": [
+    "Mind reading",
+    "Catastrophizing",
+    "Shoulding",
+    "Entitlement"
+   ],
+   "answer": 1,
+   "why": "He got the facts right but blew up their meaning, which the book calls catastrophizing.",
+   "page": 65
+  },
+  {
+   "q": "Which alternative thought best fits Step 4?",
+   "options": [
+    "I am the best resident ever.",
+    "Everything is fine, nothing is wrong.",
+    "I made one error this week, but my other notes were reviewed well and I can double-check doses.",
+    "I should stop thinking about it."
+   ],
+   "answer": 2,
+   "why": "Step 4 needs a thought supported by facts, not a generic affirmation or simple rebuttal.",
+   "page": 66
+  },
+  {
+   "q": "After writing a new thought, a patient notices no change in her mood. What should she do?",
+   "options": [
+    "Write that she felt better anyway",
+    "Stop using the method",
+    "Choose a more positive thought",
+    "Record honestly that there was no improvement"
+   ],
+   "answer": 3,
+   "why": "Step 5 asks for honesty; knowing what does not work is also valuable.",
+   "page": 66
+  },
+  {
+   "q": "Which thinking error did Kayla identify in her thought record?",
+   "options": [
+    "Catastrophizing",
+    "Overgeneralization",
+    "Mind reading",
+    "Discounting the positive"
+   ],
+   "answer": 1,
+   "why": "She assumed one missed call defined her as a person.",
+   "page": 67
+  },
+  {
+   "q": "According to the homework, when should you return to the full written technique?",
+   "options": [
+    "Never, once you can do it mentally",
+    "Only during therapy sessions",
+    "For more challenging thoughts or to tune up practice",
+    "Only on weekends"
+   ],
+   "answer": 2,
+   "why": "The final homework item says to go back to writing for harder thoughts or a tune-up.",
+   "page": 68
+  }
+ ],
+ "tagalog": {
+  "title": "Kilalanin at Putulin ang mga Negatibong Pattern ng Pag-iisip",
+  "points": [
+   "Malaki po ang epekto ng ating mga iniisip sa nararamdaman at ginagawa natin. Ang tawag dito ay negative automatic thoughts, kasi kusa silang dumarating nang hindi natin sinasadya.",
+   "Mas madali nating makita ang mali sa pag-iisip ng iba kaysa sa sarili natin. Kaya subukan po nating maging mabuting kaibigan sa sarili natin.",
+   "May tatlong senyales na may negatibong isip na gumagana: biglang bumabang mood, masamang pakiramdam na hindi mawala, at hirap gawin ang mga balak natin.",
+   "May mga karaniwang mali sa pag-iisip, gaya ng all-or-nothing, pag-iisip ng pinakamasama, at pag-aakalang alam natin ang nasa isip ng iba. Sa Step 3, sinusuri natin kung may ganitong mali sa isip.",
+   "Hindi ang pangyayari mismo ang nagpapabigat ng loob natin kundi ang kahulugang ibinibigay natin dito. Kaya isinusulat natin ang pangyayari, ang naisip, ang naramdaman, at ang ginawa.",
+   "Kapag maliit ang isip pero mabigat ang pakiramdam, tanungin po natin nang paulit-ulit, ano ang ibig sabihin nito? Ito ang downward arrow, para makita ang mas malalim na paniniwala.",
+   "Ang damdamin ay palatandaan ng uri ng iniisip: ang lungkot at kawalan ng pag-asa, ang takot at panganib, at ang galit at pakiramdam na inapi tayo.",
+   "Sa limang hakbang, hinahanap natin ang patunay na pabor at hindi pabor, ang mali sa pag-iisip, isang mas tamang pananaw na batay sa facts, at ang epekto nito sa atin.",
+   "Hindi po ito pagpapanggap na okay ang lahat. Tinitingnan lang natin kung tugma ang iniisip natin sa totoong nangyayari.",
+   "Sa umpisa, isinusulat natin. Kapag nasanay na, magagawa na natin ito sa isip habang nangyayari, at babalik tayo sa pagsusulat kapag mabigat ang isip."
+  ],
+  "phrases": [
+   {
+    "en": "What was going through your mind just before you started feeling this way?",
+    "tl": "Ano po ang tumatakbo sa isip ninyo bago kayo nakaramdam ng ganito?"
+   },
+   {
+    "en": "It sounds like your mood dropped suddenly. Let's look for the thought behind it.",
+    "tl": "Parang biglang bumaba po ang mood ninyo. Hanapin natin kung anong isip ang nasa likod nito."
+   },
+   {
+    "en": "If your best friend were in this situation, what would you tell them?",
+    "tl": "Kung ang matalik ninyong kaibigan ang nasa ganitong sitwasyon, ano po ang sasabihin ninyo sa kanya?"
+   },
+   {
+    "en": "Sometimes the thought is a picture in your mind. Did you imagine anything happening?",
+    "tl": "Minsan po, larawan sa isip ang iniisip natin. May na-imagine po ba kayong mangyayari?"
+   },
+   {
+    "en": "And if that were true, what would it mean to you?",
+    "tl": "At kung totoo po iyan, ano ang ibig sabihin noon para sa inyo?"
+   },
+   {
+    "en": "Let's write down what happened, what you thought, how you felt and what you did.",
+    "tl": "Isulat po natin kung ano ang nangyari, ano ang naisip ninyo, ano ang naramdaman, at ano ang ginawa ninyo."
+   },
+   {
+    "en": "What facts support this thought? And what facts don't?",
+    "tl": "Anong mga facts po ang sumusuporta sa isip na ito? At ano naman ang hindi?"
+   },
+   {
+    "en": "Do you see any of the thinking mistakes on this list in your thought?",
+    "tl": "May nakikita po ba kayong isa sa mga maling pag-iisip sa listahang ito?"
+   },
+   {
+    "en": "Even if that is true, how serious is it really?",
+    "tl": "Kahit totoo po iyan, ganoon ba talaga kasama?"
+   },
+   {
+    "en": "We're not trying to pretend everything is fine. We just want your thoughts to match the facts.",
+    "tl": "Hindi po natin pinipilit na okay ang lahat. Gusto lang natin na tugma ang iniisip ninyo sa totoong nangyari."
+   },
+   {
+    "en": "How do you feel now with this new way of looking at it? It's okay if nothing changed.",
+    "tl": "Ano po ang pakiramdam ninyo ngayon sa bagong pananaw na ito? Okay lang po kung walang nagbago."
+   }
+  ]
+ },
+ "extras": {
+  "thinkingErrors": [
+   {
+    "id": "black-and-white",
+    "name": "Black-and-white thinking",
+    "description": "Viewing things in extreme, all-or-nothing terms.",
+    "example": "If my case presentation has one mistake, I am a complete failure."
+   },
+   {
+    "id": "shoulding",
+    "name": "Shoulding",
+    "description": "Treating the way we want things to be as the way they must be.",
+    "example": "I should never feel tired on duty."
+   },
+   {
+    "id": "overgeneralization",
+    "name": "Overgeneralization",
+    "description": "Believing that one instance applies to every situation.",
+    "example": "I missed one jeepney, so nothing goes my way today."
+   },
+   {
+    "id": "catastrophizing",
+    "name": "Catastrophizing",
+    "description": "Seeing a situation as much worse than it really is.",
+    "example": "The consultant frowned at my note, so I will be kicked out of residency."
+   },
+   {
+    "id": "discounting-positive",
+    "name": "Discounting the positive",
+    "description": "Brushing aside evidence that goes against our negative automatic thoughts.",
+    "example": "The patient thanked me only because thanking doctors is polite."
+   },
+   {
+    "id": "emotional-reasoning",
+    "name": "Emotional reasoning",
+    "description": "Assuming our feelings give us reliable information about reality.",
+    "example": "I feel guilty, so I must have done something wrong."
+   },
+   {
+    "id": "fortune-telling",
+    "name": "Fortune telling",
+    "description": "Making predictions from very little information.",
+    "example": "The bank will surely reject my loan application."
+   },
+   {
+    "id": "mind-reading",
+    "name": "Mind reading",
+    "description": "Assuming we know what another person is thinking.",
+    "example": "My co-resident thinks I am lazy because I asked for help."
+   },
+   {
+    "id": "personalization",
+    "name": "Personalization",
+    "description": "Believing events that have nothing to do with us are really about us.",
+    "example": "The nurse sounded curt, so I must have annoyed her."
+   },
+   {
+    "id": "entitlement",
+    "name": "Entitlement",
+    "description": "Expecting a certain outcome because of our actions or position.",
+    "example": "After all my overtime, the department owes me the best rotation."
+   },
+   {
+    "id": "outsourcing-happiness",
+    "name": "Outsourcing happiness",
+    "description": "Letting outside factors have the final say over our emotions.",
+    "example": "I can only be happy if my family approves of my choices."
+   },
+   {
+    "id": "false-helplessness",
+    "name": "False sense of helplessness",
+    "description": "Believing we have less power than we actually do.",
+    "example": "There is nothing I can do to improve my sleep."
+   },
+   {
+    "id": "false-responsibility",
+    "name": "False sense of responsibility",
+    "description": "Believing we have more power than we actually do.",
+    "example": "If I were a better doctor, none of my patients would relapse."
+   }
+  ],
+  "errorDrill": [
+   {
+    "statement": "If I am not the best resident in my batch, then I am a total failure.",
+    "error": "black-and-white",
+    "why": "It sorts people into only two groups, best or failure, with no middle ground."
+   },
+   {
+    "statement": "Either my patient fully recovers or my treatment plan was a total waste.",
+    "error": "black-and-white",
+    "why": "It allows only complete success or complete failure."
+   },
+   {
+    "statement": "A family reunion is either perfect or a complete flop; there is nothing in between.",
+    "error": "black-and-white",
+    "why": "It allows only two extremes and ignores everything in the middle."
+   },
+   {
+    "statement": "I should be able to handle a 36-hour duty without ever getting irritable.",
+    "error": "shoulding",
+    "why": "It turns a wish about how one ought to be into a rigid rule."
+   },
+   {
+    "statement": "My siblings should call me every Sunday without my having to remind them.",
+    "error": "shoulding",
+    "why": "It insists others must act the way the speaker wants."
+   },
+   {
+    "statement": "The traffic on EDSA should not be this bad on a holiday.",
+    "error": "shoulding",
+    "why": "It demands that reality match a preference."
+   },
+   {
+    "statement": "I forgot one lab request today, so I always forget important things.",
+    "error": "overgeneralization",
+    "why": "It turns a single slip into a rule about every situation."
+   },
+   {
+    "statement": "One patient did not warm up to me, so patients never like me.",
+    "error": "overgeneralization",
+    "why": "One instance is stretched into 'never' for all patients."
+   },
+   {
+    "statement": "I burned one dish at the fiesta, so I always ruin everything I cook.",
+    "error": "overgeneralization",
+    "why": "One incident is turned into a rule about every time."
+   },
+   {
+    "statement": "A patient raised his voice at me today, so my whole career is over.",
+    "error": "catastrophizing",
+    "why": "A small event is blown up into a disaster."
+   },
+   {
+    "statement": "My phone screen cracked, so this is a complete disaster and my life is falling apart.",
+    "error": "catastrophizing",
+    "why": "A minor setback is treated as far worse than it is."
+   },
+   {
+    "statement": "I made a small dosing typo that the pharmacist caught, so this is a catastrophe that will end my career.",
+    "error": "catastrophizing",
+    "why": "A caught minor error is treated as a catastrophe."
+   },
+   {
+    "statement": "My consultant praised my write-up, but that does not count; it was just to be nice.",
+    "error": "discounting-positive",
+    "why": "It waves away praise that contradicts the negative view."
+   },
+   {
+    "statement": "I passed the boards, but that was only luck.",
+    "error": "discounting-positive",
+    "why": "It explains away a clear success."
+   },
+   {
+    "statement": "My friends invited me to their outing, but that does not count for anything; they were only being nice.",
+    "error": "discounting-positive",
+    "why": "It strips a kind act of any positive meaning."
+   },
+   {
+    "statement": "My heart is pounding in this crowded mall, so there must be real danger here.",
+    "error": "emotional-reasoning",
+    "why": "It treats a bodily and emotional reaction as proof of a fact about the situation."
+   },
+   {
+    "statement": "I feel like a burden, so I must be one.",
+    "error": "emotional-reasoning",
+    "why": "A feeling is taken as proof of a fact."
+   },
+   {
+    "statement": "I feel stupid in conferences, which proves I am not smart enough for residency.",
+    "error": "emotional-reasoning",
+    "why": "It uses a feeling as information about ability."
+   },
+   {
+    "statement": "The new chief resident will surely give me the worst schedule.",
+    "error": "fortune-telling",
+    "why": "It predicts an outcome with almost no information."
+   },
+   {
+    "statement": "It will definitely rain on our Baguio trip and ruin everything.",
+    "error": "fortune-telling",
+    "why": "It makes a confident prediction from scant facts."
+   },
+   {
+    "statement": "I will not get the scholarship, so there is no point in hoping.",
+    "error": "fortune-telling",
+    "why": "It forecasts the result before any evidence exists."
+   },
+   {
+    "statement": "The patient's family must think I am too young to know what I am doing.",
+    "error": "mind-reading",
+    "why": "It assumes knowledge of what others are thinking."
+   },
+   {
+    "statement": "My neighbour did not wave back, so she must think I am rude.",
+    "error": "mind-reading",
+    "why": "It claims to know another person's private judgement."
+   },
+   {
+    "statement": "The consultants are probably talking about how slow I am.",
+    "error": "mind-reading",
+    "why": "It assumes the content of others' thoughts without evidence."
+   },
+   {
+    "statement": "My mother is in a bad mood today, so it must be something I said.",
+    "error": "personalization",
+    "why": "It assumes another person's mood is about oneself."
+   },
+   {
+    "statement": "My seatmate on the jeepney looked sulky, so I must have done something to bother her.",
+    "error": "personalization",
+    "why": "It assumes an unrelated mood is about oneself."
+   },
+   {
+    "statement": "The group chat went quiet after my message, so it must be because of something I wrote.",
+    "error": "personalization",
+    "why": "It reads an unrelated event as being about oneself."
+   },
+   {
+    "statement": "I have been loyal to this hospital for years, so I deserve to be chosen as chief resident.",
+    "error": "entitlement",
+    "why": "It expects a specific reward because of past effort."
+   },
+   {
+    "statement": "I am the eldest, so I am entitled to the final say in every family decision.",
+    "error": "entitlement",
+    "why": "It expects a specific outcome because of one's position."
+   },
+   {
+    "statement": "I studied every night, so I am owed a perfect score.",
+    "error": "entitlement",
+    "why": "It expects an outcome as a right earned by one's actions."
+   },
+   {
+    "statement": "I cannot relax until my boss tells me my work is good.",
+    "error": "outsourcing-happiness",
+    "why": "It gives someone else control over one's emotional state."
+   },
+   {
+    "statement": "I will only feel worthwhile if my post gets lots of likes.",
+    "error": "outsourcing-happiness",
+    "why": "It hands the final say on one's mood to outside approval."
+   },
+   {
+    "statement": "My day is ruined unless my patients are all grateful.",
+    "error": "outsourcing-happiness",
+    "why": "It makes happiness depend entirely on other people's reactions."
+   },
+   {
+    "statement": "There is no use asking for a schedule change; nothing I do will make a difference.",
+    "error": "false-helplessness",
+    "why": "It underrates the influence one actually has."
+   },
+   {
+    "statement": "I cannot do anything about my stress until residency is over.",
+    "error": "false-helplessness",
+    "why": "It assumes one has no power to act now."
+   },
+   {
+    "statement": "My debts are too big; there is nothing I can do to manage them.",
+    "error": "false-helplessness",
+    "why": "It denies options that may well exist."
+   },
+   {
+    "statement": "If I had been a better daughter, my parents would never argue.",
+    "error": "false-responsibility",
+    "why": "It claims power over other people's behaviour."
+   },
+   {
+    "statement": "If I had explained things better, my patient would never have stopped his medicines.",
+    "error": "false-responsibility",
+    "why": "It assumes total control over another person's choices."
+   },
+   {
+    "statement": "If I were a stronger leader, nobody on my team would ever feel stressed.",
+    "error": "false-responsibility",
+    "why": "It overestimates how much one can control others' feelings."
+   },
+   {
+    "statement": "One senior snapped at me, so seniors here are always unkind to every first year.",
+    "error": "overgeneralization",
+    "why": "A single encounter is applied to every senior and every first year."
+   }
+  ],
+  "thoughtRecord": {
+   "case": "Kayla",
+   "event": "Forgot to call her mother on her mother's 65th birthday.",
+   "thoughts": [
+    "I'm so inconsiderate."
+   ],
+   "emotions": [
+    "Guilty",
+    "Sad"
+   ],
+   "behaviors": [
+    "Kept putting off calling her mother to apologise"
+   ],
+   "evidenceFor": [
+    "She forgot to call on a special birthday.",
+    "A few years earlier she also forgot to send her parents an anniversary card.",
+    "She does not always remember friends' special occasions."
+   ],
+   "evidenceAgainst": [
+    "She had remembered to call her parents on their birthdays every other year.",
+    "She often does kind things for friends' birthdays.",
+    "On the day she was taking her sick daughter to the doctor.",
+    "She now cares a great deal about possibly having hurt her mother.",
+    "She thought to call on the day, just not at a time when she could."
+   ],
+   "errors": [
+    "overgeneralization"
+   ],
+   "newThought": "She was busy with work and her daughter's illness and had meant to call. She can set reminders in future, but it is not the end of the world, and her mother was very understanding when she finally called.",
+   "effect": "Her guilt and sadness went away, and recalling the kind things she does for others felt good."
+  },
+  "recordSteps": [
+   "Look objectively for evidence that supports the thought, without skipping evidence or viewing it through a negative lens.",
+   "Look for evidence that does not support the thought, including facts you ignored or downplayed, and ask what you would point out to a friend.",
+   "Compare the thought with the evidence and look for thinking errors, including true facts given an exaggerated meaning; write them down.",
+   "Write a more accurate and helpful way of seeing the situation that is supported by facts, not a generic affirmation or simple rebuttal.",
+   "Notice and honestly record any effects of the new thought on your feelings and behaviours."
+  ],
+  "themes": [
+   {
+    "theme": "Hopelessness (depression, worthlessness, inadequacy, loss; withdrawal)",
+    "examples": [
+     "Nothing will ever get better for me.",
+     "I will always be this tired and empty."
+    ]
+   },
+   {
+    "theme": "Threat (anxiety, danger, uncertainty; self-protection)",
+    "examples": [
+     "I am going to fail my board exam.",
+     "Something bad will happen if I drive on the expressway."
+    ]
+   },
+   {
+    "theme": "Injustice (anger, mistreatment, rule violation; retaliation)",
+    "examples": [
+     "My senior blamed me for something I did not do.",
+     "I always get the extra work while others go home early."
+    ]
+   }
+  ],
+  "downwardArrow": {
+   "start": "The shirt looks too small.",
+   "steps": [
+    "I have overeaten lately.",
+    "I lack self-control.",
+    "I will never get where I want to be."
+   ],
+   "note": "Asking what each thought means leads to more and more distressing beliefs, revealing the real negative automatic thought that explains the shame and depression the first thought alone could not."
+  }
+ }
+}

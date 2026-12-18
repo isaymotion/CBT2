@@ -1,0 +1,1662 @@
+{
+ "n": 8,
+ "title": "Work Through Worry, Fear, and Anxiety",
+ "short": "Worry, fear, anxiety",
+ "pages": "120-141",
+ "strapline": "How fear, anxiety and worry work, the main anxiety-related conditions, and Think, Act and Be strategies, including a step-by-step exposure plan, to loosen their grip.",
+ "objectives": [
+  "After this chapter you can tell fear, anxiety and worry apart and explain why some anxiety is useful (the inverted U).",
+  "After this chapter you can map an anxiety episode as a cycle of threat-focused thoughts, anxious feelings and preventive behaviours.",
+  "After this chapter you can describe how the book presents specific phobia, social anxiety disorder, panic disorder, agoraphobia, GAD, PTSD, OCD and the quieter, everyday faces of fear.",
+  "After this chapter you can teach the Think, Act and Be strategies for anxiety, including dropping safety behaviours and paced breathing.",
+  "After this chapter you can build an exposure hierarchy with a patient and guide them up it using the four principles of effective exposure.",
+  "After this chapter you can explain, in simple terms, how the brain produces fear and how avoidance blocks new learning."
+ ],
+ "sections": [
+  {
+   "id": "intro-terminology",
+   "title": "Opening: Kendra, and a word about terminology",
+   "pages": "120-121",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Overwhelming fear is among the most disabling emotions. When it takes hold, the nervous system goes on high alert, the body gets ready to act, and it is hard to think about anything else. The chapter looks at the many forms fear takes and the tools for working through them."
+    },
+    {
+     "t": "callout",
+     "kind": "example",
+     "title": "Kendra waits for news",
+     "text": "Kendra spends a morning worrying about her mother's surgery and biopsy. She sighs, feels a tension headache coming, keeps thinking of checking her phone, and jumps when it rings. It is only a recorded sales call, and her headache gets worse. Everyone is gripped by fear at times, whether as worries about things that never happen or as panic when speaking to a group."
+    },
+    {
+     "t": "callout",
+     "kind": "box",
+     "title": "Box: A word about terminology",
+     "text": "Psychologists separate three fear words. **Fear** happens when the frightening thing is actually present. **Anxiety** is about an imagined threat that may or may not come. **Worry** is a kind of anxiety in which we go over feared outcomes again and again when a situation is uncertain. Example: Peter worries he might meet a dog on his walk to work, feels anxious when he spots one across the street, and feels intense fear when a big dog runs at him in the park. In daily speech these words are used loosely, and the chapter mostly follows everyday usage."
+    }
+   ]
+  },
+  {
+   "id": "what-is-anxiety",
+   "title": "What is anxiety?",
+   "pages": "121-123",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Too much anxiety can disable us, but too little is not good either. A certain amount pushes us to take care of the things that matter."
+    },
+    {
+     "t": "callout",
+     "kind": "example",
+     "title": "Peter and the snooze button",
+     "text": "At 6:09 a.m. Peter considers hitting snooze again. He pictures missing his train, being late for his first meeting and his boss's displeasure, so he gets up. His anxiety was the right size: enough to get him moving, not so much that it overwhelmed him or hurt his performance."
+    },
+    {
+     "t": "p",
+     "text": "Because we can imagine how our actions shape future outcomes (work, a first date, a job interview, a competition), we feel a rise in energy and motivation to do our best. Using the CBT model from chapter 1, in anxiety the **thoughts** focus on threat, the **feelings** include nervousness and fear, and the **behaviours** are efforts to stop the feared outcome."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Kendra's thoughts",
+      "Kendra's feelings",
+      "Kendra's behaviours"
+     ],
+     "rows": [
+      [
+       "What if Mom has cancer?",
+       "Anxious",
+       "Reading medical websites"
+      ],
+      [
+       "What if something goes wrong in surgery?",
+       "Tense",
+       "Pacing; checking her phone"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "text": "Each part feeds the others. Her worried thoughts raise her anxiety and tension, which bring more worried thoughts, and her feelings and behaviours reinforce each other too. Together they leave her wound up in a state of **anxious apprehension**. Worry is only one way anxiety can show itself."
+    },
+    {
+     "t": "callout",
+     "kind": "box",
+     "title": "Box: The optimal level of anxiety",
+     "text": "Over 100 years ago, Robert Yerkes and John Dodson tested how fast mice learned a lab task when wrong answers brought shocks of different strength. Very mild shocks gave slow learning, as if the mice were not motivated enough. Very strong shocks also gave slow learning, as if arousal was so high it got in the way. Plotted on a graph (arousal from low to high, performance from weak to strong), this makes an **inverted U**: rising arousal first brings more attention and interest, then optimal performance at moderate arousal, then impaired performance when anxiety is strong. People follow the same pattern. Too little or too much anxiety hurts performance; a moderate amount helps most. Coffee shows it: a moderate amount sharpens energy and focus, while a large amount leaves us shaky and overwound."
+    }
+   ]
+  },
+  {
+   "id": "many-faces",
+   "title": "The many faces of fear",
+   "pages": "124-129",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Anxiety disorders are the most common psychiatric diagnoses. DSM-5 moved OCD and PTSD out of the anxiety disorders into their own categories, but both can carry heavy anxiety and respond to similar treatments, so the chapter includes them."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Condition",
+      "How the book describes it"
+     ],
+     "rows": [
+      [
+       "Specific phobia",
+       "Excessive fear of particular stimuli (almost anything can become a feared object, but some are typical). The person may know the fear is out of proportion, yet it is still hard to shake. Avoidance is very common. Typical groups: situations (lifts, flying), natural environments (storms, heights), animals (spiders, snakes), and blood-injection-injury (giving blood, getting a shot)."
+      ],
+      [
+       "Social anxiety disorder",
+       "Some anxiety when performing or being judged is normal. It becomes a disorder when it causes great distress or leads to avoidance. Feared situations: giving a speech, talking in a group, eating in front of others, going to a party, being the centre of attention, disagreeing with someone, meeting new people. The core fear is embarrassing oneself or being thought badly of."
+      ],
+      [
+       "Panic disorder",
+       "A panic attack is a distinct spell of intense anxiety, usually with sweating, pounding heart and breathlessness, often with derealization (things seem unreal) or depersonalization (feeling detached from oneself). Most people have at least one. It is a disorder when panic leads to fear that something terrible is happening (for example, a stroke) or intense dread of the next attack."
+      ],
+      [
+       "Agoraphobia",
+       "An additional diagnosis that may fit when a person with panic avoids places where panic is likely and escape would be hard, such as bridges, cinemas (especially the middle of a row) and trains."
+      ],
+      [
+       "Generalized anxiety disorder (GAD)",
+       "Where panic is a sense of immediate danger, GAD is a more diffuse anxiety about the future. Its core is ongoing worry about many things, which the author compares to exam-week stress stretched across every part of life. The excessive, uncontrollable worry brings poor concentration, poor sleep, muscle tension and restlessness."
+      ],
+      [
+       "Posttraumatic stress disorder (PTSD)",
+       "An understandable anxiety response after trauma that threatened physical well-being: disasters, car accidents, muggings, sexual assault, combat and others. Witnessing harm to someone else, or learning of a trauma to someone close, can also lead to it."
+      ],
+      [
+       "Obsessive-compulsive disorder (OCD)",
+       "A glitch in the brain's danger-detection system. Obsessions are repeated thoughts that something bad may happen (getting sick, offending God, causing a fire, harming someone). The urge to neutralize the fear drives compulsions."
+      ],
+      [
+       "Other manifestations",
+       "Fear can shape a life even without a diagnosis, through subtle, constant fear-based choices that keep us in a life half-lived."
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "text": "Social anxiety persists partly because the fears are hard to disprove. If guests praise our wedding speech, we cannot be sure they mean it, since praise is the socially expected thing. This built-in uncertainty keeps the fear going."
+    },
+    {
+     "t": "callout",
+     "kind": "box",
+     "title": "Quotation: the balance of worry",
+     "text": "The book quotes Orsillo and Roemer (The Mindful Way Through Anxiety): being human means balancing anticipation of the future with acceptance of its uncertainty, and worry signals that this balance has been upset."
+    },
+    {
+     "t": "list",
+     "items": [
+      "PTSD symptom group 1, reimagining and reexperiencing: intrusive memories, nightmares, strong emotional reactions to reminders.",
+      "PTSD symptom group 2, avoidance: trying not to think about the trauma and avoiding people, places and things linked to it.",
+      "PTSD symptom group 3, changes in thinking and mood: seeing the world as very dangerous and oneself as powerless, difficulty trusting others, paradoxical risk-taking, fewer positive and more negative emotions.",
+      "PTSD symptom group 4, hyperarousal: a nervous system on high alert, with poor sleep and concentration and constant scanning for danger.",
+      "These reactions are typical for nearly everyone after trauma. To meet PTSD criteria they must last more than one month, a cut-off the author calls somewhat arbitrary."
+     ]
+    },
+    {
+     "t": "table",
+     "head": [
+      "OCD obsession (fear)",
+      "Compulsion"
+     ],
+     "rows": [
+      [
+       "Getting sick",
+       "Washing hands"
+      ],
+      [
+       "Having hit a pedestrian",
+       "Checking the rear-view mirror"
+      ],
+      [
+       "Having committed blasphemy",
+       "Saying a ritual prayer"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "text": "Compulsions are strongly maintained by **negative reinforcement** (chapter 7, p. 106): they bring short-term relief. Yet the person usually still feels uneasy, because nothing can prove the feared event will not happen, so the compulsion is repeated and hours a day can be lost in the **obsession-compulsion cycle**. OCD needs a specific treatment. The best-tested is **exposure and response prevention**, a type of CBT: facing the OCD fears and giving up the compulsions that keep the disorder going. The book's Resources section lists where to find it."
+    },
+    {
+     "t": "list",
+     "items": [
+      "Other manifestations of fear: holding back out of fear of success.",
+      "Avoiding reasonable risks out of fear of failure.",
+      "Living as we think others expect rather than as we want.",
+      "Avoiding the vulnerability of true intimacy.",
+      "Anger that comes from fear, such as being angry at a loved one who is late because we were worried for their safety."
+     ]
+    },
+    {
+     "t": "callout",
+     "kind": "key",
+     "title": "Key idea",
+     "text": "These fears can be so pervasive we do not notice them. Fear is meant to keep us safe, but if it steers our actions it stops us from living freely and fully. The reader is invited to look at how fear shows up in their own life."
+    }
+   ]
+  },
+  {
+   "id": "anxiety-brain",
+   "title": "Box: Anxiety and your brain",
+   "pages": "130-131",
+   "blocks": [
+    {
+     "t": "callout",
+     "kind": "box",
+     "title": "Box: Anxiety and your brain",
+     "text": "On a walk in the woods you see something slithery. Light from it reaches the retina; signals pass through the **thalamus** (the relay station) to the visual areas at the back of the brain, then to memory areas that match it to 'snake'. This is passed on to the **amygdala**, deep in the brain and central to feeling and expressing fear. The amygdala also gets input from the **hippocampus**, which handles context, so we fear the snake by our foot but not the one behind zoo glass. Thanks to the hippocampus we may even feel afraid on the next woods walk with no snake in sight. The amygdala then activates the **hypothalamus**, which switches on the sympathetic fight-or-flight response through stress hormones such as epinephrine (adrenaline). The hypothalamus also signals the **pituitary gland** to release hormones that travel to the **adrenal glands** on top of the kidneys, which release more stress hormones such as cortisol. This coordinated response has kept our species alive by letting us spot and move away from threats."
+    },
+    {
+     "t": "p",
+     "text": "Learning when danger is low is just as adaptive as learning to fear. That new learning needs new information, and anxiety-driven avoidance blocks it. Someone who always avoids dogs after being knocked down by one as a child never learns that the early experience was not typical. Mindfulness and CBT techniques for fear retrain these brain areas to respond differently to what scares us."
+    }
+   ]
+  },
+  {
+   "id": "think",
+   "title": "Think: cognitive strategies",
+   "pages": "129-133",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "When fear is switched on, our thoughts tend to frighten us further. Gripped by fear on a plane, we may become sure it will crash, which raises fear and keeps the cycle going. Challenging anxious thoughts interrupts this feedback loop."
+    },
+    {
+     "t": "callout",
+     "kind": "caution",
+     "title": "A note of caution",
+     "text": "When anxiety is overwhelming, it is hard or impossible to reason ourselves down. Cognitive techniques work best before anxiety takes over and when combined with behavioural and mindfulness techniques."
+    },
+    {
+     "t": "list",
+     "items": [
+      "**Remember that anxiety is not dangerous.** We often fear anxiety itself, but however unpleasant, it does no harm, and fear of anxiety only adds anxiety. Even in a severe episode, the physical, mental and emotional symptoms will not hurt you.",
+      "**Reassess the likelihood of danger.** Fear insists the bad thing will happen, but anxiety disorders by definition involve fears that are unrealistic for the actual risk, so the real chance is low. Use the chapter 5 Core Belief form (p. 79): how strong is the evidence for it, is there evidence against it, has it happened before and how often? If you find thinking errors, re-rate the likelihood.",
+      "**Reassess the severity of threat.** Sometimes the error is about how bad the outcome would be. Joe feared it would be terrible if listeners saw he was nervous. He accepted they might notice his shaky voice or hands but decided it would not matter much, since nervous speakers he had heard had not lowered his view of them or of their talks.",
+      "**Why worry?** Worry is a hard habit partly because we believe we should worry. We tell ourselves that worrying solves problems, prepares us for bad news, proves that we care, improves how things turn out, and keeps us motivated. These beliefs are generally false. Imagining the worst does not spare us pain if it happens, and we suffer needlessly over countless worries that never come true. Seeing that worry is futile makes it easier to redirect our thoughts.",
+      "**Test your predictions.** This sits where cognitive and behavioural methods meet. Name a specific fear about how a situation will go, then design a way to check whether the forecast was right."
+     ]
+    },
+    {
+     "t": "callout",
+     "kind": "example",
+     "title": "Lily tests her prediction",
+     "text": "Lily, socially anxious at work, was sure colleagues would ignore and even criticize her ideas if she spoke in a meeting. She wrote her predictions down, then spoke up. People looked a little surprised, but no one criticized her, and her supervisor asked her to lead a subgroup on her proposal. Afterwards she wrote down the actual outcome next to her prediction."
+    },
+    {
+     "t": "p",
+     "text": "As chapter 5 showed, core beliefs can bend our memories in their favour. Writing down predictions that turned out wrong helps us encode and remember information that goes against our expectations. Testing predictions is closely linked to exposure."
+    }
+   ]
+  },
+  {
+   "id": "act",
+   "title": "Act: behavioural strategies",
+   "pages": "133-135",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Changing how we respond to anxiety-provoking situations lets us learn new behaviours that reduce fear."
+    },
+    {
+     "t": "p",
+     "text": "**Approach what you fear.** Facing fears directly is called **exposure therapy** and is the antidote to the avoidance that keeps anxiety alive. It assumes the feared thing is not truly risky: facing a dog that actually bites will not cure a phobia of animals. Hundreds of studies show exposure is a powerful tool against overblown anxiety."
+    },
+    {
+     "t": "list",
+     "items": [
+      "Exposure lowers anxiety by letting the nervous system learn the danger is exaggerated.",
+      "It builds confidence that we can face fears without being overwhelmed.",
+      "It reinforces the awareness that anxiety is not dangerous."
+     ]
+    },
+    {
+     "t": "p",
+     "text": "**Face your physical manifestations of fear.** Anxiety about anxiety is an added problem, especially in panic disorder, where people fear panic-like body sensations. Someone may avoid running because breathlessness and a pounding heart feel like panic. Avoiding sensations strengthens the fear and makes us more sensitive to them. Exposure helps here too: jumping jacks to bring on breathlessness, spinning in a chair for dizziness, warm clothes to cause sweating. Repeating these reduces fear of the sensations."
+    },
+    {
+     "t": "p",
+     "text": "**Let go of safety behaviours.** When we must do something frightening, we often add behaviours meant to stop the feared outcome. Example from the book: writing out and reading a whole talk for fear of going blank. Others:"
+    },
+    {
+     "t": "list",
+     "items": [
+      "Keeping hands in pockets at social events in case they shake.",
+      "Being overly careful not to offend anyone.",
+      "Travelling with a companion only because of anxiety.",
+      "Triple-checking an e-mail for mistakes before sending."
+     ]
+    },
+    {
+     "t": "table",
+     "head": [
+      "Problem with safety behaviours",
+      "What it means"
+     ],
+     "rows": [
+      [
+       "They keep the fear going",
+       "They teach us that things would have gone badly without them, so both the behaviour and the fear persist."
+      ],
+      [
+       "They can hurt performance",
+       "A capable speaker who leans too hard on notes cannot engage the audience."
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "text": "Many safety behaviours do nothing at all, but we cannot discover this while we keep doing them, a bit like clinging to a lucky charm. Combining prediction testing with dropping a safety behaviour directly tests whether it is needed."
+    }
+   ]
+  },
+  {
+   "id": "be",
+   "title": "Be: mindfulness strategies",
+   "pages": "135-137",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Mindfulness helps with fear through both its present focus and its acceptance. The book suggests reading chapter 6 first."
+    },
+    {
+     "t": "p",
+     "text": "**Train the breath.** Breathing mirrors anxiety: it is slow and steady at ease and quick and shallow in fear, often without our noticing. To feel the contrast, take several fast, deep breaths, then breathe in slowly and out more slowly still. Once aware of the breath, practise relaxed breathing:"
+    },
+    {
+     "t": "steps",
+     "items": [
+      "Breathe in gently for a count of two.",
+      "Breathe out slowly for a count of five.",
+      "Pause for a count of three after the out-breath.",
+      "Repeat from step 1 for 5 to 10 minutes, once or twice a day."
+     ]
+    },
+    {
+     "t": "p",
+     "text": "Regular practice makes relaxed breathing easier to use when it is most needed. When anxiety starts rising, come back to the breath."
+    },
+    {
+     "t": "p",
+     "text": "**Focus on the present.** Anxiety drags our attention toward what may happen. With practice we can train the mind to return to now, and as it lets go of fears about the future, anxiety eases. Use the senses: really notice what you see, feel and so on. There is no need to push anxiety away, which does not work anyway. Just return attention to immediate experience whenever it drifts to worries."
+    },
+    {
+     "t": "p",
+     "text": "**Direct your attention outward.** Panic, social anxiety and illness anxiety in particular turn attention inward: to symptoms, heart rate, worrying sensations, how we come across. This self-focus intensifies anxiety. Mindfulness trains attention outward: what people nearby are doing, how the sky looks right now, the shape of a familiar tree we never really noticed. This interrupts self-focus and opens a richer experience of life."
+    },
+    {
+     "t": "p",
+     "text": "**Accept that what you're afraid of could happen.** Part of what feeds fear and worry is inner resistance to a bad outcome. We cannot be sure how things will go, yet we keep trying to steer them. If we admit we cannot control the result (the talk could go badly, our health could fail, an accident could happen, someone we love could be harmed), the strain eases. Expect anxiety to rise first, which is probably why we dodge this step. Peace can follow once we stop clutching at control we never actually had."
+    },
+    {
+     "t": "p",
+     "text": "**Embrace uncertainty.** Along the same lines, we can admit, and even welcome, that life is uncertain. Not knowing can be scary, most of all when we want everything under control, yet it can feel freeing to go along with a life that keeps changing and surprising us. As this is the world we live in, we can choose to welcome it."
+    }
+   ]
+  },
+  {
+   "id": "exposure-therapy",
+   "title": "Practicing exposure therapy",
+   "pages": "137-140",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Deciding to face fears is easier than doing it, so a clear structure helps a great deal. Good exposure has four features:"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Principle",
+      "Meaning"
+     ],
+     "rows": [
+      [
+       "Intentional",
+       "Approach fears on purpose. This teaches the brain more than merely not fleeing when we bump into the fear by chance."
+      ],
+      [
+       "Progressive",
+       "Start with easier items and move gradually to harder ones."
+      ],
+      [
+       "Prolonged",
+       "Stay with the fear rather than escaping, so new learning can happen."
+      ],
+      [
+       "Repetitive",
+       "Facing the fear many times disarms it."
+      ]
+     ]
+    },
+    {
+     "t": "steps",
+     "items": [
+      "Create a list of ways to face your fear, varied in difficulty. Be creative and include many different triggering situations.",
+      "Rate how hard each would be. Estimate the distress you would feel, usually on a 0-10 scale, or another scale if you prefer.",
+      "Arrange the items from most to least difficult. This ordered list is your **hierarchy**; a spreadsheet makes it easy to handle. Look for big gaps (such as 2 to 7) and add intermediate items by making items easier or harder. Doing a hard activity with a loved one first can make it manageable and ease the move to doing it alone.",
+      "Plan and complete your first exposures. Schedule a specific time for one item of low to moderate difficulty: easy enough to succeed, hard enough to feel good about. Follow the four principles, especially staying through the discomfort. Anxiety need not vanish, but it should at least start to fall before you stop. Escaping tends to strengthen fear. Avoid safety behaviours, including compulsions in OCD.",
+      "Keep working up the hierarchy. Repeat each item until it feels more manageable. Keep sessions near enough together for learning to build: daily beats weekly. But tighter is not always better: four sessions crammed into one day probably help less than one session on each of four days in a row."
+     ]
+    },
+    {
+     "t": "callout",
+     "kind": "example",
+     "title": "Jason's driving hierarchy (shortened)",
+     "text": "Jason wanted to overcome his fear of driving. His list, from hardest to easiest: expressway alone (9), expressway with a friend (7), driving to work (6), to the grocery store (5), around his neighbourhood (4), sitting in the driver's seat of a parked car (2)."
+    },
+    {
+     "t": "p",
+     "text": "Move up when ready. The process is like climbing a ladder: success on lower rungs supports success higher up. If a harder exercise cannot be finished, go back to a lower one for more practice, then try again. It is normal for fear to rise and fall from one session to the next, often unexplained, so a passing setback should not put you off course; keep following the plan. Revisit the principles as needed, and bring in any Think Act Be strategy, such as accepting discomfort. Exposure not only lowers fear but also increases willingness and ability to tolerate discomfort."
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "title": "Chapter summary and homework",
+   "pages": "140-141",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Fear can run our lives if we allow it. The chapter covered common anxiety conditions, other ways anxiety colours experience, and Think Act Be strategies for reclaiming life from overwhelming anxiety. The strategies combine well, for example accepting the feared outcome during exposure while also testing predictions about how it will go. A systematic exposure programme turns the resolve to conquer fear into real progress."
+    },
+    {
+     "t": "steps",
+     "items": [
+      "Draw a CBT diagram of your fear: thoughts, feelings, behaviours and how they connect.",
+      "Look for subtle ways fear affects you that are not obvious at first.",
+      "Pick strategies from Think, Act and Be to practise over the coming days.",
+      "If you have specific fears suited to exposure, start at step 1 of the plan and work through it consistently.",
+      "Balance the hard work of facing fear with steady self-care (chapter 10)."
+     ]
+    }
+   ]
+  }
+ ],
+ "highYield": [
+  {
+   "text": "Fear is a response to a present threat, anxiety to an imagined one that may not happen, and worry is repeated thinking about feared outcomes under uncertainty.",
+   "page": 121
+  },
+  {
+   "text": "Some anxiety is useful: performance follows an inverted U, best at moderate arousal and worse with too little or too much (Yerkes and Dodson).",
+   "page": 123
+  },
+  {
+   "text": "In the CBT model of anxiety, thoughts focus on threat, feelings are nervousness and fear, and behaviours try to prevent the feared outcome; each part reinforces the others.",
+   "page": 122
+  },
+  {
+   "text": "Anxiety disorders are the most common psychiatric diagnoses. DSM-5 moved OCD and PTSD to their own categories, but both involve strong anxiety and respond to similar treatment.",
+   "page": 124
+  },
+  {
+   "text": "Panic disorder involves fear that something terrible is happening during attacks or intense dread of the next attack; avoiding hard-to-escape places may warrant an added diagnosis of agoraphobia.",
+   "page": 125
+  },
+  {
+   "text": "PTSD symptoms (reexperiencing, avoidance, changes in thinking and mood, hyperarousal) are near-universal after trauma; for PTSD they must last more than one month.",
+   "page": 127
+  },
+  {
+   "text": "OCD compulsions are kept alive by negative reinforcement, yet relief is incomplete, so the cycle repeats. The best-tested treatment is exposure and response prevention.",
+   "page": 128
+  },
+  {
+   "text": "Avoidance blocks the new learning the brain needs to recognise that danger is low; CBT and mindfulness retrain fear circuits.",
+   "page": 131
+  },
+  {
+   "text": "Cognitive strategies work best before anxiety peaks and combined with behavioural and mindfulness methods; reasoning alone fails in overwhelming anxiety.",
+   "page": 131
+  },
+  {
+   "text": "Anxiety is uncomfortable but not dangerous, and fearing anxiety only produces more of it.",
+   "page": 131
+  },
+  {
+   "text": "Exposure is the antidote to avoidance: it teaches that the danger is exaggerated, builds confidence, and shows anxiety is not dangerous. It assumes the feared thing is not truly risky.",
+   "page": 133
+  },
+  {
+   "text": "Safety behaviours maintain fear by crediting them for the good outcome, and they can impair performance; dropping them while testing predictions shows whether they are needed.",
+   "page": 135
+  },
+  {
+   "text": "Relaxed breathing: in for 2, out for 5, pause for 3; 5 to 10 minutes once or twice a day.",
+   "page": 136
+  },
+  {
+   "text": "Effective exposure is intentional, progressive, prolonged and repetitive.",
+   "page": 137
+  },
+  {
+   "text": "Start exposure with a low-to-moderate item, stay until anxiety at least begins to fall, practise daily rather than weekly, and spread sessions over days rather than cramming them into one day.",
+   "page": 139
+  },
+  {
+   "text": "Setbacks and session-to-session variation in fear are normal; step back down the hierarchy if needed and keep working the plan.",
+   "page": 140
+  }
+ ],
+ "cases": [
+  {
+   "name": "Kendra",
+   "page": 120,
+   "summary": "Kendra spends a morning worrying about her mother's surgery and biopsy result. She sighs, develops a tension headache, keeps checking her phone and reads medical websites, and startles when a sales call rings. Her thoughts, feelings and behaviours are mapped in a CBT diagram.",
+   "lesson": "Worried thoughts, anxious tension and checking or pacing feed one another, creating a tightly wound state of anxious apprehension."
+  },
+  {
+   "name": "Peter",
+   "page": 121,
+   "summary": "Peter illustrates the terms: he worries he might see a dog, feels anxious seeing one across the street and feels fear when one runs at him. Later he weighs hitting snooze, imagines being late and his boss's reaction, and gets up.",
+   "lesson": "The right amount of anxiety motivates us without overwhelming us; fear, anxiety and worry differ in whether the threat is present, imagined or repeatedly rehearsed."
+  },
+  {
+   "name": "Joe",
+   "page": 132,
+   "summary": "Joe thought it would be terrible if listeners saw he was nervous during a talk. He admitted they might notice his voice or shaking hands, but remembered that nervous speakers had not lowered his opinion of them.",
+   "lesson": "Reassess how bad an outcome would really be, not only how likely it is."
+  },
+  {
+   "name": "Lily",
+   "page": 133,
+   "summary": "Lily expected colleagues to ignore and criticize her ideas if she spoke in a meeting. She wrote down her predictions, spoke up, met no criticism and was asked to lead a subgroup. She then recorded the real outcome against her prediction.",
+   "lesson": "Testing predictions, and writing down when they prove false, helps the mind encode evidence that goes against anxious beliefs."
+  },
+  {
+   "name": "Jason",
+   "page": 139,
+   "summary": "Jason, afraid of driving, built a hierarchy from sitting in a parked car (2) through neighbourhood, grocery and work drives up to the expressway alone (9).",
+   "lesson": "A hierarchy rates graded exposure tasks by expected discomfort so the person can climb step by step."
+  }
+ ],
+ "techniques": [
+  {
+   "id": "c8-anxiety-not-dangerous",
+   "name": "Remember that anxiety is not dangerous",
+   "strand": "think",
+   "problems": [
+    "anxiety",
+    "panic"
+   ],
+   "what": "We often come to fear anxiety itself. Reminding ourselves that anxiety, however unpleasant, does no harm stops the extra layer of fear that only adds more anxiety.",
+   "how": [
+    "Notice when you are afraid of the anxiety itself, not only the situation.",
+    "Remind yourself that the physical, mental and emotional symptoms will not hurt you.",
+    "Hold onto this even during a severe bout, and let the symptoms be there."
+   ],
+   "page": 131,
+   "patient_en": "Anxiety can feel awful, but it cannot harm you. When we get scared of the anxiety itself, it grows bigger. If you remind yourself that these feelings are uncomfortable but safe, they lose some of their power.",
+   "patient_tl": "Talagang hindi komportable ang anxiety, pero hindi po ito makakasama sa inyo. Kapag natakot tayo sa mismong kaba, lalo lang itong lumalaki. Kapag pinaalalahanan ninyo ang sarili na 'hindi ito delikado, lilipas din ito,' unti-unting humihina ang hawak nito."
+  },
+  {
+   "id": "c8-reassess-likelihood",
+   "name": "Reassess the likelihood of danger",
+   "strand": "think",
+   "problems": [
+    "anxiety",
+    "worry",
+    "panic"
+   ],
+   "what": "Fear convinces us the feared event will happen, but anxiety disorders involve fears out of line with the real risk. Weighing the evidence lets us re-rate how likely the outcome truly is.",
+   "how": [
+    "Write down the feared outcome and how likely it feels.",
+    "Use the Core Belief form from chapter 5: list evidence for and against.",
+    "Ask whether it has happened before and how often.",
+    "Look for thinking errors, then re-rate the likelihood in light of the evidence."
+   ],
+   "page": 131,
+   "patient_en": "When we are anxious, the bad thing feels almost certain. Let's look at it like a detective: what is the evidence for it, what is against it, and how often has it really happened before? Then we can rate again how likely it truly is.",
+   "patient_tl": "Kapag kinakabahan tayo, parang siguradong mangyayari ang kinatatakutan natin. Tingnan po natin ito na parang detective: ano ang ebidensya na mangyayari ito, ano ang ebidensya na hindi, at gaano kadalas ba talaga itong nangyari dati? Pagkatapos, i-rate natin ulit kung gaano ito ka-posible."
+  },
+  {
+   "id": "c8-reassess-severity",
+   "name": "Reassess the severity of threat",
+   "strand": "think",
+   "problems": [
+    "anxiety",
+    "worry"
+   ],
+   "what": "Sometimes the thinking error is about how bad an outcome would be rather than how likely. Checking how serious it would really be shrinks catastrophic predictions.",
+   "how": [
+    "Name the outcome you see as terrible.",
+    "Ask how bad it would actually be if it happened.",
+    "Recall how you judge others when the same thing happens to them.",
+    "Re-rate how serious the outcome would be."
+   ],
+   "page": 132,
+   "patient_en": "Sometimes the fear is not that something will happen, but that it would be a disaster. Let's ask how bad it would really be. When you see someone else looking nervous in a talk, do you think less of them? Probably not, and others likely see you the same way.",
+   "patient_tl": "Minsan, ang takot natin ay hindi lang na mangyayari ito, kundi na sobrang grabe kapag nangyari. Tanungin po natin: gaano ba talaga kalala? Kapag may nakita kayong kinakabahan habang nagsasalita sa harap, bumababa ba ang tingin ninyo sa kanya? Malamang hindi, at ganoon din ang tingin ng iba sa inyo."
+  },
+  {
+   "id": "c8-why-worry",
+   "name": "Why worry? (question the value of worry)",
+   "strand": "think",
+   "problems": [
+    "worry",
+    "anxiety"
+   ],
+   "what": "Worry is hard to stop because we believe it helps: that it solves problems, prevents surprise, shows care, makes things turn out well or motivates us. Seeing that these beliefs are generally false makes it easier to redirect thoughts.",
+   "how": [
+    "List what you believe worry does for you.",
+    "Check each belief: does worrying really solve, protect, show care or motivate?",
+    "Notice that imagining the worst does not reduce the pain if it happens, and most worries never come true.",
+    "When you see worry as futile, gently redirect your attention."
+   ],
+   "page": 132,
+   "patient_en": "Many of us think worrying keeps us prepared or shows we care. But worrying does not stop bad things, and if they happen it hurts just as much. Meanwhile we suffer over many things that never happen. Seeing this helps us let go of worry.",
+   "patient_tl": "Marami sa atin ang naniniwala na ang pag-aalala ay paghahanda o patunay na nagmamalasakit tayo. Pero hindi po napipigilan ng pag-aalala ang masamang mangyari, at kung mangyari man, ganoon pa rin kasakit. Samantala, nahihirapan tayo sa maraming bagay na hindi naman nangyayari. Kapag nakita natin ito, mas madaling bitawan ang pag-aalala."
+  },
+  {
+   "id": "c8-test-predictions",
+   "name": "Test your predictions",
+   "strand": "think",
+   "problems": [
+    "anxiety",
+    "worry"
+   ],
+   "what": "Sitting between cognitive and behavioural approaches, this turns a specific fearful forecast into an experiment. Writing down when predictions fail helps us remember evidence that goes against our beliefs.",
+   "how": [
+    "Identify a specific fear about how a situation will turn out.",
+    "Write down your predictions before the situation.",
+    "Do the feared thing as planned, ideally without safety behaviours.",
+    "Afterwards, write the actual outcome beside your prediction and compare."
+   ],
+   "page": 133,
+   "patient_en": "Let's treat your fear as a guess that we can test. Write down what you expect to happen, then do the thing and write down what really happened. Our minds tend to forget when our fears were wrong, so writing it down helps the lesson stick.",
+   "patient_tl": "Ituring po natin ang takot ninyo bilang hula na puwede nating subukan. Isulat ninyo kung ano ang inaasahan ninyong mangyayari, gawin ninyo, tapos isulat kung ano talaga ang nangyari. Madalas nakakalimutan ng isip natin kapag mali pala ang kinatakutan natin, kaya mahalagang isulat."
+  },
+  {
+   "id": "c8-approach-fear",
+   "name": "Approach what you fear (exposure)",
+   "strand": "act",
+   "problems": [
+    "anxiety",
+    "panic",
+    "worry"
+   ],
+   "what": "Exposure therapy means facing feared things directly; it counters the avoidance that maintains anxiety. It teaches the nervous system the danger is exaggerated, builds confidence and shows that anxiety is not dangerous. It assumes the feared thing is not actually risky.",
+   "how": [
+    "Check that the feared situation is not truly dangerous.",
+    "Choose a situation you have been avoiding.",
+    "Face it on purpose and stay with it.",
+    "Repeat, using the step-by-step exposure plan."
+   ],
+   "page": 133,
+   "patient_en": "Avoiding what scares us keeps the fear alive. When we face it step by step, our body learns the danger was smaller than we thought, and we learn we can handle the anxiety. This only applies to things that are not really dangerous.",
+   "patient_tl": "Kapag iniiwasan natin ang kinatatakutan natin, lalo itong tumatagal. Kapag hinarap natin ito nang paunti-unti, natututo ang katawan na mas maliit pala ang panganib, at natututo tayong kaya natin ang kaba. Para lang po ito sa mga bagay na hindi naman talaga delikado."
+  },
+  {
+   "id": "c8-face-sensations",
+   "name": "Face your physical manifestations of fear",
+   "strand": "act",
+   "problems": [
+    "panic",
+    "anxiety"
+   ],
+   "what": "Fear of anxiety-like body sensations, common in panic disorder, grows when we avoid them. Deliberately bringing on the sensations again and again lowers fear of them.",
+   "how": [
+    "Notice which body sensations you fear or avoid (breathlessness, racing heart, dizziness, sweating).",
+    "Choose a way to bring one on, such as jumping jacks, spinning in a chair or wearing warm clothes.",
+    "Let the sensation be there without escaping.",
+    "Repeat until the sensation feels less frightening."
+   ],
+   "page": 134,
+   "patient_en": "If a racing heart or shortness of breath scares you, avoiding exercise or heat makes you more sensitive to them. We can practise bringing those feelings on safely, like doing jumping jacks or spinning in a chair, so your body learns they are not dangerous.",
+   "patient_tl": "Kung natatakot kayo kapag bumibilis ang tibok ng puso o hinihingal, lalo po kayong nagiging sensitibo kapag iniiwasan ninyo ang ehersisyo o init. Puwede nating sadyang gawin ang mga pakiramdam na iyon, gaya ng jumping jacks o pag-ikot sa upuan, para matutunan ng katawan na hindi ito delikado."
+  },
+  {
+   "id": "c8-drop-safety-behaviours",
+   "name": "Let go of safety behaviours",
+   "strand": "act",
+   "problems": [
+    "anxiety",
+    "panic"
+   ],
+   "what": "Safety behaviours are things we add to a feared situation to prevent the feared outcome. They keep fear alive by taking credit for the good outcome and can impair performance. Dropping them, combined with prediction testing, shows whether they are needed.",
+   "how": [
+    "List what you do 'just in case' in feared situations.",
+    "Predict what will happen if you drop one.",
+    "Do the situation without that safety behaviour.",
+    "Compare the outcome with your prediction."
+   ],
+   "page": 134,
+   "patient_en": "Many of us do little things to feel safe, like reading every word from notes or checking an e-mail three times. These teach us that things would have gone wrong without them. Trying without them shows you that you can manage, and often that they were never needed.",
+   "patient_tl": "Marami po sa atin ang may maliliit na ginagawa para maramdamang ligtas, gaya ng pagbasa ng bawat salita sa notes o pag-check ng email nang tatlong beses. Itinuturo nito sa atin na kung wala ang mga iyon, papalpak tayo. Kapag sinubukan ninyong wala ang mga ito, makikita ninyong kaya ninyo, at madalas hindi pala kailangan."
+  },
+  {
+   "id": "c8-exposure-hierarchy",
+   "name": "Build and climb an exposure hierarchy",
+   "strand": "act",
+   "problems": [
+    "anxiety",
+    "panic",
+    "worry"
+   ],
+   "what": "A structured exposure plan: list feared situations, rate their difficulty, order them into a hierarchy and work up from low-to-moderate items, following the principles of intentional, progressive, prolonged and repetitive exposure.",
+   "how": [
+    "List many varied ways to face the fear.",
+    "Rate each 0-10 for expected distress.",
+    "Order them into a hierarchy and fill big gaps with in-between items.",
+    "Schedule a low-to-moderate item and stay until anxiety begins to drop, without safety behaviours or compulsions.",
+    "Repeat each step (daily is better than weekly) until manageable, then move up; drop back a step if needed."
+   ],
+   "page": 137,
+   "patient_en": "We will make a ladder of situations, from slightly scary to very scary, and rate each from 0 to 10. You start low, stay until the fear starts to settle, and repeat it on several days before climbing to the next step. Bad days are normal, and we just keep going.",
+   "patient_tl": "Gagawa po tayo ng hagdan ng mga sitwasyon, mula sa medyo nakakatakot hanggang sa pinakanakakatakot, at bibigyan natin ng score mula 0 hanggang 10. Magsisimula kayo sa mababa, mananatili hanggang humupa nang kaunti ang takot, at uulitin ito sa ilang araw bago umakyat sa susunod. Normal ang may araw na mahirap, tuloy lang po tayo."
+  },
+  {
+   "id": "c8-train-breath",
+   "name": "Train the breath",
+   "strand": "be",
+   "problems": [
+    "anxiety",
+    "panic",
+    "stress"
+   ],
+   "what": "Breathing mirrors anxiety, fast and sharp when afraid and slow when calm. Daily paced-breathing practice makes relaxed breathing easier to use when anxiety rises.",
+   "how": [
+    "Breathe in gently for a count of two.",
+    "Breathe out slowly for a count of five.",
+    "Pause for a count of three.",
+    "Repeat for 5 to 10 minutes once or twice a day, and return to the breath when anxiety starts rising."
+   ],
+   "page": 135,
+   "patient_en": "When we are scared, our breathing becomes quick and sharp, often without us noticing. Try this: breathe in for two, out slowly for five, then pause for three. Practise it daily for a few minutes, so it is ready when you need it.",
+   "patient_tl": "Kapag natatakot tayo, bumibilis at umiikli ang paghinga natin, madalas hindi natin napapansin. Subukan po ninyo ito: huminga nang marahan sa bilang na dalawa, huminga palabas nang dahan-dahan sa bilang na lima, tapos huminto sa bilang na tatlo. Gawin ninyo ito araw-araw nang ilang minuto para handa kayo kapag kailangan."
+  },
+  {
+   "id": "c8-focus-present",
+   "name": "Focus on the present",
+   "strand": "be",
+   "problems": [
+    "anxiety",
+    "worry"
+   ],
+   "what": "Anxiety drags attention into the future. Bringing attention back to the present through the senses loosens anxiety's grip, without trying to push the anxiety away.",
+   "how": [
+    "Notice when your mind has jumped to future fears.",
+    "Use your senses: what do you see, hear, feel right now?",
+    "Do not fight the anxiety; just rest attention on immediate experience.",
+    "When it wanders back to worries, gently bring it back."
+   ],
+   "page": 136,
+   "patient_en": "Anxiety pulls our mind into tomorrow. We can gently bring it back to now by noticing what we see, hear and feel. No need to push the anxiety away. Just keep coming back to this moment.",
+   "patient_tl": "Hinihila po ng anxiety ang isip natin papunta sa bukas. Puwede natin itong ibalik nang dahan-dahan sa ngayon sa pamamagitan ng pagpansin sa nakikita, naririnig at nararamdaman natin. Hindi kailangang itaboy ang kaba. Balik lang tayo nang balik sa kasalukuyan."
+  },
+  {
+   "id": "c8-attention-outward",
+   "name": "Direct your attention outward",
+   "strand": "be",
+   "problems": [
+    "panic",
+    "anxiety"
+   ],
+   "what": "Panic, social anxiety and illness anxiety turn attention onto ourselves, which intensifies anxiety. Training attention outward to the world interrupts self-focus and enriches experience.",
+   "how": [
+    "Notice when attention is fixed on your symptoms, heart rate or how you are coming across.",
+    "Shift it outward: what are people around you doing?",
+    "Notice details like the sky right now or the shape of a familiar tree.",
+    "Return attention outward whenever it turns back inward."
+   ],
+   "page": 136,
+   "patient_en": "When anxious, we watch our own heartbeat or how we look to others, and that makes things worse. Try turning your attention outside: the people around you, the sky, a tree you pass every day. It breaks the cycle and helps you enjoy the moment.",
+   "patient_tl": "Kapag kinakabahan, binabantayan natin ang tibok ng puso o kung ano ang tingin sa atin ng iba, at lalo itong lumalala. Subukan po ninyong ilipat ang atensyon sa labas: ang mga tao sa paligid, ang langit, ang punong dinadaanan ninyo araw-araw. Napuputol nito ang ikot ng kaba."
+  },
+  {
+   "id": "c8-accept-could-happen",
+   "name": "Accept that what you're afraid of could happen",
+   "strand": "be",
+   "problems": [
+    "worry",
+    "anxiety"
+   ],
+   "what": "Mental resistance and attempts to control uncertain outcomes keep fear going. Accepting that the feared thing could happen raises anxiety at first, then brings more peace as we let go of control we never had.",
+   "how": [
+    "Name the outcome you keep trying to control.",
+    "Acknowledge honestly that it could happen.",
+    "Expect anxiety to rise at first and allow it.",
+    "Notice the ease that comes from letting go of control."
+   ],
+   "page": 137,
+   "patient_en": "A lot of worry comes from trying to control what we cannot. If we admit that the bad thing could happen, it may feel scarier at first. But over time we feel more at peace, because we stop fighting for a control we never really had.",
+   "patient_tl": "Maraming pag-aalala ang galing sa pagsubok na kontrolin ang hindi natin kontrolado. Kapag tinanggap natin na puwedeng mangyari ang kinatatakutan, baka mas nakakatakot ito sa simula. Pero kalaunan, mas payapa po tayo, kasi tumitigil na tayong ipaglaban ang kontrol na wala naman talaga sa atin."
+  },
+  {
+   "id": "c8-embrace-uncertainty",
+   "name": "Embrace uncertainty",
+   "strand": "be",
+   "problems": [
+    "worry",
+    "anxiety"
+   ],
+   "what": "Acknowledging and even welcoming life's built-in uncertainty, rather than demanding control, can feel liberating because it fits how life really is.",
+   "how": [
+    "Notice your wish to know and control how things will go.",
+    "Remind yourself that life is fluid, surprising and unpredictable.",
+    "Practise welcoming not knowing, instead of fighting it."
+   ],
+   "page": 137,
+   "patient_en": "None of us really knows how things will turn out. That can feel scary, but it can also feel freeing when we stop demanding certainty. Since uncertainty is part of life, we can practise welcoming it.",
+   "patient_tl": "Wala po talagang nakakaalam kung paano magtatapos ang mga bagay. Nakakatakot iyon, pero puwede rin itong maging nakakagaan kapag tumigil tayong humingi ng kasiguraduhan. Dahil bahagi ng buhay ang hindi tiyak, puwede nating sanaying tanggapin ito."
+  }
+ ],
+ "homework": [
+  {
+   "id": "c8h1",
+   "text": "Draw a CBT diagram of your fear, showing your thoughts, feelings and behaviours and how they connect.",
+   "page": 141
+  },
+  {
+   "id": "c8h2",
+   "text": "Look for subtle, less obvious ways that fear is affecting your life.",
+   "page": 141
+  },
+  {
+   "id": "c8h3",
+   "text": "Choose strategies from Think, Act and Be and practise them over the coming days.",
+   "page": 141
+  },
+  {
+   "id": "c8h4",
+   "text": "If you have a specific fear suited to exposure, start with step 1 of the exposure plan and work through it consistently.",
+   "page": 141
+  },
+  {
+   "id": "c8h5",
+   "text": "Balance facing your fears with regular self-care (see chapter 10).",
+   "page": 141
+  },
+  {
+   "id": "c8h6",
+   "text": "Practise relaxed breathing (in 2, out 5, pause 3) for 5 to 10 minutes once or twice daily.",
+   "page": 136
+  }
+ ],
+ "glossary": [
+  {
+   "term": "Fear",
+   "def": "The emotion felt when the frightening thing is actually present.",
+   "page": 121
+  },
+  {
+   "term": "Anxiety",
+   "def": "A response to an imagined threat that may or may not happen.",
+   "page": 121
+  },
+  {
+   "term": "Worry",
+   "def": "A type of anxiety in which feared outcomes are thought about over and over in uncertain situations.",
+   "page": 121
+  },
+  {
+   "term": "Inverted U",
+   "def": "The shape of the arousal-performance curve: performance is best at moderate arousal and worse at low or high levels.",
+   "page": 123
+  },
+  {
+   "term": "Derealization",
+   "def": "During panic, the sense that things are not real.",
+   "page": 125
+  },
+  {
+   "term": "Depersonalization",
+   "def": "During panic, feeling detached from one's own experience.",
+   "page": 125
+  },
+  {
+   "term": "Agoraphobia",
+   "def": "An additional diagnosis that may apply when someone with panic avoids places where panic could happen and escape would be hard.",
+   "page": 126
+  },
+  {
+   "term": "Obsession-compulsion cycle",
+   "def": "Repeated feared thoughts lead to compulsions that bring brief, incomplete relief, so the compulsion is repeated, sometimes for hours a day.",
+   "page": 128
+  },
+  {
+   "term": "Exposure and response prevention",
+   "def": "The best-tested CBT treatment for OCD: facing OCD fears and giving up the compulsions that maintain it.",
+   "page": 128
+  },
+  {
+   "term": "Amygdala",
+   "def": "A deep brain structure central to feeling and expressing fear and other emotions.",
+   "page": 130
+  },
+  {
+   "term": "Hippocampus",
+   "def": "A brain area crucial for context, telling the amygdala whether a threat in a given setting is real.",
+   "page": 130
+  },
+  {
+   "term": "Exposure therapy",
+   "def": "Deliberately and gradually facing feared things; the antidote to avoidance.",
+   "page": 133
+  },
+  {
+   "term": "Safety behaviours",
+   "def": "Actions added to a feared situation to prevent the feared outcome; they maintain fear and can impair performance.",
+   "page": 134
+  },
+  {
+   "term": "Hierarchy",
+   "def": "An ordered list of exposure activities rated by expected distress, usually 0-10.",
+   "page": 138
+  }
+ ],
+ "cards": [
+  {
+   "q": "How does the book distinguish fear, anxiety and worry?",
+   "a": "Fear occurs with the feared thing present; anxiety concerns an imagined threat that may not happen; worry is a form of anxiety involving repeated thinking about feared outcomes under uncertainty.",
+   "page": 121
+  },
+  {
+   "q": "Why is a little anxiety a good thing?",
+   "a": "It motivates us to take care of what matters, as when Peter's anxiety about being late got him out of bed without overwhelming him.",
+   "page": 121
+  },
+  {
+   "q": "In the CBT model of anxiety, what do the thoughts, feelings and behaviours focus on?",
+   "a": "Thoughts focus on threat, feelings include nervousness and fear, and behaviours aim to prevent the feared outcome.",
+   "page": 122
+  },
+  {
+   "q": "What did Yerkes and Dodson find, and what shape does it make?",
+   "a": "Mice learned slowly with both the mildest and strongest shocks and best in between, an inverted U relating arousal to performance.",
+   "page": 123
+  },
+  {
+   "q": "What everyday example illustrates the inverted U in humans?",
+   "a": "Coffee: a moderate amount boosts energy and focus, a large amount makes us jittery and overstimulated.",
+   "page": 123
+  },
+  {
+   "q": "Why does the chapter include OCD and PTSD although DSM-5 removed them from the anxiety disorders?",
+   "a": "Both often involve strong anxiety and respond to treatment approaches similar to those for the anxiety disorders.",
+   "page": 124
+  },
+  {
+   "q": "Name the four typical groups of specific phobia.",
+   "a": "Situations, natural environments, animals, and blood-injection-injury.",
+   "page": 124
+  },
+  {
+   "q": "Why can social anxiety be hard to disconfirm?",
+   "a": "Social situations are uncertain; even praise may be just the polite thing to say, so we can never be sure others did not judge us.",
+   "page": 125
+  },
+  {
+   "q": "When does panic become panic disorder?",
+   "a": "When attacks lead to fear that something terrible is happening, such as a stroke, or to intense dread of the next attack.",
+   "page": 125
+  },
+  {
+   "q": "What avoidance may justify adding a diagnosis of agoraphobia?",
+   "a": "Avoiding situations where panic is likely and escape would be difficult, such as bridges, cinemas (mid-row) and trains.",
+   "page": 126
+  },
+  {
+   "q": "How does GAD differ from panic disorder?",
+   "a": "Panic reflects a sense of immediate danger; GAD is diffuse, continual worry about many future events, with poor concentration, poor sleep, muscle tension and restlessness.",
+   "page": 126
+  },
+  {
+   "q": "What are the four groups of post-trauma symptoms the book lists?",
+   "a": "Reimagining and reexperiencing, avoidance, changes in thinking and mood, and hyperarousal.",
+   "page": 127
+  },
+  {
+   "q": "What duration is needed for PTSD?",
+   "a": "The symptoms must last more than one month, a criterion the author calls somewhat arbitrary.",
+   "page": 127
+  },
+  {
+   "q": "Why do people with OCD keep repeating compulsions?",
+   "a": "Compulsions are negatively reinforced by relief, but the unease returns because nothing can prove the feared event will not happen.",
+   "page": 128
+  },
+  {
+   "q": "List the 'other manifestations' of fear outside the disorders.",
+   "a": "Fear of success, fear of failure blocking reasonable risks, living by others' expectations, avoiding intimacy's vulnerability, and anger that springs from fear.",
+   "page": 129
+  },
+  {
+   "q": "What role does the hippocampus play in fear?",
+   "a": "It supplies context, so we fear a snake by our foot but not behind zoo glass, and may make us uneasy in a place where we once met danger.",
+   "page": 130
+  },
+  {
+   "q": "Why does avoidance keep fear going, according to the brain sidebar?",
+   "a": "Learning that danger is low needs new information, and avoidance prevents the brain from getting it.",
+   "page": 131
+  },
+  {
+   "q": "When do cognitive strategies for anxiety work best?",
+   "a": "Before anxiety takes over and in combination with behavioural and mindfulness techniques.",
+   "page": 131
+  },
+  {
+   "q": "What questions help reassess the likelihood of danger?",
+   "a": "How strong is the evidence for it, is there evidence against it, and has it happened before and how often?",
+   "page": 132
+  },
+  {
+   "q": "What five beliefs keep people worrying?",
+   "a": "That worry helps find solutions, prevents being blindsided, shows we care, makes things turn out well, and motivates us.",
+   "page": 132
+  },
+  {
+   "q": "Why write down the result of a prediction test?",
+   "a": "Core beliefs can distort memory, so recording disconfirmed predictions helps us encode and remember contrary evidence.",
+   "page": 133
+  },
+  {
+   "q": "Give three ways exposure lowers anxiety.",
+   "a": "It teaches the nervous system the danger is exaggerated, builds confidence we can face fears, and reinforces that anxiety is not dangerous.",
+   "page": 134
+  },
+  {
+   "q": "Give three exercises for facing feared body sensations.",
+   "a": "Jumping jacks for breathlessness, spinning in a chair for dizziness, and wearing warm clothes to sweat.",
+   "page": 134
+  },
+  {
+   "q": "What are the two main problems with safety behaviours?",
+   "a": "They make us believe things would have gone badly without them, maintaining fear, and they can impair performance.",
+   "page": 135
+  },
+  {
+   "q": "Describe the relaxed-breathing pattern.",
+   "a": "In for two, out slowly for five, pause for three; repeat 5 to 10 minutes, once or twice a day.",
+   "page": 136
+  },
+  {
+   "q": "Which anxiety states especially benefit from directing attention outward?",
+   "a": "Panic, social anxiety and illness anxiety, which all drive self-focus.",
+   "page": 136
+  },
+  {
+   "q": "Why might accepting that a feared event could happen raise anxiety at first?",
+   "a": "Facing the possibility directly is uncomfortable, which is probably why we avoid it; afterwards it can bring peace as we let go of control.",
+   "page": 137
+  },
+  {
+   "q": "What are the four principles of effective exposure?",
+   "a": "Intentional, progressive, prolonged and repetitive.",
+   "page": 137
+  },
+  {
+   "q": "Which hierarchy item should you start with?",
+   "a": "One of low to moderate difficulty, easy enough to succeed and hard enough to feel good about.",
+   "page": 139
+  },
+  {
+   "q": "Is it better to do four exposure sessions in one day or one a day for four days?",
+   "a": "Four consecutive days is probably better; sessions should be close enough to build learning, but not crammed together.",
+   "page": 139
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A man feels his heart race as a large dog charges toward him. Which term fits best?",
+   "options": [
+    "Worry",
+    "Anxiety",
+    "Fear",
+    "Obsession"
+   ],
+   "answer": 2,
+   "why": "Fear occurs when the frightening thing is actually present.",
+   "page": 121
+  },
+  {
+   "q": "In the Yerkes-Dodson pattern, performance is best at:",
+   "options": [
+    "Moderate arousal",
+    "The lowest arousal",
+    "The highest arousal",
+    "Any level, as arousal does not matter"
+   ],
+   "answer": 0,
+   "why": "Performance traces an inverted U, peaking at moderate arousal.",
+   "page": 123
+  },
+  {
+   "q": "Which is NOT one of the typical groups of specific phobia listed by the book?",
+   "options": [
+    "Animals",
+    "Blood-injection-injury",
+    "Natural environments",
+    "Fear of success"
+   ],
+   "answer": 3,
+   "why": "Fear of success is one of the 'other manifestations' of fear, not a specific phobia group.",
+   "page": 124
+  },
+  {
+   "q": "A 30-year-old call-centre agent has sudden spells of pounding heart and breathlessness, is sure she is having a stroke, and now dreads the next attack. Most consistent with:",
+   "options": [
+    "Generalized anxiety disorder",
+    "Panic disorder",
+    "Specific phobia",
+    "PTSD"
+   ],
+   "answer": 1,
+   "why": "Panic becomes a disorder when it brings fear that something terrible is happening or dread of the next attack.",
+   "page": 125
+  },
+  {
+   "q": "A patient with panic now refuses to ride the MRT or sit mid-row in cinemas because escape would be hard. The book says this avoidance may warrant:",
+   "options": [
+    "A diagnosis of OCD",
+    "A diagnosis of GAD",
+    "An additional diagnosis of agoraphobia",
+    "No further consideration"
+   ],
+   "answer": 2,
+   "why": "Avoiding hard-to-escape places where panic might occur may warrant an added agoraphobia diagnosis.",
+   "page": 126
+  },
+  {
+   "q": "For PTSD criteria, post-trauma symptoms must last:",
+   "options": [
+    "More than one week",
+    "More than two weeks",
+    "More than six months",
+    "More than one month"
+   ],
+   "answer": 3,
+   "why": "The book notes the somewhat arbitrary requirement of more than one month.",
+   "page": 127
+  },
+  {
+   "q": "A teacher checks her rear-view mirror repeatedly, afraid she hit a pedestrian, and still feels uneasy afterward. The book's best-tested treatment is:",
+   "options": [
+    "Exposure and response prevention",
+    "Relaxed breathing alone",
+    "Reassurance from family",
+    "Avoiding driving"
+   ],
+   "answer": 0,
+   "why": "OCD requires a specific treatment; the best-tested is exposure and response prevention.",
+   "page": 128
+  },
+  {
+   "q": "Why do OCD compulsions keep being repeated?",
+   "options": [
+    "They fully remove the fear",
+    "They are punished",
+    "They are negatively reinforced but leave lingering uncertainty",
+    "They are positively reinforced by praise"
+   ],
+   "answer": 2,
+   "why": "Relief reinforces them, but the person cannot be sure the feared thing will not happen, so unease returns.",
+   "page": 128
+  },
+  {
+   "q": "Which brain structure lets us fear a snake on the trail but not one behind zoo glass?",
+   "options": [
+    "Thalamus",
+    "Hippocampus",
+    "Pituitary gland",
+    "Adrenal glands"
+   ],
+   "answer": 1,
+   "why": "The hippocampus provides context to the amygdala.",
+   "page": 130
+  },
+  {
+   "q": "A patient in the middle of a severe panic attack tries to argue himself calm and fails. The book's explanation is that:",
+   "options": [
+    "Cognitive strategies are useless for anxiety",
+    "He needs more evidence",
+    "Reasoning alone is hard when overwhelmed; cognitive tools work best earlier and combined with other methods",
+    "He should suppress the thoughts"
+   ],
+   "answer": 2,
+   "why": "The book cautions that cognitive techniques work best before anxiety takes over and alongside behavioural and mindfulness methods.",
+   "page": 131
+  },
+  {
+   "q": "Joe accepts that listeners may notice his shaky voice but decides it would not matter much. He is:",
+   "options": [
+    "Reassessing the severity of threat",
+    "Reassessing the likelihood of danger",
+    "Using a safety behaviour",
+    "Directing attention outward"
+   ],
+   "answer": 0,
+   "why": "Joe re-examined how bad the outcome would be, not how likely.",
+   "page": 132
+  },
+  {
+   "q": "A nursing student writes out every word of her case presentation and reads it, fearing she will go blank. This is best described as:",
+   "options": [
+    "Exposure",
+    "Embracing uncertainty",
+    "A safety behaviour",
+    "Testing predictions"
+   ],
+   "answer": 2,
+   "why": "The book gives scripting a whole talk as a classic safety behaviour, which can also impair engagement with the audience.",
+   "page": 134
+  },
+  {
+   "q": "A patient avoids jogging because breathlessness feels like panic. A strategy from the book is to:",
+   "options": [
+    "Keep avoiding exercise",
+    "Do jumping jacks to bring on breathlessness repeatedly",
+    "Breathe into a bag",
+    "Only exercise with a companion"
+   ],
+   "answer": 1,
+   "why": "Facing physical manifestations of fear through repeated induction lowers fear of the sensations.",
+   "page": 134
+  },
+  {
+   "q": "The relaxed breathing pattern in the book is:",
+   "options": [
+    "In 4, hold 4, out 4",
+    "In 5, out 2, pause 3",
+    "In 3, out 3, no pause",
+    "In 2, out 5, pause 3"
+   ],
+   "answer": 3,
+   "why": "Breathe in for two, out for five, pause for three, for 5 to 10 minutes once or twice daily.",
+   "page": 136
+  },
+  {
+   "q": "Which of these is NOT one of the four principles of effective exposure?",
+   "options": [
+    "Distracting",
+    "Progressive",
+    "Prolonged",
+    "Intentional"
+   ],
+   "answer": 0,
+   "why": "The four principles are intentional, progressive, prolonged and repetitive.",
+   "page": 137
+  },
+  {
+   "q": "A patient's hierarchy jumps from a 2 to a 7. What does the book advise?",
+   "options": [
+    "Start at the 7",
+    "Delete the 7",
+    "Add intermediate items, for example by doing a hard step with a loved one first",
+    "Wait until the anxiety disappears"
+   ],
+   "answer": 2,
+   "why": "Fill big gaps by adjusting items to be easier or harder, such as doing a hard step with a loved one.",
+   "page": 138
+  },
+  {
+   "q": "During an exposure, when is it reasonable to end the session?",
+   "options": [
+    "As soon as anxiety rises",
+    "Only after anxiety is fully gone",
+    "When anxiety has at least begun to decrease",
+    "After exactly five minutes"
+   ],
+   "answer": 2,
+   "why": "Anxiety need not vanish, but it should at least start to fall; escaping reinforces fear.",
+   "page": 139
+  },
+  {
+   "q": "A patient cannot finish a high hierarchy step and feels more afraid this week for no clear reason. Best advice:",
+   "options": [
+    "Stop exposure entirely",
+    "Return to a lower step for more practice and keep working the plan",
+    "Skip to the top step",
+    "Add safety behaviours"
+   ],
+   "answer": 1,
+   "why": "Fear levels vary between sessions; drop back a step, practise, then try again.",
+   "page": 140
+  }
+ ],
+ "tagalog": {
+  "title": "Harapin ang Pag-aalala, Takot, at Anxiety",
+  "points": [
+   "Magkakaiba ang takot (nandiyan na ang kinatatakutan), anxiety (iniisip na panganib na baka mangyari o hindi), at pag-aalala (paulit-ulit na pag-iisip sa masamang posibleng mangyari).",
+   "Kailangan natin ng katamtamang kaba para kumilos. Kapag sobrang kaunti o sobrang dami, bumababa ang ating performance.",
+   "Sa anxiety, nagpapalakas sa isa't isa ang nakakatakot na isip, ang kaba sa katawan, at ang mga ginagawa natin para makaiwas.",
+   "Maraming mukha ang takot: phobia, social anxiety, panic, GAD, PTSD, OCD, at mga tahimik na takot na pumipigil sa atin mabuhay nang buo.",
+   "Hindi delikado ang anxiety. Hindi komportable, pero hindi ito makakasakit sa atin.",
+   "Ang pag-iwas ang nagpapanatili sa takot. Ang unti-unting pagharap (exposure) ang lunas dito.",
+   "Ang mga 'safety behavior' ay nagpapaniwala sa atin na kung wala ang mga ito, papalpak tayo. Subukang bitawan ang mga ito.",
+   "Ang marahang paghinga, pagbalik sa kasalukuyan, at pagtingin sa labas ng sarili ay nakakatulong na pakalmahin ang kaba.",
+   "Ang pagtanggap na puwedeng mangyari ang kinatatakutan at na hindi tiyak ang buhay ay nagdadala ng kapayapaan sa katagalan.",
+   "Ang mabisang exposure ay sinasadya, paunti-unti, matagal (hindi tumatakas), at paulit-ulit, gamit ang hagdan ng mga sitwasyon mula madali hanggang mahirap."
+  ],
+  "phrases": [
+   {
+    "en": "What you are feeling is anxiety. It is uncomfortable, but it is not dangerous.",
+    "tl": "Anxiety po ang nararamdaman ninyo. Hindi ito komportable, pero hindi ito delikado."
+   },
+   {
+    "en": "Let's draw how your thoughts, feelings and actions feed each other.",
+    "tl": "Iguhit po natin kung paano nagpapalakas sa isa't isa ang iniisip, nararamdaman at ginagawa ninyo."
+   },
+   {
+    "en": "What is the evidence that this will really happen? Has it happened before?",
+    "tl": "Ano po ang ebidensya na mangyayari talaga ito? Nangyari na ba ito dati?"
+   },
+   {
+    "en": "If it did happen, how bad would it really be?",
+    "tl": "Kung mangyari man po, gaano ba talaga kalala?"
+   },
+   {
+    "en": "Write down what you expect, then we will compare it with what actually happens.",
+    "tl": "Isulat po ninyo ang inaasahan ninyo, tapos ikukumpara natin sa talagang nangyari."
+   },
+   {
+    "en": "Avoiding it gives quick relief, but it keeps the fear alive.",
+    "tl": "Kapag iniiwasan, gumagaan agad ang pakiramdam, pero lalong tumatagal ang takot."
+   },
+   {
+    "en": "Let's list situations from easiest to hardest and rate each one from 0 to 10.",
+    "tl": "Ilista po natin ang mga sitwasyon mula pinakamadali hanggang pinakamahirap, at bigyan ng score mula 0 hanggang 10."
+   },
+   {
+    "en": "Stay in the situation until the fear starts to go down a little.",
+    "tl": "Manatili po kayo sa sitwasyon hanggang bumaba nang kaunti ang takot."
+   },
+   {
+    "en": "This time, try it without your 'just in case' habit.",
+    "tl": "Ngayon po, subukan ninyong gawin nang wala ang nakasanayang 'para sigurado.'"
+   },
+   {
+    "en": "Breathe in for two, out slowly for five, and pause for three.",
+    "tl": "Huminga po kayo sa bilang na dalawa, huminga palabas nang dahan-dahan sa lima, at huminto sa tatlo."
+   },
+   {
+    "en": "Notice what you can see and hear around you right now.",
+    "tl": "Pansinin po ninyo ang nakikita at naririnig ninyo sa paligid ngayon."
+   },
+   {
+    "en": "A harder day is normal. We go back one step and keep going.",
+    "tl": "Normal po ang may mas mahirap na araw. Babalik tayo ng isang hakbang at magpapatuloy."
+   }
+  ]
+ },
+ "extras": {
+  "fearTypes": [
+   {
+    "id": "specific-phobia",
+    "name": "Specific phobia",
+    "features": "Excessive fear of particular objects or situations, often recognised by the person as out of proportion, with very common avoidance. Typical groups are situations, natural environments, animals and blood-injection-injury.",
+    "page": 124
+   },
+   {
+    "id": "social-anxiety",
+    "name": "Social anxiety disorder",
+    "features": "Anxiety in social or evaluative situations strong enough to cause great distress or avoidance, driven by fear of embarrassment or being judged badly; hard to disprove because of social uncertainty.",
+    "page": 124
+   },
+   {
+    "id": "panic",
+    "name": "Panic disorder",
+    "features": "Discrete spells of intense anxiety with physical symptoms and sometimes derealization or depersonalization, leading to fear that something terrible is happening or dread of the next attack. Avoiding hard-to-escape places where panic may strike can warrant an added agoraphobia diagnosis.",
+    "page": 125
+   },
+   {
+    "id": "gad",
+    "name": "Generalized anxiety disorder (GAD)",
+    "features": "Diffuse, continual, excessive and uncontrollable worry about many future matters, with poor concentration, trouble sleeping, muscle tension and restlessness.",
+    "page": 126
+   },
+   {
+    "id": "ptsd",
+    "name": "Posttraumatic stress disorder (PTSD)",
+    "features": "After a trauma threatening physical well-being (experienced, witnessed or learned about for someone close): reexperiencing, avoidance, changes in thinking and mood, and hyperarousal lasting more than one month.",
+    "page": 126
+   },
+   {
+    "id": "ocd",
+    "name": "Obsessive-compulsive disorder (OCD)",
+    "features": "Repeated thoughts that something bad may happen, with an irresistible urge to neutralize the fear through compulsions that give brief, incomplete relief.",
+    "page": 127
+   }
+  ],
+  "fearDrill": [
+   {
+    "vignette": "A 24-year-old seaman from Mariveles refuses to go up the ship's ladder or any high deck, though he admits his fear makes no sense.",
+    "type": "specific-phobia",
+    "why": "Excessive fear of a specific stimulus (heights, a natural environment) that the person sees as overblown, with avoidance."
+   },
+   {
+    "vignette": "A college student in Manila faints at the sight of needles and has skipped her required vaccination for two years.",
+    "type": "specific-phobia",
+    "why": "Blood-injection-injury is one of the typical groups of specific phobia, and avoidance is very common."
+   },
+   {
+    "vignette": "A Grab driver will not take passengers to buildings where he would have to ride a lift, so he loses many bookings.",
+    "type": "specific-phobia",
+    "why": "Fear of a particular situation (lifts) with avoidance fits the book's description of specific phobia."
+   },
+   {
+    "vignette": "A new nurse eats lunch alone in the locker room because she is terrified her co-workers will judge how she eats.",
+    "type": "social-anxiety",
+    "why": "Eating in front of others is a typical feared social situation, driven by fear of being thought badly of."
+   },
+   {
+    "vignette": "An accountant in Makati keeps quiet in every meeting and skips office Christmas parties, fearing he will say something embarrassing.",
+    "type": "social-anxiety",
+    "why": "Talking in groups and going to parties are typical feared situations; the distress leads to avoidance."
+   },
+   {
+    "vignette": "A bride-to-be is so afraid of disagreeing with her wedding coordinator or meeting new relatives that she has stopped attending planning meetings.",
+    "type": "social-anxiety",
+    "why": "Disagreeing with someone and meeting new people are listed feared social situations."
+   },
+   {
+    "vignette": "A jeepney passenger suddenly sweats, feels her heart pounding and things seem unreal; now she fears it was a stroke and dreads it happening again.",
+    "type": "panic",
+    "why": "Panic with derealization becomes a disorder when it brings fear of catastrophe and dread of the next attack."
+   },
+   {
+    "vignette": "A call-centre agent felt detached from her own body during a spell of racing heart and breathlessness and now constantly expects another.",
+    "type": "panic",
+    "why": "Depersonalization plus intense dread of future attacks fits the book's description of panic disorder."
+   },
+   {
+    "vignette": "A 35-year-old market vendor had a sudden spell on a bus: pounding heart, sweating and breathlessness. He was sure he was dying, and now he spends each day dreading the next attack.",
+    "type": "panic",
+    "why": "A discrete spell of intense anxiety with physical symptoms, plus fear that something terrible is happening and dread of the next attack, is panic disorder."
+   },
+   {
+    "vignette": "A mother in Quezon City worries all day about her children's grades, money, typhoons and her parents' health, sleeps badly and feels constantly tense.",
+    "type": "gad",
+    "why": "Continual, excessive worry about many things with poor sleep and muscle tension is the core of GAD."
+   },
+   {
+    "vignette": "An OFW's wife cannot stop worrying about everything from bills to her husband's safety, cannot concentrate at work and feels restless most days.",
+    "type": "gad",
+    "why": "Diffuse, uncontrollable worry about future events with poor concentration and restlessness fits GAD."
+   },
+   {
+    "vignette": "A college student worries almost daily about her grades, her parents' finances, the weather and her own health. She cannot switch it off, struggles to concentrate and feels tense and restless.",
+    "type": "gad",
+    "why": "Continual, uncontrollable worry about a wide range of things, with poor concentration, tension and restlessness, is the core of GAD."
+   },
+   {
+    "vignette": "Two months after typhoon floods swept away his house, a farmer has nightmares, avoids the river, and jumps at every loud sound.",
+    "type": "ptsd",
+    "why": "Reexperiencing, avoidance and hyperarousal after a natural disaster, lasting more than one month, fits PTSD."
+   },
+   {
+    "vignette": "Six weeks after witnessing a fatal road accident on the expressway, a tricycle driver feels the world is very dangerous, trusts no one and keeps scanning for danger.",
+    "type": "ptsd",
+    "why": "Witnessing trauma can lead to PTSD; changes in thinking and hyperarousal for more than a month fit the book's picture."
+   },
+   {
+    "vignette": "Three months after being robbed at knifepoint in a jeepney, a man has intrusive memories of the event, avoids the street where it happened, sleeps badly and is always scanning for danger.",
+    "type": "ptsd",
+    "why": "A mugging is a threat to physical well-being; reexperiencing, avoidance and hyperarousal lasting more than one month fit PTSD."
+   },
+   {
+    "vignette": "A housewife washes her hands dozens of times a day, afraid of getting sick, yet still feels uneasy after each wash.",
+    "type": "ocd",
+    "why": "An obsession about illness neutralized by a compulsion that brings incomplete relief is the OCD cycle."
+   },
+   {
+    "vignette": "A devout parishioner repeats a set prayer many times an hour because she fears she has committed blasphemy.",
+    "type": "ocd",
+    "why": "Fear of offending God relieved by a ritual prayer is one of the book's obsession-compulsion examples."
+   },
+   {
+    "vignette": "A man keeps turning back to check that the stove is off because he fears causing a fire. Each check brings only brief relief, and he is soon uneasy again.",
+    "type": "ocd",
+    "why": "A repeated fear of something bad happening (a fire) neutralized by a compulsion that gives incomplete relief is the obsession-compulsion cycle."
+   }
+  ],
+  "safetyDrill": [
+   {
+    "behavior": "Before a ward presentation, a resident writes every sentence on cards and reads them word for word.",
+    "isSafety": true,
+    "why": "Scripting a whole talk to avoid going blank is the book's example of a safety behaviour."
+   },
+   {
+    "behavior": "At a party, a man keeps his hands in his pockets all night in case they tremble.",
+    "isSafety": true,
+    "why": "Hiding hands in case they shake is listed in the book as a safety behaviour."
+   },
+   {
+    "behavior": "A woman only goes to the mall if her sister comes, purely because she is afraid to go alone.",
+    "isSafety": true,
+    "why": "Travelling with a companion only because of anxiety is a safety behaviour."
+   },
+   {
+    "behavior": "An employee re-reads a routine e-mail three times for errors before sending.",
+    "isSafety": true,
+    "why": "Triple-checking an e-mail is one of the book's safety behaviour examples."
+   },
+   {
+    "behavior": "A new employee agrees with everything colleagues say so that no one could possibly be offended.",
+    "isSafety": true,
+    "why": "Being overly cautious not to offend anyone is a safety behaviour that keeps social fear alive."
+   },
+   {
+    "behavior": "A man with panic sits only in aisle seats at church so he can leave quickly if panic starts.",
+    "isSafety": true,
+    "why": "It is done to prevent a feared outcome and teaches him that disaster was avoided only because of it."
+   },
+   {
+    "behavior": "A woman afraid of fainting carries a bottle of water and holds onto walls whenever she walks in crowds.",
+    "isSafety": true,
+    "why": "Behaviours added to prevent a feared outcome maintain the belief that without them things would go badly."
+   },
+   {
+    "behavior": "A student avoids eye contact during class recitation so she will not see anyone judging her.",
+    "isSafety": true,
+    "why": "It is meant to prevent the feared judgement and keeps her from learning that the fear is exaggerated."
+   },
+   {
+    "behavior": "A speaker afraid his voice will tremble grips the lectern tightly and never lets go during the talk.",
+    "isSafety": true,
+    "why": "It is added to stop a feared sign of anxiety from showing, which keeps the fear alive and cannot be tested while he does it."
+   },
+   {
+    "behavior": "A nurse afraid of being asked a question she cannot answer insists that a colleague stand beside her during every handover, only because of her anxiety.",
+    "isSafety": true,
+    "why": "Having a companion only because of anxiety is one of the book's safety behaviours."
+   },
+   {
+    "behavior": "Someone afraid of blushing wears heavy make-up and a high collar to every meeting.",
+    "isSafety": true,
+    "why": "Concealing feared signs of anxiety to prevent judgement is a safety behaviour."
+   },
+   {
+    "behavior": "A man afraid of choking at a dinner with his boss orders only soft food and cuts it into tiny pieces.",
+    "isSafety": true,
+    "why": "It is added to prevent a feared outcome in a scary situation, so he never learns the fear was exaggerated."
+   },
+   {
+    "behavior": "A resident who dreads speaking volunteers to give a short, unscripted talk at journal club and stays with it until her anxiety starts to ease.",
+    "isSafety": false,
+    "why": "Facing the feared situation on purpose, without a script, and staying through discomfort is exposure, not a safety behaviour."
+   },
+   {
+    "behavior": "A man afraid of driving sits in the driver's seat of his parked car for 20 minutes on purpose.",
+    "isSafety": false,
+    "why": "This is intentional, graded exposure, the antidote to avoidance."
+   },
+   {
+    "behavior": "A woman with panic does jumping jacks to bring on breathlessness and stays with the feeling.",
+    "isSafety": false,
+    "why": "Deliberately inducing feared sensations is exposure to physical manifestations of fear."
+   },
+   {
+    "behavior": "A socially anxious employee writes her predictions, speaks up in a meeting, then records what really happened.",
+    "isSafety": false,
+    "why": "This is prediction testing combined with approach, as Lily did."
+   },
+   {
+    "behavior": "A man afraid of flying watches the clouds and the people around him during turbulence instead of monitoring his heartbeat.",
+    "isSafety": false,
+    "why": "Turning attention outward is a Be strategy for self-focused anxiety; it is not a measure to prevent a feared catastrophe."
+   },
+   {
+    "behavior": "A woman whose mind keeps leaping to what might go wrong before an interview brings her attention back to what she can see and hear in the room.",
+    "isSafety": false,
+    "why": "Focusing on the present is a mindfulness strategy from the chapter, not an act meant to avert the feared outcome."
+   },
+   {
+    "behavior": "A man with a fear of lifts rides one floor up alone and stays in the lift until his anxiety starts to fall.",
+    "isSafety": false,
+    "why": "Facing the fear on purpose and staying until anxiety begins to decrease is effective exposure."
+   },
+   {
+    "behavior": "Before a speech, a person practises slow breathing (in 2, out 5, pause 3) as part of her daily routine.",
+    "isSafety": false,
+    "why": "Regular breath training is a Be strategy from the chapter, not a measure to prevent a feared catastrophe."
+   }
+  ],
+  "exposurePrinciples": [
+   "Intentional: approach your fears on purpose rather than just not fleeing when you meet them by chance.",
+   "Progressive: begin with easier items and move up gradually to harder ones.",
+   "Prolonged: stay with the fear instead of escaping so that new learning can take place.",
+   "Repetitive: face the fear many times to disarm it.",
+   "Only use exposure for things that are not genuinely dangerous.",
+   "Stay through the discomfort until anxiety at least starts to fall; it need not disappear completely.",
+   "Do not use safety behaviours, including compulsions in OCD, during exposure.",
+   "Space sessions close enough for learning to build (daily beats weekly), but spread them over days rather than cramming several into one day.",
+   "Expect fear to vary between sessions; drop back a step if needed and keep working the plan.",
+   "Combine exposure with other Think Act Be strategies, such as accepting discomfort and testing predictions."
+  ],
+  "exposureSteps": [
+   "Create a varied list of ways to face your fear, from easy to difficult.",
+   "Rate how difficult each would be, usually on a 0-10 distress scale.",
+   "Arrange the items in order of difficulty to form your hierarchy, and add in-between items to fill large gaps.",
+   "Plan and complete your first exposures: schedule a specific time for a low-to-moderate item and stay until anxiety begins to drop, without safety behaviours.",
+   "Continue working up the hierarchy: repeat each step until manageable, then climb, returning to a lower step if a harder one cannot be finished."
+  ],
+  "ladderExample": {
+   "fear": "Fear of speaking up during morning endorsement at the hospital",
+   "steps": [
+    {
+     "activity": "Read a short case summary aloud alone in my room",
+     "discomfort": 1
+    },
+    {
+     "activity": "Present one patient to a trusted co-resident over coffee",
+     "discomfort": 3
+    },
+    {
+     "activity": "Ask one question during endorsement",
+     "discomfort": 4
+    },
+    {
+     "activity": "Give a brief update on one patient at endorsement with a friend beside me",
+     "discomfort": 5
+    },
+    {
+     "activity": "Give the update on my patients at endorsement on my own",
+     "discomfort": 6
+    },
+    {
+     "activity": "Present a full case to consultants using only keyword notes",
+     "discomfort": 8
+    },
+    {
+     "activity": "Present at grand rounds and answer questions without a script",
+     "discomfort": 10
+    }
+   ]
+  },
+  "cycleExamples": [
+   {
+    "obsession": "Fear of getting sick",
+    "compulsion": "Washing hands"
+   },
+   {
+    "obsession": "Fear of having hit a pedestrian",
+    "compulsion": "Checking the rear-view mirror"
+   },
+   {
+    "obsession": "Fear of having committed blasphemy",
+    "compulsion": "Saying a ritual prayer"
+   }
+  ],
+  "terms": [
+   {
+    "term": "Fear",
+    "meaning": "What we feel when the frightening thing is actually in front of us."
+   },
+   {
+    "term": "Anxiety",
+    "meaning": "A reaction to an imagined threat that may or may not come true."
+   },
+   {
+    "term": "Worry",
+    "meaning": "A kind of anxiety in which we keep going over feared outcomes when a situation is uncertain."
+   }
+  ]
+ }
+}

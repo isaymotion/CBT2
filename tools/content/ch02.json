@@ -1,0 +1,1124 @@
+{
+ "n": 2,
+ "title": "Goal Setting",
+ "short": "Goal setting",
+ "pages": "18-31",
+ "strapline": "How to turn dissatisfaction into clear, meaningful, realistic goals by reviewing your strengths and each major area of life.",
+ "objectives": [
+  "After this chapter you can explain three ways good goals help treatment: motivation, persistence through obstacles, and a yardstick for progress.",
+  "After this chapter you can coach a patient to make goals specific, moderately challenging, personally meaningful and realistic.",
+  "After this chapter you can guide a strengths review and a structured review of the six life domains with their guiding questions.",
+  "After this chapter you can help a patient phrase relationship goals in terms of what they can control.",
+  "After this chapter you can explain, in simple words, the limbic system's role in emotion and why CBT can change the brain.",
+  "After this chapter you can assign the goal-setting homework and explain why writing and sharing goals helps."
+ ],
+ "sections": [
+  {
+   "id": "jeff-intro",
+   "title": "Why start with goals: Jeff's first session",
+   "pages": "18-19",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "CBT can help many conditions, but before applying it we must decide what we want to change. This chapter is about finding the goals to work toward."
+    },
+    {
+     "t": "callout",
+     "kind": "example",
+     "title": "Case: Jeff",
+     "text": "Jeff came in with major depression and sleep problems after a long, serious illness. The author first gathered a full picture: key relationships, family of origin, work history and other areas. Jeff could name some strengths but spoke of them in the past tense, as if about another person. The author then asked what feeling better would actually look like: what he would do more or less of, and how his relationships would change. By the end of the first session Jeff felt hopeful, even a little excited, for the first time in a long while. Setting goals had turned dissatisfaction into determination."
+    }
+   ]
+  },
+  {
+   "id": "benefits",
+   "title": "The benefits of compelling goals",
+   "pages": "19",
+   "blocks": [
+    {
+     "t": "list",
+     "items": [
+      "**Direction and commitment.** A clear picture of where we are heading makes it easier to commit to the changes needed, like a climber who can see the summit and keeps going.",
+      "**Staying the course.** Goals keep us going when obstacles appear and push us to find ways around them. Jeff had put off exercise because he was unsure what he could manage after his illness; once he committed to exercising three times a week, he worked out a programme that suited him.",
+      "**Measuring progress.** Goals give a standard for judging whether treatment is working. Jeff and the author returned to his goals throughout therapy to check he was moving toward them."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "good-goals",
+   "title": "Goals that set us up for success",
+   "pages": "19-21",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Some goals work better than others. Keep these principles in mind, especially when thinking about how anxiety or depression is affecting life."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Principle",
+      "Meaning",
+      "Weak vs stronger (new examples)"
+     ],
+     "rows": [
+      [
+       "Be specific",
+       "You should be able to tell when you have reached the goal, so make it as objective and measurable as possible.",
+       "Weak: be a better mother. Stronger: eat dinner with my children without phones four nights a week."
+      ],
+      [
+       "Find the right gear",
+       "Goals set too high drain your spirit, like grinding uphill on a bike in a gear that is too heavy. Goals set too low fail to excite, like spinning freely in a gear that is too light. Look for the sweet spot: a fair challenge that steady effort can meet.",
+       "Too hard: run 10 km daily from tomorrow. Right gear: walk 20 minutes three mornings a week."
+      ],
+      [
+       "Choose goals you care about",
+       "A goal that does not matter to you will probably not be met. Ask why each one matters and how achieving it would improve your life, and check that it is truly your own and not something others want from you.",
+       "Weak: go to the gym because my sister nags me. Stronger: get fit so I can keep up with my nephews at the beach."
+      ],
+      [
+       "Be realistic",
+       "See the boxed sidebar below.",
+       "Weak: change everything this month. Stronger: one or two sustainable changes, built up over time."
+      ]
+     ]
+    },
+    {
+     "t": "callout",
+     "kind": "box",
+     "title": "Be realistic",
+     "text": "After a long period of suffering it is understandable to want relief fast, to try everything together and to aim too high. Unrealistic goals leave us feeling we have failed, and we may begin strongly then run out of steam because our reserves were already low. Aim to balance **discipline and compassion**: keep a standard, and be gentle with yourself too. We often choose goals by what we can manage for a day or a week, without asking what it would take to keep going. The book's example is resolving to exercise for an hour every day of the week and managing the first few days; when a day finally slips, the broken streak makes quitting altogether more likely. Compassion also means patience while recovery unfolds. Getting back the life we once had is a worthy aim, but it will probably not happen at once. The book compares this with physical therapy: the correct dose of stretching and strengthening leaves some soreness for a day, without causing a new injury or forcing us to stop. So pace yourself for the long run rather than a quick dash."
+    }
+   ]
+  },
+  {
+   "id": "strengths",
+   "title": "Getting from here to there: start with strengths",
+   "pages": "20-22",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Goal setting starts with an honest look at what in yourself and your circumstances you would like to be different, and accepting that picture. This needs openness and honesty, including a willingness to face your own limits."
+    },
+    {
+     "t": "p",
+     "text": "Before that, identify your **strengths**. However much we struggle in some areas, we all have strengths that carry us along. The author observes that asking for help at all, whether from a person or from a book, signals inner strength and an unwillingness to accept less than the best."
+    },
+    {
+     "t": "list",
+     "items": [
+      "What do you bring to the world?",
+      "What are your best qualities or abilities?",
+      "What do family and close friends love about you? You can ask someone who loves you what they see as your strengths.",
+      "Keep these strengths in mind while setting goals."
+     ]
+    },
+    {
+     "t": "p",
+     "text": "Next comes a review of **six life domains**: relationships, faith and meaning, education and work, physical health, responsibilities at home, and recreation and leisure. Write any goals that come up in a journal or on a separate sheet."
+    }
+   ]
+  },
+  {
+   "id": "relationships",
+   "title": "Life domain 1: relationships",
+   "pages": "22-23",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Our closest relationships generally affect well-being more than anything else. Nothing truly makes up for thin connections with others, whereas strong and supportive ones help us endure almost any hardship."
+    },
+    {
+     "t": "p",
+     "text": "**Partner first.** If in an intimate relationship, start there. If single and wanting a partner, for example to start dating again, add that goal and revisit the list once a relationship begins. Guiding questions, in summary:"
+    },
+    {
+     "t": "list",
+     "items": [
+      "What is going well between you and your partner?",
+      "Where are the difficulties?",
+      "Are you meeting each other's needs?",
+      "How do you communicate: do you avoid open conflict at any cost, or do arguments get out of hand?",
+      "Are you happy with how often you are sexually intimate, and its quality?",
+      "Do you spend enough time together to keep the connection alive?"
+     ]
+    },
+    {
+     "t": "p",
+     "text": "**Other key relationships.** Then review relationships with children, parents and friends. Note what you would like to change, especially what is within your control. Wanting your partner to be more loving is less in your hands than committing to tell your partner what you need. Also consider how anxiety, anger or other struggles have affected these connections; if depression has made you withdraw from loved ones, a goal could be to spend more time with them."
+    }
+   ]
+  },
+  {
+   "id": "faith-meaning",
+   "title": "Life domain 2: faith and meaning",
+   "pages": "23-24",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "A meaningful life is a good life, one tied to our passions and what we value most. Meaning may come through family, a faith community, sacred texts and a feeling of connection to a higher power, or through a sense of expansive awareness in natural beauty or in practices such as meditation. Whatever the form, we tend to find meaning and purpose by linking to something larger than ourselves."
+    },
+    {
+     "t": "list",
+     "items": [
+      "What matters most to you in life?",
+      "Do your actions feel purposeful and tied to what you truly care about?",
+      "Or do you long for connection to something that really matters?"
+     ]
+    },
+    {
+     "t": "callout",
+     "kind": "key",
+     "title": "Exercise: ten years from now",
+     "text": "Imagine what the people who know you best would say about you ten years from now. Which words or qualities come to mind? Jeff wanted to be remembered for the love he showed those close to him and his zest for life, qualities depression had made hard to show. The answer can shape goals in this domain."
+    }
+   ]
+  },
+  {
+   "id": "education-work",
+   "title": "Life domain 3: education and work",
+   "pages": "24",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Work, whether as student, employee or stay-at-home parent, can meet basic psychological needs: feeling **competent**, having **autonomy** when we have some control over what and how we do things, and **connection** through work relationships."
+    },
+    {
+     "t": "list",
+     "items": [
+      "Do you enjoy your work, perhaps even find meaning in it?",
+      "Has anxiety, depression or another problem made the job harder or hurt your performance?",
+      "Is the challenge about right: not so easy that you are bored, not so hard that you are overwhelmed?",
+      "Write down what you have noticed about your recent relationship to work."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "physical-health",
+   "title": "Life domain 4: physical health",
+   "pages": "24-27",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Body and mind are closely linked and affect each other. Anxiety can cause physical reactions such as muscle tension, headache or stomach upset, and physical states such as low blood sugar can strongly affect thoughts and emotions. The book reviews five facets."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Facet",
+      "Key point from the book",
+      "Guiding questions (paraphrased)"
+     ],
+     "rows": [
+      [
+       "General",
+       "Start with how you feel overall.",
+       "How is your overall health? Any major health conditions to manage? Any check-ups you keep postponing? Has health interfered with your life? Is it improving, worsening or steady?"
+      ],
+      [
+       "Movement",
+       "Regular physical activity benefits nearly every aspect of health. It need not mean sweating in a gym; any kind of movement counts, and the more you enjoy it the better.",
+       "Do you exercise at least a few times a week? Any nagging aches or loss of mobility? How does mood affect activity, and activity affect mood?"
+      ],
+      [
+       "Drugs, alcohol or tobacco",
+       "Substances act on the nervous system and affect emotions, and emotions affect use, for example using marijuana or more alcohol to cope with work stress.",
+       "How would you describe your relationship with these substances? Do you use them to handle hard feelings? Has use caused problems, or is it manageable? Has anyone urged you to cut down or stop? Any changes you want to make?"
+      ],
+      [
+       "Nutrition",
+       "Food has a large effect on how we feel. Popular diets (such as paleo, gluten-free, ketogenic or Mediterranean) differ, but they agree that whole, unprocessed foods with plenty of vegetables and fruit help body and mind, while plenty of sugar, refined carbohydrates and other highly processed foods do not.",
+       "Are you happy with what you usually eat? Has a doctor, nutritionist or loved one suggested changes? Are there changes you have meant to make?"
+      ],
+      [
+       "Sleep",
+       "Sleep and emotional health tend to travel together. Sound, restorative sleep gives mind and body energy; poor sleep has the opposite effect.",
+       "How is your sleep generally? Do you get enough rest, or stay up late and lean on caffeine? Does anything regularly disturb sleep, like pets or small children? Do you have ongoing trouble falling or staying asleep? What would you change?"
+      ]
+     ]
+    },
+    {
+     "t": "callout",
+     "kind": "caution",
+     "title": "When substance use is a major problem",
+     "text": "If drugs or alcohol are having a major effect on life, the book advises talking with a doctor about professional help, and points to its Resources section."
+    }
+   ]
+  },
+  {
+   "id": "home-leisure",
+   "title": "Life domains 5 and 6: home responsibilities, recreation and leisure",
+   "pages": "27-28",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "**Responsibilities at home.** Everyone has household tasks, such as washing dishes or yard work."
+    },
+    {
+     "t": "list",
+     "items": [
+      "Have you fallen behind on anything, such as washing dishes or yard work?",
+      "Are there projects you keep postponing?",
+      "Is something getting in the way of keeping up?"
+     ]
+    },
+    {
+     "t": "p",
+     "text": "**Recreation and leisure.** Life is not only about duties; we need downtime to recharge and to enjoy the results of our hard work."
+    },
+    {
+     "t": "list",
+     "items": [
+      "What do you most like doing in your free time?",
+      "Do work and home duties leave almost no time to relax?",
+      "Have mood problems kept you from activities you enjoy?"
+     ]
+    },
+    {
+     "t": "p",
+     "text": "Make sure goals from every domain are on your list."
+    }
+   ]
+  },
+  {
+   "id": "goal-list",
+   "title": "Jeff's completed goal list",
+   "pages": "28",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Jeff's list mixed very specific goals (exercise) with more general ones (a better job)."
+    },
+    {
+     "t": "steps",
+     "items": [
+      "Meet friends once a week.",
+      "Sleep seven to eight hours a night.",
+      "Exercise four times a week, at least 30 minutes each.",
+      "Find a job he is more excited about.",
+      "Return to woodworking regularly."
+     ],
+     "text": "A general placeholder on the list for now is better than omitting a goal that matters to you. Improving one's diet is one example of a goal that can be clarified later."
+    },
+    {
+     "t": "callout",
+     "kind": "key",
+     "title": "Placeholder goals are fine",
+     "text": "It is fine to include a goal that still needs clarifying later, such as improving one's diet. A general placeholder now is better than leaving out a goal that matters."
+    }
+   ]
+  },
+  {
+   "id": "limbic-system",
+   "title": "It's not you, it's your limbic system",
+   "pages": "28-30",
+   "blocks": [
+    {
+     "t": "callout",
+     "kind": "box",
+     "title": "The brain behind emotions",
+     "text": "Research has identified the **limbic system**, a group of brain structures underlying emotional experience. It activates the body's stress response through the hypothalamus, which controls the hormone system, and lets us feel strong emotions, avoid danger, form new memories and experience pleasure. Limbic regions are thought to generate emotions while parts of the **prefrontal cortex** regulate them: amygdala activity rises when we are frightened, and prefrontal activity rises when we try to control our emotions. The system can get out of balance; PTSD and major depressive disorder have been linked to an overactive amygdala."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Limbic structure named in the book",
+      "Note from the book"
+     ],
+     "rows": [
+      [
+       "Hippocampus",
+       "Can change after major trauma, regardless of willpower or character."
+      ],
+      [
+       "Amygdala",
+       "More active when frightened; overactivity linked to PTSD and major depression."
+      ],
+      [
+       "Cingulate gyrus",
+       "Listed as part of the limbic system."
+      ],
+      [
+       "Olfactory bulb",
+       "Part of the limbic system; involved in the sense of smell."
+      ],
+      [
+       "Thalamus",
+       "Listed as part of the limbic system."
+      ],
+      [
+       "Hypothalamus",
+       "Drives the stress response by controlling the hormone system."
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "text": "**Not your fault.** It is easy to blame ourselves for emotional struggles, since our own feelings and behaviour are what suffer. But we tend to overestimate how much control we have over brain function. Many factors beyond our control affect our brains and moods. The author and colleagues at the University of Pennsylvania found that brain activity varied with genetic differences, current mood and even changes in the weather, and psychologist Martha Farah's research shows an effect of poverty. Sometimes we are at the mercy of how our nervous system reacts when provoked."
+    },
+    {
+     "t": "p",
+     "text": "**But not powerless.** Experiences beyond our control shape the brain, and in the same way our chosen ways of thinking and acting can reshape it. Regular meditation can literally change brain structure, and certain kinds of therapy can quiet an overactive limbic system and raise activity in key prefrontal regions. We cannot pick the brain we are born with or control everything that happens to us, but the brain can be used to repair itself. Doing CBT means you are changing your brain."
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "title": "Chapter summary and homework",
+   "pages": "30-31",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "The chapter was about choosing what to work toward in CBT. It reviewed the major life domains, from basics like eating and sleeping to higher needs like faith and meaning, noting strengths and areas to improve. The domains affect each other; for example, more sleep can improve relationships. Wellness has many sides, so we should think holistically about supporting our best selves."
+    },
+    {
+     "t": "steps",
+     "items": [
+      "Reflect on what you learned, including anything about yourself and what matters to you.",
+      "Write your goals down so they stay vivid and easy to recall.",
+      "Check each goal: inspiring, specific enough, the right difficulty?",
+      "Keep the goals somewhere you can see them and review them several times over the next days.",
+      "Consider sharing your goals with a supportive loved one for insight and accountability; just stating an intention can boost follow-through.",
+      "Add any new goals that come to mind."
+     ]
+    }
+   ]
+  }
+ ],
+ "highYield": [
+  {
+   "text": "Before applying CBT techniques, first decide what you want to change: set goals.",
+   "page": 18
+  },
+  {
+   "text": "Setting goals turned Jeff's dissatisfaction into determination and made him hopeful after the first session.",
+   "page": 19
+  },
+  {
+   "text": "Good goals boost commitment, keep us going through obstacles, and give a yardstick for treatment progress.",
+   "page": 19
+  },
+  {
+   "text": "Be specific: you should be able to tell objectively when a goal is met.",
+   "page": 20
+  },
+  {
+   "text": "Find the right gear: moderately challenging goals reachable with sustained effort.",
+   "page": 20
+  },
+  {
+   "text": "Choose goals that matter to you personally, not ones that merely satisfy someone else.",
+   "page": 20
+  },
+  {
+   "text": "Be realistic: balance discipline with compassion and pace yourself for the long run.",
+   "page": 21
+  },
+  {
+   "text": "Identify strengths before goals; seeking help itself shows inner strength.",
+   "page": 20
+  },
+  {
+   "text": "Review six life domains: relationships, faith and meaning, education and work, physical health, home responsibilities, recreation and leisure.",
+   "page": 22
+  },
+  {
+   "text": "Our closest relationships have the largest effect on well-being.",
+   "page": 22
+  },
+  {
+   "text": "Frame relationship goals around what you control, such as communicating your needs.",
+   "page": 23
+  },
+  {
+   "text": "Ten-year exercise: what would those who know you best say about you? This shapes meaning goals.",
+   "page": 23
+  },
+  {
+   "text": "Work can meet needs for competence, autonomy and connection.",
+   "page": 24
+  },
+  {
+   "text": "Physical health covers general health, movement, substances, nutrition and sleep; body and mind affect each other.",
+   "page": 24
+  },
+  {
+   "text": "A placeholder goal such as improving my diet is fine; it beats leaving an important goal off.",
+   "page": 28
+  },
+  {
+   "text": "The limbic system generates emotions and the prefrontal cortex regulates them; we can reshape the brain through thinking, acting and therapy, and CBT changes the brain.",
+   "page": 29
+  }
+ ],
+ "cases": [
+  {
+   "name": "Jeff",
+   "page": 18,
+   "summary": "Jeff developed major depression and sleep problems after a long, serious illness. He named strengths only in the past tense. Working out what feeling better would look like gave him five goals, from weekly time with friends to returning to woodworking, and he left the first session hopeful.",
+   "lesson": "Concrete goals turn vague dissatisfaction into determination, guide action (he built an exercise plan once he committed), and give a way to track progress across therapy."
+  }
+ ],
+ "techniques": [
+  {
+   "id": "c2-strengths-inventory",
+   "name": "Strengths inventory",
+   "strand": "think",
+   "problems": [
+    "depression",
+    "self-criticism",
+    "general"
+   ],
+   "what": "Before setting goals, list your strengths; they keep you going, and seeking help is itself a strength.",
+   "how": [
+    "Ask what you bring to the world.",
+    "List your best qualities and abilities.",
+    "Note what family and close friends love about you, or ask someone who loves you.",
+    "Keep the list in view while setting goals."
+   ],
+   "page": 20,
+   "patient_en": "Before we talk about what to change, let us look at what is already good in you. Everyone has strengths that keep them going. Even coming here for help shows strength.",
+   "patient_tl": "Bago po natin pag-usapan ang gusto ninyong baguhin, tingnan muna natin ang mga kalakasan ninyo. Lahat po tayo may lakas na nagpapatuloy sa atin. Ang pagpunta ninyo rito para humingi ng tulong ay patunay na ng lakas ninyo."
+  },
+  {
+   "id": "c2-life-domain-review",
+   "name": "Life domain review",
+   "strand": "think",
+   "problems": [
+    "general",
+    "depression",
+    "anxiety"
+   ],
+   "what": "Go through six areas of life, noting what is going well and what you want to change, so goals cover the whole person.",
+   "how": [
+    "Take each domain in turn: relationships, faith and meaning, education and work, physical health, home responsibilities, recreation and leisure.",
+    "Answer the guiding questions for each.",
+    "Note how your mood problems have affected that area.",
+    "Write any goals in your journal."
+   ],
+   "page": 22,
+   "patient_en": "We will look at each part of your life one at a time: relationships, meaning, work, health, home and free time. For each, we ask what is going well and what you would like to be different. Then we write down the goals.",
+   "patient_tl": "Isa-isa po nating titingnan ang bawat bahagi ng buhay ninyo: relasyon, pananampalataya at kahulugan ng buhay, trabaho o pag-aaral, kalusugan, gawaing bahay, at libangan. Sa bawat isa, tatanungin natin kung ano ang maayos at ano ang gusto ninyong mabago. Tapos isusulat natin ang mga goal."
+  },
+  {
+   "id": "c2-specific-goal",
+   "name": "Make goals specific and the right gear",
+   "strand": "think",
+   "problems": [
+    "general",
+    "procrastination"
+   ],
+   "what": "Specific, measurable goals of moderate difficulty tell you when you have succeeded and keep you motivated without discouragement.",
+   "how": [
+    "Rewrite a vague goal so it is objective and measurable.",
+    "Check difficulty: not so hard it discourages, not so easy it bores.",
+    "Adjust to the sweet spot reachable with steady effort.",
+    "Use placeholders for goals that need clarifying later."
+   ],
+   "page": 20,
+   "patient_en": "A goal works best when you can clearly tell if you did it. It should be a little challenging, but not so hard that you give up. Like a bike, we look for the right gear.",
+   "patient_tl": "Mas epektibo po ang goal kapag malinaw kung nagawa ninyo ito o hindi. Dapat medyo may hamon, pero hindi sobrang hirap na susuko kayo. Parang bisikleta po, hahanapin natin ang tamang gear."
+  },
+  {
+   "id": "c2-goals-you-care-about",
+   "name": "Check that each goal is yours and matters",
+   "strand": "think",
+   "problems": [
+    "general"
+   ],
+   "what": "Goals we do not care about are rarely met, so link each goal to why it matters and confirm it is your own.",
+   "how": [
+    "For each goal, write why it matters to you.",
+    "Write how reaching it would improve your life.",
+    "Ask whether it is truly yours or just what someone else wants.",
+    "Drop or reword goals that do not pass."
+   ],
+   "page": 20,
+   "patient_en": "We are more likely to reach goals that truly matter to us. For each goal, think about why it is important to you. It should be your goal, not just what others want.",
+   "patient_tl": "Mas malamang po nating maabot ang goal kung mahalaga talaga ito sa atin. Sa bawat goal, isipin ninyo kung bakit ito mahalaga sa inyo. Dapat goal ninyo talaga ito, hindi lang dahil gusto ng iba."
+  },
+  {
+   "id": "c2-realistic-compassion",
+   "name": "Set realistic, sustainable goals",
+   "strand": "think",
+   "problems": [
+    "depression",
+    "self-criticism",
+    "general"
+   ],
+   "what": "Balancing discipline with compassion and planning for what can be sustained avoids early burnout and broken streaks.",
+   "how": [
+    "Ask whether you could keep this up for months, not just days.",
+    "Scale back overly ambitious goals.",
+    "Expect some effort and soreness, but not injury or quitting.",
+    "Be patient with yourself: recovery is long-distance, not a quick dash."
+   ],
+   "page": 21,
+   "patient_en": "When we have suffered for a long time, we want to fix everything at once. But goals that are too big can make us feel like failures. Let us aim for something you can keep doing, and be kind to yourself along the way.",
+   "patient_tl": "Kapag matagal na po tayong nahihirapan, gusto nating ayusin lahat agad. Pero kapag sobrang laki ng goal, baka maramdaman nating bigo tayo. Pumili tayo ng kaya ninyong ituloy-tuloy, at maging mabait po kayo sa sarili habang ginagawa ito."
+  },
+  {
+   "id": "c2-control-framing",
+   "name": "Frame relationship goals around what you control",
+   "strand": "think",
+   "problems": [
+    "general",
+    "anger",
+    "depression"
+   ],
+   "what": "Goals about other people's behaviour are outside our control; goals about our own actions are achievable.",
+   "how": [
+    "Write what you want to change in a relationship.",
+    "Check whether it depends on the other person.",
+    "Rewrite it as something you will do, such as telling your partner what you need.",
+    "If mood has led you to withdraw, set a goal to spend more time with loved ones."
+   ],
+   "page": 23,
+   "patient_en": "We cannot control how other people act, but we can control what we do. So instead of I want my husband to be more caring, we might try I will tell him what I need.",
+   "patient_tl": "Hindi po natin hawak ang kilos ng ibang tao, pero hawak natin ang sarili nating kilos. Kaya imbes na Gusto kong maging mas maalaga ang asawa ko, puwede nating gawing Sasabihin ko sa kanya ang kailangan ko."
+  },
+  {
+   "id": "c2-ten-years",
+   "name": "Ten years from now",
+   "strand": "think",
+   "problems": [
+    "depression",
+    "general"
+   ],
+   "what": "Imagining how people closest to you would describe you in ten years reveals your values and shapes meaning goals.",
+   "how": [
+    "Picture the people who know you best, ten years from now.",
+    "Write the words or qualities you would want them to use.",
+    "Notice which qualities are hard to show right now.",
+    "Turn them into goals."
+   ],
+   "page": 23,
+   "patient_en": "Imagine your family and closest friends talking about you ten years from now. What would you want them to say? Their words can show what matters most to you.",
+   "patient_tl": "Isipin po ninyo ang pamilya at pinakamalapit ninyong kaibigan, sampung taon mula ngayon, na pinag-uusapan kayo. Ano ang gusto ninyong sabihin nila tungkol sa inyo? Doon natin makikita kung ano ang pinakamahalaga sa inyo."
+  },
+  {
+   "id": "c2-write-share-goals",
+   "name": "Write, display and share your goals",
+   "strand": "act",
+   "problems": [
+    "general",
+    "procrastination"
+   ],
+   "what": "Writing goals makes them salient, reviewing them keeps them in mind, and telling a supportive person adds insight and accountability.",
+   "how": [
+    "Write your goals down.",
+    "Put them somewhere visible.",
+    "Review them several times over the next few days.",
+    "Tell a supportive loved one your intentions."
+   ],
+   "page": 31,
+   "patient_en": "Write your goals down and put them where you will see them. Read them a few times this week. If you can, share them with someone who supports you, because saying them out loud helps us follow through.",
+   "patient_tl": "Isulat po ninyo ang mga goal at ilagay sa lugar na lagi ninyong makikita. Basahin ninyo ito ilang beses ngayong linggo. Kung puwede, ikuwento ninyo sa taong sumusuporta sa inyo, kasi kapag nasabi na natin, mas natutuloy natin."
+  }
+ ],
+ "homework": [
+  {
+   "id": "c2h1",
+   "text": "Review what you learned in this chapter, including anything about yourself and what matters to you.",
+   "page": 31
+  },
+  {
+   "id": "c2h2",
+   "text": "Write down your goals.",
+   "page": 31
+  },
+  {
+   "id": "c2h3",
+   "text": "Check each goal: inspiring, specific enough and the right difficulty.",
+   "page": 31
+  },
+  {
+   "id": "c2h4",
+   "text": "Keep your goals somewhere visible and review them several times over the coming days.",
+   "page": 31
+  },
+  {
+   "id": "c2h5",
+   "text": "Consider talking about your goals with a supportive loved one for insight and accountability.",
+   "page": 31
+  },
+  {
+   "id": "c2h6",
+   "text": "Add any new goals you think of to your list.",
+   "page": 31
+  }
+ ],
+ "glossary": [
+  {
+   "term": "Specific goal",
+   "def": "A goal stated objectively enough that you can tell when you have reached it.",
+   "page": 20
+  },
+  {
+   "term": "Right gear",
+   "def": "The sweet spot of difficulty: a goal that is neither too heavy nor too light, challenging but reachable with steady effort.",
+   "page": 20
+  },
+  {
+   "term": "Discipline and compassion",
+   "def": "Keeping a standard for yourself while treating yourself kindly when setting goals.",
+   "page": 21
+  },
+  {
+   "term": "Strengths",
+   "def": "Positive qualities and abilities that keep a person going, identified before goal setting.",
+   "page": 20
+  },
+  {
+   "term": "Life domains",
+   "def": "The six areas reviewed for goals: relationships, faith and meaning, education and work, physical health, home responsibilities, recreation and leisure.",
+   "page": 22
+  },
+  {
+   "term": "Autonomy",
+   "def": "A basic psychological need met at work when we have some control over what we do and how.",
+   "page": 24
+  },
+  {
+   "term": "Placeholder goal",
+   "def": "A general goal kept on the list so it is not lost, to be made specific later, such as improving my diet.",
+   "page": 28
+  },
+  {
+   "term": "Limbic system",
+   "def": "Brain structures underlying emotion, including the hippocampus, amygdala, cingulate gyrus, olfactory bulb, thalamus and hypothalamus.",
+   "page": 28
+  },
+  {
+   "term": "Amygdala",
+   "def": "Limbic structure whose activity rises with fear; overactivity is linked to PTSD and major depressive disorder.",
+   "page": 29
+  },
+  {
+   "term": "Hypothalamus",
+   "def": "Limbic structure through which the stress response is activated, by controlling the hormone system.",
+   "page": 29
+  },
+  {
+   "term": "Prefrontal cortex",
+   "def": "Brain region whose parts regulate emotions generated by the limbic system.",
+   "page": 29
+  },
+  {
+   "term": "Hippocampus",
+   "def": "Limbic structure that can change after major trauma, independent of will or character.",
+   "page": 30
+  }
+ ],
+ "cards": [
+  {
+   "q": "Why does the book place goal setting before specific CBT techniques?",
+   "a": "We need to decide what we want to change before applying techniques.",
+   "page": 18
+  },
+  {
+   "q": "What did goal setting do for Jeff after the first session?",
+   "a": "It turned his dissatisfaction into determination; he felt hopeful, even excited, for the first time in a long while.",
+   "page": 19
+  },
+  {
+   "q": "What was notable about how Jeff described his strengths?",
+   "a": "He spoke of them in the past tense, as if about someone else.",
+   "page": 18
+  },
+  {
+   "q": "Name three benefits of compelling goals.",
+   "a": "They make commitment to change easier, keep us going through obstacles, and provide a way to measure progress.",
+   "page": 19
+  },
+  {
+   "q": "How did committing to a goal help Jeff with exercise?",
+   "a": "Once he committed to exercising three times a week, he worked out a programme suited to his health.",
+   "page": 19
+  },
+  {
+   "q": "What is the test of a specific goal?",
+   "a": "You can objectively tell when you have reached it.",
+   "page": 20
+  },
+  {
+   "q": "Explain the right gear metaphor.",
+   "a": "Too hard is like struggling uphill in a heavy gear (discouraging); too easy is like spinning in a light gear (uninspiring). Look for a moderate challenge.",
+   "page": 20
+  },
+  {
+   "q": "What two questions should you ask of each goal you care about?",
+   "a": "Why does it matter to me, and how will reaching it improve my life? Also check it is truly yours.",
+   "page": 20
+  },
+  {
+   "q": "What two qualities should be balanced when setting realistic goals?",
+   "a": "Discipline and compassion.",
+   "page": 21
+  },
+  {
+   "q": "Why can a daily one-hour exercise goal backfire?",
+   "a": "It cannot be sustained; once a day is missed and the streak breaks, people may stop altogether.",
+   "page": 21
+  },
+  {
+   "q": "Why does the book use physical therapy as a metaphor for recovery?",
+   "a": "The right dose of effort leaves you slightly sore but not reinjured or forced to stop, so recovery calls for patience.",
+   "page": 21
+  },
+  {
+   "q": "What does the book say seeking help reflects?",
+   "a": "That the person has inner strength and will not settle for less than the best.",
+   "page": 22
+  },
+  {
+   "q": "List the six life domains.",
+   "a": "Relationships; faith and meaning; education and work; physical health; responsibilities at home; recreation and leisure.",
+   "page": 22
+  },
+  {
+   "q": "Which domain has the biggest impact on well-being?",
+   "a": "Our closest relationships.",
+   "page": 22
+  },
+  {
+   "q": "A patient's goal is My wife should appreciate me more. How would you reframe it?",
+   "a": "Into something in his control, such as I will tell my wife what I need, since others' behaviour is less in our control.",
+   "page": 23
+  },
+  {
+   "q": "Where does the book say people find meaning?",
+   "a": "Through family, faith communities and a higher power, nature or meditation; generally by connecting to something bigger than ourselves.",
+   "page": 23
+  },
+  {
+   "q": "What did Jeff want people to say about him in ten years?",
+   "a": "That he showed love to those close to him and brought zest to life.",
+   "page": 24
+  },
+  {
+   "q": "Which three psychological needs can work meet?",
+   "a": "Competence, autonomy and connection with others.",
+   "page": 24
+  },
+  {
+   "q": "Give one way mind affects body and one way body affects mind.",
+   "a": "Anxiety can cause muscle tension, headache or stomach upset; low blood sugar can affect thoughts and emotions.",
+   "page": 24
+  },
+  {
+   "q": "What are the five facets of physical health reviewed?",
+   "a": "General health, movement, drugs/alcohol/tobacco, nutrition and sleep.",
+   "page": 25
+  },
+  {
+   "q": "What do popular diets agree on, per the book?",
+   "a": "Whole, unprocessed foods with plenty of vegetables and fruit help; lots of sugar, refined carbs and processed food do not.",
+   "page": 26
+  },
+  {
+   "q": "What should a person do if substance use is having a major effect on life?",
+   "a": "Talk with a doctor about where to find professional help.",
+   "page": 26
+  },
+  {
+   "q": "Why is it fine to keep a vague goal like improve my diet?",
+   "a": "A placeholder is better than leaving off an important goal; it can be clarified later.",
+   "page": 28
+  },
+  {
+   "q": "What roles do the limbic system and prefrontal cortex play in emotion?",
+   "a": "Limbic regions generate emotions; parts of the prefrontal cortex regulate them.",
+   "page": 29
+  },
+  {
+   "q": "Why does the book say it's not you, it's your limbic system?",
+   "a": "Many factors outside our control, such as genes, mood, weather, poverty and trauma, affect the brain, so self-blame is misplaced.",
+   "page": 30
+  },
+  {
+   "q": "What is the hopeful message about the brain?",
+   "a": "We can reshape our brains through how we think and act, for example through meditation and therapy, so the brain can help repair itself.",
+   "page": 30
+  },
+  {
+   "q": "Give an example of life domains affecting each other.",
+   "a": "Getting more sleep can improve relationships.",
+   "page": 30
+  }
+ ],
+ "quiz": [
+  {
+   "q": "What is the main reason goals come before techniques in CBT?",
+   "options": [
+    "Insurance requires them",
+    "We must decide what we want to change",
+    "Techniques do not work without medication",
+    "Goals replace techniques"
+   ],
+   "answer": 1,
+   "why": "Before applying CBT, we need to know what to change.",
+   "page": 18
+  },
+  {
+   "q": "Which is NOT a benefit of compelling goals given in the book?",
+   "options": [
+    "Easier commitment to change",
+    "Persistence through obstacles",
+    "Guaranteed fast recovery",
+    "A basis for judging progress"
+   ],
+   "answer": 2,
+   "why": "The book lists motivation, persistence and a yardstick for progress, not guaranteed speed.",
+   "page": 19
+  },
+  {
+   "q": "A father says his goal is to be more involved with his children. Which revision best follows the be specific principle?",
+   "options": [
+    "Be more involved",
+    "Read a bedtime story to my son four nights a week",
+    "Try harder as a parent",
+    "Love my kids more"
+   ],
+   "answer": 1,
+   "why": "A specific goal is objective and easy to measure.",
+   "page": 20
+  },
+  {
+   "q": "A depressed patient plans to run 10 km every day starting tomorrow. Which principle is most at risk?",
+   "options": [
+    "Choose goals you care about",
+    "Be realistic",
+    "Be specific",
+    "Write goals down"
+   ],
+   "answer": 1,
+   "why": "Overly ambitious goals drain reserves and set up a sense of failure.",
+   "page": 21
+  },
+  {
+   "q": "The right gear principle means goals should be:",
+   "options": [
+    "As easy as possible to guarantee success",
+    "As hard as possible to push growth",
+    "Set by the therapist",
+    "Moderately challenging and reachable with sustained effort"
+   ],
+   "answer": 3,
+   "why": "Too hard discourages and too easy fails to inspire, so aim for the middle.",
+   "page": 20
+  },
+  {
+   "q": "A young man sets a goal to study nursing only because his parents insist. Which principle should you explore?",
+   "options": [
+    "Find the right gear",
+    "Be realistic",
+    "Choose goals you care about",
+    "Be specific"
+   ],
+   "answer": 2,
+   "why": "Goals must matter to the person and be their own, not just what others want.",
+   "page": 20
+  },
+  {
+   "q": "Realistic goal setting balances:",
+   "options": [
+    "Discipline and compassion",
+    "Speed and perfection",
+    "Rest and avoidance",
+    "Medication and therapy"
+   ],
+   "answer": 0,
+   "why": "Hold yourself to a standard while being kind to yourself.",
+   "page": 21
+  },
+  {
+   "q": "Before reviewing life domains, the book recommends first identifying:",
+   "options": [
+    "Childhood traumas",
+    "Medication history",
+    "Strengths",
+    "Diagnoses"
+   ],
+   "answer": 2,
+   "why": "We all have strengths that keep us going; keep them in mind when setting goals.",
+   "page": 20
+  },
+  {
+   "q": "Which goal is most within the patient's control?",
+   "options": [
+    "My partner will be more loving",
+    "My boss will notice my work",
+    "My mother will stop criticising me",
+    "I will tell my partner what I need"
+   ],
+   "answer": 3,
+   "why": "Goals about our own actions are more in our control than others' behaviour.",
+   "page": 23
+  },
+  {
+   "q": "A widow who has withdrawn from friends since becoming depressed wants a relationship goal. Which fits the book's advice?",
+   "options": [
+    "Spend more time with friends, for example a weekly lunch",
+    "Wait until she feels better",
+    "Avoid friends so she does not burden them",
+    "Ask friends to visit her more"
+   ],
+   "answer": 0,
+   "why": "If depression has reduced contact with loved ones, set goals to spend more time with them.",
+   "page": 23
+  },
+  {
+   "q": "The ten years from now exercise is mainly used for which domain?",
+   "options": [
+    "Physical health",
+    "Faith and meaning",
+    "Home responsibilities",
+    "Recreation"
+   ],
+   "answer": 1,
+   "why": "Imagining how loved ones will describe you helps shape meaning goals.",
+   "page": 23
+  },
+  {
+   "q": "Which set lists the psychological needs work can satisfy?",
+   "options": [
+    "Competence, autonomy, connection",
+    "Wealth, status, security",
+    "Sleep, food, exercise",
+    "Faith, family, leisure"
+   ],
+   "answer": 0,
+   "why": "Work can provide competence, autonomy and connection with others.",
+   "page": 24
+  },
+  {
+   "q": "A call-centre agent drinks more after stressful shifts. Which domain and facet does this fall under?",
+   "options": [
+    "Recreation, leisure",
+    "Physical health, drugs/alcohol/tobacco",
+    "Education and work only",
+    "Physical health, nutrition"
+   ],
+   "answer": 1,
+   "why": "Emotions affect substance use, such as drinking more to cope with work stress.",
+   "page": 25
+  },
+  {
+   "q": "Which is NOT one of the limbic structures listed in the book?",
+   "options": [
+    "Amygdala",
+    "Hippocampus",
+    "Thalamus",
+    "Cerebellum"
+   ],
+   "answer": 3,
+   "why": "The book lists hippocampus, amygdala, cingulate gyrus, olfactory bulb, thalamus and hypothalamus.",
+   "page": 28
+  },
+  {
+   "q": "Overactivity in which structure has been linked to PTSD and major depressive disorder?",
+   "options": [
+    "Olfactory bulb",
+    "Amygdala",
+    "Corpus callosum",
+    "Prefrontal cortex"
+   ],
+   "answer": 1,
+   "why": "Many conditions including PTSD and MDD are linked to amygdala overactivity.",
+   "page": 29
+  },
+  {
+   "q": "A patient feels ashamed that trauma changed her. Which message from the chapter fits best?",
+   "options": [
+    "She should have been stronger",
+    "Brain changes after trauma are unrelated to will or character, and the brain can also be reshaped",
+    "Nothing can be done",
+    "Only medication can help"
+   ],
+   "answer": 1,
+   "why": "Trauma can change the hippocampus regardless of character, yet therapy and meditation can reshape the brain.",
+   "page": 30
+  },
+  {
+   "q": "Which homework item does the book give for building accountability?",
+   "options": [
+    "Keep goals secret",
+    "Rewrite goals daily",
+    "Discuss goals with a supportive loved one",
+    "Set ten new goals each week"
+   ],
+   "answer": 2,
+   "why": "Telling someone our intentions raises motivation and adds accountability.",
+   "page": 31
+  }
+ ],
+ "tagalog": {
+  "title": "Pagtatakda ng mga Layunin (Goal Setting)",
+  "points": [
+   "Bago gamitin ang mga paraan ng CBT, kailangan po munang malinaw kung ano ang gusto nating baguhin.",
+   "Ang magandang goal ay nagbibigay ng direksyon, tumutulong na magpatuloy kahit may balakid, at sukatan ng pag-usad.",
+   "Dapat malinaw at nasusukat ang goal, katamtaman ang hirap, at talagang mahalaga sa inyo.",
+   "Maging makatotohanan: balansehin ang disiplina at pagmamalasakit sa sarili. Dahan-dahan lang po, mahaba ang daan ng paggaling.",
+   "Simulan sa mga kalakasan ninyo. Ang paghingi ng tulong ay tanda na ng lakas.",
+   "Tingnan ang anim na bahagi ng buhay: relasyon, pananampalataya at kahulugan ng buhay, pag-aaral at trabaho, kalusugan, gawaing bahay, at libangan.",
+   "Sa relasyon, pumili ng goal na hawak ninyo, gaya ng pagsasabi ng inyong pangangailangan.",
+   "Ayos lang maglagay ng goal na hindi pa malinaw, gaya ng ayusin ang pagkain. Mas mabuti iyon kaysa makalimutan.",
+   "Malaki ang papel ng limbic system ng utak sa emosyon, at maraming bagay na wala sa kontrol natin ang nakakaapekto rito, kaya huwag agad sisihin ang sarili. Pero kaya rin nating baguhin ang utak sa pamamagitan ng CBT.",
+   "Isulat ang mga goal, ilagay kung saan makikita, at ibahagi sa taong sumusuporta sa inyo."
+  ],
+  "phrases": [
+   {
+    "en": "What would feeling better look like for you?",
+    "tl": "Kung gumaan na po ang pakiramdam ninyo, ano ang itsura ng buhay ninyo?"
+   },
+   {
+    "en": "What are some of your strengths?",
+    "tl": "Ano po ang mga kalakasan o magagandang katangian ninyo?"
+   },
+   {
+    "en": "Let us make that goal more specific so you will know when you have done it.",
+    "tl": "Gawin po nating mas malinaw ang goal na iyan para malaman ninyo kung nagawa na ninyo."
+   },
+   {
+    "en": "Is this goal too hard, too easy, or just right?",
+    "tl": "Sobrang hirap po ba ito, sobrang dali, o sakto lang?"
+   },
+   {
+    "en": "Why is this goal important to you?",
+    "tl": "Bakit po mahalaga sa inyo ang goal na ito?"
+   },
+   {
+    "en": "Is this your own goal, or something others want for you?",
+    "tl": "Goal po ba ninyo talaga ito, o gusto lang ng ibang tao para sa inyo?"
+   },
+   {
+    "en": "Let us focus on what you can control.",
+    "tl": "Pagtuunan po natin ang mga bagay na hawak ninyo."
+   },
+   {
+    "en": "Ten years from now, what would you want your family to say about you?",
+    "tl": "Sampung taon mula ngayon, ano po ang gusto ninyong sabihin ng pamilya ninyo tungkol sa inyo?"
+   },
+   {
+    "en": "How has your sleep been lately?",
+    "tl": "Kumusta po ang tulog ninyo nitong mga nakaraang araw?"
+   },
+   {
+    "en": "Your feelings are not a sign of weakness. The brain plays a big part, and we can help it heal.",
+    "tl": "Hindi po kahinaan ang nararamdaman ninyo. Malaki ang papel ng utak dito, at matutulungan natin itong gumaling."
+   },
+   {
+    "en": "Please write your goals down and put them where you can see them.",
+    "tl": "Pakisulat po ang mga goal ninyo at ilagay kung saan lagi ninyong makikita."
+   },
+   {
+    "en": "Would you be willing to share your goals with someone who supports you?",
+    "tl": "Okay lang po ba sa inyo na ikuwento ang mga goal ninyo sa taong sumusuporta sa inyo?"
+   }
+  ]
+ },
+ "extras": {}
+}

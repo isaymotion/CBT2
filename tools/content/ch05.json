@@ -1,0 +1,1379 @@
+{
+ "n": 5,
+ "title": "Identify and Change Your Core Beliefs",
+ "short": "Core beliefs",
+ "pages": "70-85",
+ "strapline": "Find the deep, global beliefs that keep producing the same negative automatic thoughts, then test them and build more realistic ones through repeated practice.",
+ "objectives": [
+  "After this chapter you can define a core belief and explain how it drives recurring automatic thoughts and filters incoming information.",
+  "After this chapter you can uncover a core belief using recurring themes, the core belief diagram, projection and the downward arrow technique.",
+  "After this chapter you can describe where core beliefs come from: inherited temperament, repeated patterns of treatment, single traumatic events, and things observed while growing up.",
+  "After this chapter you can test a core belief against past and current evidence with the core belief form and write a realistic alternative belief.",
+  "After this chapter you can coach a patient to lead with the positive, use a coping card, log three things that went well, and brush off familiar thoughts.",
+  "After this chapter you can explain the 'cycling the puck' metaphor and its link to sudden gains and lower relapse."
+ ],
+ "sections": [
+  {
+   "id": "what-is-a-core-belief",
+   "title": "What is a core belief?",
+   "pages": "70-71",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Chapter 4 dealt with negative automatic thoughts. This chapter goes one level deeper and asks why the mind produces those thoughts so fast and so easily. The answer is that **core beliefs** sit underneath our everyday thoughts, and CBT can change them. The author advises reading chapter 4 first if CBT is new to you."
+    },
+    {
+     "t": "callout",
+     "kind": "example",
+     "title": "Case: Simon",
+     "text": "Simon helps his wife Maura with her dress zipper and later offers to carry the salad she made. Both times she does not thank him, and he feels a flash of irritation and a wish to make a sarcastic remark. He also feels his hard work and job stress go unseen while she is absorbed in their three children. Over time he notices the same feeling towards his children and at work, and asks himself whether the problem is everyone else or his own tendency to feel taken for granted. Teaching point: the same theme showing up across many situations is a clue to a core belief."
+    },
+    {
+     "t": "p",
+     "text": "Judith S. Beck (daughter of Aaron T. Beck) describes core beliefs as the most basic layer of belief: **global, rigid, and overgeneralized**. They are the foundation of how we see the world."
+    },
+    {
+     "t": "p",
+     "text": "Core beliefs explain why negative automatic thoughts are not random. If we watch the mind closely, the same themes keep coming back. The themes differ from person to person, and how we usually react to triggering situations shows what our own core beliefs are."
+    },
+    {
+     "t": "callout",
+     "kind": "key",
+     "title": "The radio station metaphor",
+     "text": "Think of a core belief as a radio station. The individual songs vary, yet the whole playlist has one style, so once you know the station you can guess what comes next. Simon's belief that he is unappreciated keeps 'playing' thoughts about people's lack of gratitude. By noticing which tracks your mind plays often, you learn which station you are tuned to, and with practice you can change the station."
+    }
+   ]
+  },
+  {
+   "id": "why-core-beliefs",
+   "title": "Why do we have core beliefs?",
+   "pages": "72-73",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "The brain has far too much information to process one item at a time. Picture arriving at a restaurant to meet a friend: crowds, tables, different rooms, countless small details. Working through each one deliberately would take ages."
+    },
+    {
+     "t": "p",
+     "text": "Instead, past experience gives us mental 'maps'. We know the greeter is the host, we expect to be handed a menu, and the meal unfolds in a familiar order up to paying and leaving. The brain builds shortcuts from earlier learning and brings an internal model to each new experience."
+    },
+    {
+     "t": "p",
+     "text": "In cognitive psychology, such internal models are named **schemas** or **scripts**. We follow many every day: getting ready for work, cooking, driving, paying at the grocery. They produce automatic responses that often need no conscious thought, such as driving safely while listening to the radio."
+    },
+    {
+     "t": "p",
+     "text": "The mind builds similar structures for emotionally charged situations such as rejection, success and failure. These are our core beliefs, and they shape thoughts, feelings and behaviour together."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Small failure: missing the train and arriving late to a meeting",
+      "Core belief: I am inadequate",
+      "Core belief: I am a person of worth"
+     ],
+     "rows": [
+      [
+       "Thought",
+       "I am irresponsible; this proves again that I am defective.",
+       "Being late is unfortunate but says nothing about my overall value."
+      ],
+      [
+       "Feeling",
+       "Guilt and regret.",
+       "Much less stress, because my worth does not depend on being on time."
+      ],
+      [
+       "Behaviour",
+       "Enters the meeting hesitantly, acting as if they have done something bad, not just apologising.",
+       "Not shaken even if the boss points out the lateness."
+      ]
+     ]
+    },
+    {
+     "t": "callout",
+     "kind": "key",
+     "title": "Events confirm beliefs more than they cause them",
+     "text": "Being late did not create the belief 'I am inadequate'. It simply seemed to confirm a belief that was already there."
+    },
+    {
+     "t": "callout",
+     "kind": "box",
+     "title": "Projection: what we assume others think",
+     "text": "Core beliefs often show up in our assumptions about how other people see us. We **project** our view of ourselves onto them. If after a mistake I assume everyone sees me as a terrible disappointment, that may be how I see myself. Noticing what you assume others believe about you is a way to uncover your core beliefs."
+    }
+   ]
+  },
+  {
+   "id": "identifying-core-beliefs",
+   "title": "Identifying your core beliefs",
+   "pages": "73-76",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Start with the negative automatic thoughts that come up often and look for a message that repeats. It can help to revisit the chapter 4 list of themes that lead to particular emotions (for example, thoughts of loss leading to depression, chapter 4, page 63)."
+    },
+    {
+     "t": "steps",
+     "items": [
+      "Write your frequent automatic thoughts around the outer ring of the **core belief diagram**.",
+      "Look across them and ask whether one central belief ties them together.",
+      "If you find one, write it in the centre of the diagram."
+     ]
+    },
+    {
+     "t": "callout",
+     "kind": "example",
+     "title": "Case: Esther",
+     "text": "Esther has a lot of health anxiety. Her outer ring held thoughts that she was having a heart attack, had a brain tumour, spinal meningitis, Lou Gehrig's disease or cancer, and that her plane would crash. The belief in the centre was that she would die young and abandon her children."
+    },
+    {
+     "t": "p",
+     "text": "On flights, Esther read each bump of turbulence as a sign the plane was about to crash. You might expect many safe landings to weaken her fear. They did not, because core beliefs work like a **filter**, passing along only information that agrees with the belief. Each flight left her thinking she had narrowly escaped and might not be so lucky next time."
+    },
+    {
+     "t": "callout",
+     "kind": "key",
+     "title": "A self-perpetuating loop",
+     "text": "Core beliefs and automatic thoughts keep each other going: each produces the other and is produced by it. Watch for moments when a core belief is blocking an objective view of reality. This means checking specific situations for thinking errors and not believing everything the mind says."
+    },
+    {
+     "t": "callout",
+     "kind": "box",
+     "title": "Dormant beliefs and relapse",
+     "text": "Negative core beliefs may sit unnoticed while we feel fine, then come to the front when a powerful emotion grips us. People prone to depression are especially likely to show a rise in negative beliefs during a low mood, which raises the risk of future episodes. The good news: people who have done CBT show a smaller rise in negative thinking during low moods, so the mind can be trained to guard against relapse."
+    },
+    {
+     "t": "p",
+     "text": "The **downward arrow technique** from chapter 4 (page 62) also leads to core beliefs. At each step, ask what it would mean if the thought were true, and keep going until you reach the bottom line."
+    },
+    {
+     "t": "callout",
+     "kind": "example",
+     "title": "Esther's downward arrow",
+     "text": "Starting from 'I have cancer', she asked what that would mean: that there is no cure; which would mean she will die soon; which would mean leaving her children without a mother."
+    }
+   ]
+  },
+  {
+   "id": "where-beliefs-come-from",
+   "title": "Where do our core beliefs come from?",
+   "pages": "76-78",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "**Genes.** Much of our tendency towards negative emotions, which personality researchers call **neuroticism**, is inherited, and research links core beliefs to neuroticism. Genes are unlikely to decide which specific beliefs we hold, though. Those depend on life experience."
+    },
+    {
+     "t": "callout",
+     "kind": "example",
+     "title": "Case: Sophie",
+     "text": "Sophie has felt 'not good enough' for as long as she can remember, back to kindergarten. She had ADHD as a child and, though very bright, learned to read late, so her parents had her repeat kindergarten after a move. Her younger sister Claire read before five and was often praised for being calm and doing well at school. As an adult, Sophie thinks her sense of inadequacy is rooted partly in feeling that she let her parents down and in believing Claire was the favoured child."
+    },
+    {
+     "t": "list",
+     "items": [
+      "**Patterns of treatment:** one moment of parental disapproval or light teasing rarely leaves a lasting mark, but a general pattern of treatment likely shapes how we see the world and ourselves.",
+      "**Single traumatic events:** if an event is traumatic enough, one episode can shape beliefs. One assault can change how safe the world feels; one betrayal can change how we trust.",
+      "**What we observed:** a child who watched a father constantly stressed about money may form a belief about scarcity; a mother who always warned 'be careful' may teach that the world is full of threat.",
+      "**Beliefs that once fitted:** a boy with an abusive parent learned that standing up for himself brought more abuse, and formed the belief 'I am helpless'. It reflected his real powerlessness then, but may persist decades later when he is no longer a helpless child."
+     ]
+    },
+    {
+     "t": "p",
+     "text": "Reflect on your own history and write your answers in your journal:"
+    },
+    {
+     "t": "list",
+     "items": [
+      "Do any events seem to have contributed to your core beliefs?",
+      "How did your family usually relate to one another in childhood?",
+      "What lessons did you pick up early in life, whether or not anyone meant to teach them?",
+      "In what ways could these experiences have coloured how you see the world, others and yourself?"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "reviewing-history",
+   "title": "Building new core beliefs: reviewing your history",
+   "pages": "78-80",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Once your core beliefs are written in your journal, you have several tools to change them. Sophie suspected her belief that she was fundamentally flawed was not fully accurate, yet it still felt true. She decided to treat it as an **experiment**: collect data that could confirm or disconfirm it. Framing it this way made her curious whether she had held a false assumption for years."
+    },
+    {
+     "t": "callout",
+     "kind": "example",
+     "title": "Sophie reviews her past",
+     "text": "Looking back, Sophie found at least as much evidence for her strengths as for her flaws. Her marks in high school were modest, yet she was admitted to a good college and graduated magna cum laude. She caught herself discounting this ('only because I worked so hard') and realised the old negative filter was at work. In fact she had found another strength: she is a hard worker."
+    },
+    {
+     "t": "steps",
+     "items": [
+      "Write the core belief at the top of the **core belief form**.",
+      "List past evidence that supports it.",
+      "List past evidence that contradicts it.",
+      "Watch for the belief bending your memory or interpretation (for example, a 'failure' belief making every disappointment seem entirely your fault). Keep it a fair test.",
+      "Review the completed form and judge how accurate the belief is. Check whether it rests on thinking errors such as black-and-white thinking (pages 56-57).",
+      "Write a more realistic **alternative belief**."
+     ]
+    },
+    {
+     "t": "callout",
+     "kind": "caution",
+     "title": "Do not overcorrect",
+     "text": "Aim for a realistic alternative, not an extremely positive one. A grand claim of total competence may not rest on facts and is hard to accept. Sophie chose 'I have many strengths', which felt both positive and reasonable. If the new belief does not feel true yet, that is expected. Old negative beliefs are stubborn, so change comes slowly, through repetition."
+    },
+    {
+     "t": "p",
+     "text": "A copy of the form is available from the publisher's website for the book."
+    }
+   ]
+  },
+  {
+   "id": "testing-current-evidence",
+   "title": "Testing current evidence",
+   "pages": "80-81",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "The same form can test the belief in the present. Over one day, log evidence for and against the belief as it happens. At the end of the day, review the data and ask how strong the case for the belief really is. You do not need to force yourself to believe anything; retraining thoughts takes time."
+    },
+    {
+     "t": "callout",
+     "kind": "box",
+     "title": "'Cycling the puck' in CBT",
+     "text": "The author's CBT supervisor was psychologist Dr. Rob DeRubeis, whose influential work showed that CBT and medication work equally well for depression (his name also appears in the book's foreword). He offered a hockey metaphor. When players attack, they pass the puck among themselves and stay in motion until a gap opens. In CBT the puck is a piece of evidence against the core belief, and we pass it around by returning to that evidence again and again. The goal comes when the mind takes the evidence in and the belief changes, which may feel like a sudden click or 'aha' moment. DeRubeis and colleagues linked these moments to **sudden gains**, quick drops in depression severity, which are also linked to a lower chance of relapse. This suggests the cognitive change is protective."
+    }
+   ]
+  },
+  {
+   "id": "lead-with-the-positive",
+   "title": "Practising the positive: lead with the positive",
+   "pages": "80-83",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Negative core beliefs have had countless chances to colour our thoughts, feelings and actions. Testing them is not enough; if we only knock down old beliefs, something has to replace them. We need persistent practice in new ways of thinking that support healthier core beliefs."
+    },
+    {
+     "t": "p",
+     "text": "Once we learn how our mind reacts in certain situations, we can **predict** our automatic thoughts and plan our answers in advance."
+    },
+    {
+     "t": "callout",
+     "kind": "example",
+     "title": "Case: Wendy",
+     "text": "Wendy presents often at work and always expects the audience to think poorly of her. Her core belief 'I am unlikable' filters what she sees, so a person folding their arms looks like impatience with her. Her more realistic belief, written on her form, is that most people who know her seem to like her. Because she knows what her mind will do, she prepares responses before the talk instead of waiting for the thoughts to ambush her."
+    },
+    {
+     "t": "p",
+     "text": "Wendy's form has a header and a two-column table:"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Form part",
+      "What goes in it (new example: a resident presenting at grand rounds)"
+     ],
+     "rows": [
+      [
+       "Situation",
+       "Presenting a case at grand rounds"
+      ],
+      [
+       "Relevant core belief",
+       "I am incompetent"
+      ],
+      [
+       "More realistic core belief",
+       "I have learned a great deal and usually manage well"
+      ],
+      [
+       "Likely automatic thought",
+       "The consultants think my case work-up is sloppy."
+      ],
+      [
+       "Rational response",
+       "My last two write-ups were returned with only minor comments."
+      ]
+     ]
+    },
+    {
+     "t": "steps",
+     "items": [
+      "Before the situation, read the alternative core belief.",
+      "Read each rational response and pause after each one to connect with it.",
+      "During the situation, focus on the 'plus column', the accurate positive observations.",
+      "If the old core belief shows up, remind yourself not to buy into it."
+     ]
+    },
+    {
+     "t": "callout",
+     "kind": "key",
+     "title": "Not generic affirmations",
+     "text": "These are not general positive slogans. They are responses tailored to the specific patterns that have troubled you."
+    },
+    {
+     "t": "p",
+     "text": "Counter-evidence is slowest to come to mind at the very moment you need it, when the belief is switched on and negative thoughts keep arriving. So write the plan down in advance, for example on an index card. Judith Beck calls this a **coping card**."
+    },
+    {
+     "t": "list",
+     "items": [
+      "Review the evidence for the realistic belief before entering a challenging situation.",
+      "Rehearse the realistic thoughts on waking and at bedtime, two times when the mind tends to dwell on negative thoughts.",
+      "This proactive approach replaces constant defence and chips away at the core belief instead of reinforcing it."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "three-good-things",
+   "title": "Keep a record of things that went well",
+   "pages": "83",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Research has repeatedly found value in reviewing the good things that happen. Each evening, list three things that went well that day, then note why each went well: pure luck, something you did, or something someone else did. Keeping this up regularly is linked to greater happiness and lower depression."
+    },
+    {
+     "t": "p",
+     "text": "The log is also a steady source of evidence against the negative core belief. For example, a woman who believes she never does anything right may record that she settled a difficult problem at work."
+    }
+   ]
+  },
+  {
+   "id": "brush-off",
+   "title": "Brush your shoulders off",
+   "pages": "84",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Once the core belief is named, we can guess which thoughts it will keep sending. With practice, we can take those thoughts less seriously."
+    },
+    {
+     "t": "steps",
+     "items": [
+      "At first, work each thought fully using the chapter 4 approach: write it down, look for evidence, and so on.",
+      "Over time you become confident that these thoughts are not telling the truth.",
+      "At that point, wave them off quickly and give them no more attention than they are worth."
+     ]
+    },
+    {
+     "t": "p",
+     "text": "Most people find a set phrase helpful to signal the brush-off. It should fit your own voice. Examples in the same spirit as the book's: 'There's that old song again.' 'Nice try, mind.' 'Not buying it today.' 'I know this trick.'"
+    },
+    {
+     "t": "callout",
+     "kind": "caution",
+     "title": "Keep it kind",
+     "text": "Skip any wording that attacks yourself, so the practice stays gentle and does not feel like punishment."
+    },
+    {
+     "t": "p",
+     "text": "Taking thoughts less seriously begins a different relationship with them, which leads into the mindfulness principles of chapter 6."
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "title": "Chapter summary and homework",
+   "pages": "85",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "This chapter built on chapter 4 by identifying and challenging core beliefs. Core beliefs do **double duty**: they produce negative automatic thoughts, and they also act as a mental filter that makes those thoughts hard to judge objectively. Changing them is not easy and needs persistent practice, so be patient with yourself."
+    },
+    {
+     "t": "steps",
+     "items": [
+      "Note recurring themes in your negative automatic thoughts.",
+      "Use the downward arrow to explore what your automatic thoughts mean.",
+      "Review parts of your past that may have shaped your core beliefs.",
+      "Test past and current evidence for and against your core beliefs.",
+      "Practise leading with the positive in situations likely to trigger belief-related thoughts.",
+      "Keep a daily record of three things that went well, and why.",
+      "Over time, shift towards shrugging off inaccurate thoughts and carrying on."
+     ]
+    }
+   ]
+  }
+ ],
+ "highYield": [
+  {
+   "text": "Core beliefs are the most basic level of belief: global, rigid and overgeneralized (Judith S. Beck).",
+   "page": 71
+  },
+  {
+   "text": "Automatic thoughts are not random; recurring themes across situations point to a core belief.",
+   "page": 71
+  },
+  {
+   "text": "Radio station metaphor: a core belief cues predictable 'songs' (thoughts) of one genre; with practice you can change the station.",
+   "page": 71
+  },
+  {
+   "text": "Core beliefs are schemas or scripts for emotional situations such as rejection, success and failure; events tend to confirm them rather than cause them.",
+   "page": 72
+  },
+  {
+   "text": "Projection: what we assume others think of us often reveals what we believe about ourselves.",
+   "page": 73
+  },
+  {
+   "text": "Core beliefs filter information, passing along only what confirms them, which is why Esther's safe landings did not reduce her fear.",
+   "page": 75
+  },
+  {
+   "text": "Core beliefs and automatic thoughts sustain each other in a loop, each producing the other.",
+   "page": 75
+  },
+  {
+   "text": "Negative core beliefs can lie dormant and reappear in low mood; people who have had CBT show a smaller rise in negative thinking, lowering relapse risk.",
+   "page": 75
+  },
+  {
+   "text": "Neuroticism is largely inherited and linked to core beliefs, but the specific beliefs come from life experience: patterns of treatment, single traumas, and what we observed.",
+   "page": 76
+  },
+  {
+   "text": "Some beliefs made sense in childhood (for example 'I am helpless' with an abusive parent) but persist after they stop being useful.",
+   "page": 77
+  },
+  {
+   "text": "Core belief form: belief, evidence for, evidence against, accuracy, alternative belief. Make it a fair test and check for thinking errors.",
+   "page": 79
+  },
+  {
+   "text": "The alternative belief should be realistic, not extremely positive; it takes time and repetition to feel true.",
+   "page": 80
+  },
+  {
+   "text": "Cycling the puck: repeatedly consider evidence against the belief until it 'clicks'; such moments relate to sudden gains and lower relapse.",
+   "page": 81
+  },
+  {
+   "text": "Lead with the positive: predict likely automatic thoughts, prepare rational responses in writing (a coping card), and review them before the situation and at waking and bedtime.",
+   "page": 83
+  },
+  {
+   "text": "Three good things: each evening write three things that went well and why; consistent use brings more happiness and less depression.",
+   "page": 83
+  },
+  {
+   "text": "Brush-off: once you are sure the thoughts are false, dismiss them with a set phrase in your own voice that is not self-critical.",
+   "page": 84
+  }
+ ],
+ "cases": [
+  {
+   "name": "Simon",
+   "page": 70,
+   "summary": "Simon feels irritated when his wife Maura does not thank him for small favours, and feels his work and stress go unnoticed. He then notices the same feeling with his children and at work, and wonders whether he has a general tendency to feel taken for granted.",
+   "lesson": "A feeling that repeats across many people and settings is a clue to a core belief, here 'I am unappreciated'."
+  },
+  {
+   "name": "Esther",
+   "page": 74,
+   "summary": "Esther has health anxiety, with thoughts of heart attack, brain tumour, spinal meningitis, Lou Gehrig's disease, cancer and plane crashes, all tied to a central belief that she will die young and abandon her children. Safe flights never reassured her because she read every bump as a near miss.",
+   "lesson": "Core beliefs filter out disconfirming evidence; the core belief diagram and downward arrow help reveal the belief underneath."
+  },
+  {
+   "name": "Sophie",
+   "page": 76,
+   "summary": "Sophie has long felt not good enough, linked to childhood ADHD, repeating kindergarten, and comparison with a praised younger sister. Reviewing her history as an experiment, she found strong contradicting evidence (good college, magna cum laude, hard work) and adopted 'I have many strengths'.",
+   "lesson": "Treat a core belief as a hypothesis, watch for the filter discounting good evidence, and choose a realistic rather than extreme alternative."
+  },
+  {
+   "name": "Wendy",
+   "page": 81,
+   "summary": "Wendy expects audiences to dislike her and reads neutral body language as impatience, driven by the belief 'I am unlikable'. She wrote out likely automatic thoughts and rational responses before a presentation and reviewed them beforehand, focusing on the positive evidence while presenting.",
+   "lesson": "When you can predict your automatic thoughts, prepare responses in advance and lead with the positive rather than waiting to defend."
+  }
+ ],
+ "techniques": [
+  {
+   "id": "c5-recurring-themes",
+   "name": "Spot recurring themes",
+   "strand": "think",
+   "problems": [
+    "general",
+    "depression",
+    "anxiety"
+   ],
+   "what": "Look across your negative automatic thoughts for messages that keep repeating, including what you assume others think of you. Repeating themes reveal the core belief driving them.",
+   "how": [
+    "Review your thought records from chapter 4.",
+    "Note any message that appears in many situations or with different people.",
+    "Ask what you assume others believe about you in these moments, since that may be your own view of yourself.",
+    "Write the possible core belief in your journal."
+   ],
+   "page": 73,
+   "patient_en": "Our minds tend to play the same kind of thought again and again, like a radio station with one type of song. If we look at your worries over the past weeks, we may find one message behind many of them. Finding that message helps us work on the root, not just the leaves.",
+   "patient_tl": "Napapansin po natin na paulit-ulit ang klase ng iniisip natin, parang radyo na iisang klase lang ng kanta ang pinapatugtog. Kung babalikan natin ang mga iniisip ninyo nitong mga nakaraang linggo, baka may isang mensahe sa likod ng marami sa mga ito. Kapag nakita natin 'yon, mas matutugunan natin ang ugat ng problema."
+  },
+  {
+   "id": "c5-core-belief-diagram",
+   "name": "Core belief diagram",
+   "strand": "think",
+   "problems": [
+    "anxiety",
+    "depression",
+    "general"
+   ],
+   "what": "A circle diagram with frequent automatic thoughts written around the outer ring and the belief that unites them in the centre. It makes the common thread visible.",
+   "how": [
+    "Draw a ring with a space in the middle.",
+    "Write your frequent automatic thoughts around the outer ring.",
+    "Ask what single belief connects them.",
+    "Write that belief in the centre."
+   ],
+   "page": 74,
+   "patient_en": "Let us write your usual worrying thoughts in a circle. Then we look at them together and ask what one belief connects all of them. That belief goes in the middle, and it is often what we most need to work on.",
+   "patient_tl": "Isulat po natin sa paligid ng bilog ang mga madalas ninyong iniisip na nakakabahala. Tapos titingnan natin kung ano ang iisang paniniwala na nagdudugtong sa lahat ng ito. Iyon ang ilalagay natin sa gitna, at kadalasan iyon ang pinakamahalagang pagtrabahuhan natin."
+  },
+  {
+   "id": "c5-downward-arrow",
+   "name": "Downward arrow to the core belief",
+   "strand": "think",
+   "problems": [
+    "anxiety",
+    "depression",
+    "worry"
+   ],
+   "what": "Starting from one automatic thought, repeatedly ask what it would mean if it were true. Each answer goes one layer deeper until the core belief appears.",
+   "how": [
+    "Write down one automatic thought.",
+    "Ask: if this were true, what would it mean?",
+    "Write the answer below with an arrow.",
+    "Repeat the question on each new answer until you reach a basic belief about yourself, others or the world."
+   ],
+   "page": 75,
+   "patient_en": "Let us take one thought and follow it down. Each time, I will ask, 'If that were true, what would it mean for you?' After a few steps we usually reach the deeper belief that makes the thought so painful.",
+   "patient_tl": "Kunin po natin ang isang iniisip ninyo at sundan natin pababa. Bawat sagot, itatanong ko, 'Kung totoo po 'yan, ano ang ibig sabihin nito para sa inyo?' Pagkalipas ng ilang hakbang, kadalasan ay lumalabas ang mas malalim na paniniwala kung bakit ganoon kasakit ang iniisip."
+  },
+  {
+   "id": "c5-history-reflection",
+   "name": "Reflect on the roots of your beliefs",
+   "strand": "think",
+   "problems": [
+    "general",
+    "self-criticism"
+   ],
+   "what": "Journal about events, family dynamics and early lessons that may have shaped a core belief. Seeing that a belief was learned, and may once have fitted the situation, loosens its hold.",
+   "how": [
+    "List events that stand out as possible sources of the belief.",
+    "Describe the main family dynamics while growing up.",
+    "Note what you were taught, on purpose or not, including what you saw others do.",
+    "Ask whether the belief made sense then and whether it still fits now."
+   ],
+   "page": 77,
+   "patient_en": "Some beliefs were learned when we were young, from how we were treated or what we saw at home. They may have made sense back then. Writing about this helps us see whether the belief still fits the person you are today.",
+   "patient_tl": "May mga paniniwala po tayong natutunan noong bata pa tayo, mula sa pagtrato sa atin o sa nakita natin sa bahay. Maaaring tama ang mga iyon noong panahong iyon. Kapag isinulat natin ito, mas makikita natin kung akma pa ba ang paniniwalang iyon sa kung sino kayo ngayon."
+  },
+  {
+   "id": "c5-core-belief-form",
+   "name": "Core belief form: test past and current evidence",
+   "strand": "think",
+   "problems": [
+    "depression",
+    "self-criticism",
+    "anxiety"
+   ],
+   "what": "Treat the belief as a hypothesis and gather evidence for and against it from your history and from a single day, then rate its accuracy. A fair test exposes the filter and the thinking errors that keep the belief going.",
+   "how": [
+    "Write the core belief at the top.",
+    "List past evidence that supports and contradicts it, watching for biased memory.",
+    "For current evidence, log for and against items as they happen during one day.",
+    "At the end, judge how accurate the belief is and look for thinking errors such as black-and-white thinking.",
+    "Write a realistic alternative belief."
+   ],
+   "page": 79,
+   "patient_en": "Let us treat this belief like a scientist would, as an idea to test rather than a fact. We will list what supports it and what goes against it, from your past and from today. Then we decide together how accurate it really is.",
+   "patient_tl": "Ituring po natin ang paniniwalang ito na parang eksperimento, isang ideya na susubukan, hindi katotohanang tiyak na. Ililista natin ang mga ebidensyang sumusuporta at sumasalungat dito, mula sa nakaraan ninyo at sa araw na ito. Pagkatapos, sabay nating titingnan kung gaano ito katotoo."
+  },
+  {
+   "id": "c5-realistic-alternative",
+   "name": "Write a realistic alternative belief",
+   "strand": "think",
+   "problems": [
+    "self-criticism",
+    "depression"
+   ],
+   "what": "Replace the old belief with one that is positive but believable and supported by the evidence, not an extreme compliment. Realistic beliefs are easier to accept and to strengthen over time.",
+   "how": [
+    "Review the evidence you collected.",
+    "Draft a balanced belief that the evidence supports.",
+    "Check that it is not overcompensating or hard to believe.",
+    "Accept that it may not feel true yet and plan to repeat it often."
+   ],
+   "page": 80,
+   "patient_en": "We do not need to swing to the other extreme and say you are perfect. We want a fair statement you can actually believe, based on what we found. It is normal if it does not feel true yet; it grows stronger with practice.",
+   "patient_tl": "Hindi po natin kailangang lumipat sa kabilang dulo at sabihing perpekto kayo. Ang hanap natin ay isang patas na pahayag na kaya ninyong paniwalaan, batay sa nakita nating ebidensya. Normal lang po kung hindi pa ito ramdam na totoo ngayon; lumalakas ito habang inuulit."
+  },
+  {
+   "id": "c5-lead-with-positive",
+   "name": "Lead with the positive (coping card)",
+   "strand": "think",
+   "problems": [
+    "anxiety",
+    "self-criticism",
+    "stress"
+   ],
+   "what": "Predict the automatic thoughts a situation will trigger, write a rational response for each, and review them before the situation. Planning ahead works because counter-evidence is hardest to find once the belief is activated.",
+   "how": [
+    "Name the situation, the relevant core belief and the more realistic belief.",
+    "List the likely automatic thoughts.",
+    "Write a specific, evidence-based rational response to each.",
+    "Put the plan on an index card (a coping card).",
+    "Review it before the situation, pausing on each response, and on waking and at bedtime.",
+    "In the situation, focus on the positive evidence and do not buy into the old belief."
+   ],
+   "page": 82,
+   "patient_en": "You already know what your mind tends to say before situations like this. So let us prepare your answers ahead of time and write them on a small card. Read it before you go in, and also in the morning and before sleep.",
+   "patient_tl": "Alam na po natin kung ano ang kadalasang sinasabi ng isip ninyo bago ang ganitong sitwasyon. Kaya ihanda na natin ang mga sagot ninyo at isulat sa maliit na card. Basahin po ninyo ito bago pumasok, at pati sa paggising at bago matulog."
+  },
+  {
+   "id": "c5-three-good-things",
+   "name": "Three things that went well",
+   "strand": "think",
+   "problems": [
+    "depression",
+    "self-criticism",
+    "general"
+   ],
+   "what": "Each evening, write three things that went well and why they went well. Consistent practice leads to more happiness and less depression and supplies evidence against the negative core belief.",
+   "how": [
+    "At the end of each day, write three things that went well.",
+    "For each, write why: luck, something you did, or something someone else did.",
+    "Notice any entry that contradicts your negative core belief.",
+    "Repeat daily."
+   ],
+   "page": 83,
+   "patient_en": "Before bed, write three things that went well today, even small ones, and why they went well. Doing this every day has been shown to lift mood. It also helps you notice proof that the harsh belief about yourself is not the full story.",
+   "patient_tl": "Bago po matulog, isulat ang tatlong bagay na naging maayos ngayong araw, kahit maliliit lang, at kung bakit naging maayos. Napatunayan na nakakagaan ito ng loob kapag ginagawa araw-araw. Makakatulong din ito para makita ninyong hindi buong kuwento ang mabigat na paniniwala tungkol sa sarili ninyo."
+  },
+  {
+   "id": "c5-brush-off",
+   "name": "Brush your shoulders off",
+   "strand": "think",
+   "problems": [
+    "self-criticism",
+    "worry",
+    "general"
+   ],
+   "what": "Once you are confident a familiar thought is false, dismiss it quickly with a set phrase instead of analysing it again. This gives the thought minimal attention and starts a new relationship with thoughts.",
+   "how": [
+    "Work familiar thoughts fully with chapter 4 methods until you are sure they are inaccurate.",
+    "Choose a brief brush-off phrase in your own voice.",
+    "Check that it is not self-critical.",
+    "When the thought appears, say the phrase and carry on with what you were doing."
+   ],
+   "page": 84,
+   "patient_en": "We have checked this thought many times and we know it is not true. Now you can simply recognise it and let it pass, with a short phrase like 'There's that old song again.' Choose words that sound like you and that are kind, not harsh.",
+   "patient_tl": "Ilang beses na po nating sinuri ang iniisip na ito at alam nating hindi ito totoo. Ngayon, puwede na lang ninyo itong kilalanin at palampasin, gamit ang maikling linya tulad ng 'Ayan na naman 'yung lumang kanta.' Pumili po kayo ng salitang parang kayo talaga, at mabait, hindi masakit."
+  },
+  {
+   "id": "c5-cycle-the-puck",
+   "name": "Cycle the puck",
+   "strand": "think",
+   "problems": [
+    "depression",
+    "self-criticism",
+    "general"
+   ],
+   "what": "A metaphor from Dr. Rob DeRubeis for repeatedly returning to evidence against a core belief until the mind absorbs it and the belief shifts, often with an aha moment.",
+   "how": [
+    "Collect evidence that goes against the core belief.",
+    "Pass it around in your mind again and again, as hockey players pass the puck, rather than considering it once.",
+    "Notice the moment when the evidence seems to click and the belief loosens.",
+    "Keep going, because such moments are linked to sudden gains and a lower chance of relapse."
+   ],
+   "page": 81,
+   "patient_en": "Think of the facts that go against your harsh belief as a puck in a hockey game. We keep passing it around, again and again, until it finally goes in. When it does, you may feel a click, an aha, and the belief loosens its grip.",
+   "patient_tl": "Isipin po ninyo na ang mga katotohanang sumasalungat sa mabigat ninyong paniniwala ay parang puck sa hockey. Paulit-ulit nating ipapasa-pasa ito hanggang sa tumama. Kapag nangyari iyon, baka may maramdaman kayong 'ah, ganoon pala,' at lumuwag ang hawak ng paniniwala sa inyo."
+  }
+ ],
+ "homework": [
+  {
+   "id": "c5h1",
+   "text": "Note recurring themes in your negative automatic thoughts.",
+   "page": 85
+  },
+  {
+   "id": "c5h2",
+   "text": "Use the downward arrow technique to explore what your automatic thoughts mean.",
+   "page": 85
+  },
+  {
+   "id": "c5h3",
+   "text": "Review parts of your past that may have shaped your core beliefs, and journal about them.",
+   "page": 85
+  },
+  {
+   "id": "c5h4",
+   "text": "Test past and current evidence for and against your core beliefs using the core belief form.",
+   "page": 85
+  },
+  {
+   "id": "c5h5",
+   "text": "Practise leading with the positive before situations likely to trigger belief-related automatic thoughts.",
+   "page": 85
+  },
+  {
+   "id": "c5h6",
+   "text": "Each day, record three things that went well and why.",
+   "page": 85
+  },
+  {
+   "id": "c5h7",
+   "text": "Over time, practise shrugging off inaccurate thoughts and continuing on your way.",
+   "page": 85
+  }
+ ],
+ "glossary": [
+  {
+   "term": "Core belief",
+   "def": "The deepest level of belief, global, rigid and overgeneralized, that forms the base of how we see the world and drives recurring automatic thoughts.",
+   "page": 71
+  },
+  {
+   "term": "Schema (script)",
+   "def": "An internal mental model built from past learning that lets us handle familiar situations quickly and automatically.",
+   "page": 72
+  },
+  {
+   "term": "Projection",
+   "def": "Assuming others see us the way we actually see ourselves; a clue to our core beliefs.",
+   "page": 73
+  },
+  {
+   "term": "Core belief diagram",
+   "def": "A figure with automatic thoughts around an outer ring and the belief linking them in the centre.",
+   "page": 74
+  },
+  {
+   "term": "Filter (of a core belief)",
+   "def": "The way a core belief passes along only information that agrees with it and screens out contradicting evidence.",
+   "page": 75
+  },
+  {
+   "term": "Downward arrow technique",
+   "def": "Repeatedly asking what it would mean if a thought were true, to move from a surface thought to the underlying belief.",
+   "page": 75
+  },
+  {
+   "term": "Neuroticism",
+   "def": "The personality tendency to experience negative emotions, largely inherited and linked to core beliefs.",
+   "page": 76
+  },
+  {
+   "term": "Core belief form",
+   "def": "A worksheet listing the core belief, evidence supporting it, evidence contradicting it, its accuracy, and an alternative belief.",
+   "page": 79
+  },
+  {
+   "term": "Alternative belief",
+   "def": "A more realistic replacement for a negative core belief, positive but believable rather than extreme.",
+   "page": 80
+  },
+  {
+   "term": "Cycling the puck",
+   "def": "Dr. Rob DeRubeis's hockey metaphor for passing evidence against a core belief around again and again until the mind takes it in.",
+   "page": 81
+  },
+  {
+   "term": "Sudden gains",
+   "def": "Quick drops in depression severity during CBT, linked to 'aha' moments of cognitive change and lower relapse.",
+   "page": 81
+  },
+  {
+   "term": "Rational response",
+   "def": "A prepared, evidence-based answer to a predicted automatic thought.",
+   "page": 82
+  },
+  {
+   "term": "Coping card",
+   "def": "Judith Beck's term for an index card holding a written plan for answering anticipated automatic thoughts.",
+   "page": 83
+  },
+  {
+   "term": "Brush-off phrase",
+   "def": "A short, non-critical phrase in your own voice used to dismiss a thought you already know to be false.",
+   "page": 84
+  }
+ ],
+ "cards": [
+  {
+   "q": "How does Judith S. Beck describe core beliefs?",
+   "a": "As the most fundamental level of belief: global, rigid and overgeneralized.",
+   "page": 71
+  },
+  {
+   "q": "What clue led Simon to suspect a core belief?",
+   "a": "He felt taken for granted not only by his wife but also by his children and at work, so the theme repeated across settings.",
+   "page": 71
+  },
+  {
+   "q": "Explain the radio station metaphor.",
+   "a": "A core belief is like a station: the songs (thoughts) differ but share a genre, so you can predict them. Noticing the tracks shows your frequency, and practice lets you change station.",
+   "page": 71
+  },
+  {
+   "q": "Why does the brain develop schemas or scripts?",
+   "a": "It cannot consciously process every stimulus, so it builds shortcuts from prior learning that guide behaviour efficiently, like knowing what happens in a restaurant.",
+   "page": 72
+  },
+  {
+   "q": "In the late-for-the-meeting example, did lateness cause the belief 'I am inadequate'?",
+   "a": "No. The event confirmed a belief already there rather than creating it.",
+   "page": 73
+  },
+  {
+   "q": "How would someone who believes they are a person of worth react to arriving late?",
+   "a": "They would see it as regrettable but not a verdict on their value, feel less stress, and not be shaken by a boss's comment.",
+   "page": 73
+  },
+  {
+   "q": "What is projection and how can it reveal a core belief?",
+   "a": "Projecting our self-view onto others. If you assume people see you as a disappointment, you may see yourself that way.",
+   "page": 73
+  },
+  {
+   "q": "How is the core belief diagram used?",
+   "a": "Write frequent automatic thoughts on the outer ring, then write the central belief that unites them in the middle.",
+   "page": 74
+  },
+  {
+   "q": "What was the centre of Esther's core belief diagram?",
+   "a": "That she would die young and abandon her children.",
+   "page": 74
+  },
+  {
+   "q": "Why did many safe flights not reduce Esther's fear?",
+   "a": "Her core belief filtered the evidence; she read each bump as a narrow escape and concluded she might not be lucky next time.",
+   "page": 75
+  },
+  {
+   "q": "What does it mean that core beliefs and automatic thoughts are self-perpetuating?",
+   "a": "Each produces the other and is produced by it, so the loop keeps itself going.",
+   "page": 75
+  },
+  {
+   "q": "When do dormant negative core beliefs tend to appear, and why does it matter?",
+   "a": "During strong emotion or low mood, especially in people prone to depression, which raises relapse risk. CBT reduces this rise in negative thinking.",
+   "page": 75
+  },
+  {
+   "q": "What question drives each step of the downward arrow?",
+   "a": "If this thought were true, what would it mean?",
+   "page": 75
+  },
+  {
+   "q": "Do genes decide which core beliefs we hold?",
+   "a": "Genes shape neuroticism, which is linked to core beliefs, but the specific beliefs depend on life experience.",
+   "page": 76
+  },
+  {
+   "q": "Can a single event create a core belief?",
+   "a": "Usually a pattern of treatment is needed, but a sufficiently traumatic single event, like an assault or betrayal, can shape beliefs.",
+   "page": 77
+  },
+  {
+   "q": "Give the book's example of a belief that made sense once but no longer helps.",
+   "a": "A boy with an abusive parent learned 'I am helpless' because standing up brought more abuse; the belief may last into adulthood when it no longer fits.",
+   "page": 77
+  },
+  {
+   "q": "Why did Sophie frame her belief review as an experiment?",
+   "a": "It made her curious rather than defensive, open to the possibility that she had held a false assumption for years.",
+   "page": 78
+  },
+  {
+   "q": "How did Sophie's filter show up when she reviewed her college success?",
+   "a": "She discounted it as only due to hard work, then realised hard work was itself a strength.",
+   "page": 78
+  },
+  {
+   "q": "List the fields of the core belief form.",
+   "a": "Core belief; evidence supporting; evidence contradicting; accuracy of my core belief; alternative belief.",
+   "page": 79
+  },
+  {
+   "q": "Why should the alternative belief not be extremely positive?",
+   "a": "An extreme belief may not be factual and will be hard to believe. A realistic one like 'I have many strengths' is easier to accept.",
+   "page": 80
+  },
+  {
+   "q": "How do you test current evidence for a core belief?",
+   "a": "Log evidence for and against during one day, then review at day's end how strong the case for the belief is.",
+   "page": 80
+  },
+  {
+   "q": "What is the 'puck' and what is 'scoring' in cycling the puck?",
+   "a": "The puck is a piece of evidence against the core belief; scoring is the mind taking it in and changing the belief, often felt as an aha moment.",
+   "page": 81
+  },
+  {
+   "q": "Why do sudden gains matter?",
+   "a": "They are quick drops in depression severity linked to a lower chance of later relapse, suggesting cognitive change is protective.",
+   "page": 81
+  },
+  {
+   "q": "Why write rational responses down before a trigger situation?",
+   "a": "Counter-evidence is hardest to find when the belief is activated and thoughts are flooding in.",
+   "page": 83
+  },
+  {
+   "q": "When does the book suggest rehearsing realistic thoughts, besides before a challenge?",
+   "a": "On waking and at bedtime, when the mind tends to dwell on negative thoughts.",
+   "page": 83
+  },
+  {
+   "q": "How is leading with the positive different from affirmations?",
+   "a": "Responses are tailored to your specific problem patterns and grounded in evidence, not generic slogans.",
+   "page": 83
+  },
+  {
+   "q": "Describe the three good things exercise.",
+   "a": "Each evening write three things that went well and why (luck, your action, or another person's). It increases happiness and reduces depression.",
+   "page": 83
+  },
+  {
+   "q": "When is it appropriate to brush off a thought rather than analyse it?",
+   "a": "After working it fully with chapter 4 methods and becoming confident it is not true.",
+   "page": 84
+  },
+  {
+   "q": "What is the caveat for brush-off phrases?",
+   "a": "Do not choose one that feels self-critical; the exercise should not be punishing.",
+   "page": 84
+  },
+  {
+   "q": "What 'double duty' do core beliefs perform?",
+   "a": "They produce negative automatic thoughts and create a filter that interferes with judging those thoughts objectively.",
+   "page": 85
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Which description of core beliefs matches the chapter?",
+   "options": [
+    "Global, rigid and overgeneralized",
+    "Specific, flexible and situation-bound",
+    "Random thoughts that pass quickly",
+    "Conscious rules we choose each morning"
+   ],
+   "answer": 0,
+   "why": "Judith S. Beck describes core beliefs as the most fundamental level of belief: global, rigid and overgeneralized.",
+   "page": 71
+  },
+  {
+   "q": "A patient says, 'Whenever I make a mistake, I'm sure everyone thinks I'm useless.' Which process does the chapter say this may reveal?",
+   "options": [
+    "Black-and-white thinking about others",
+    "Projection of the patient's own view of themselves",
+    "Mind reading that has nothing to do with self-view",
+    "A sudden gain"
+   ],
+   "answer": 1,
+   "why": "Assuming others see us a certain way often reflects how we see ourselves, a type of projection that can reveal core beliefs.",
+   "page": 73
+  },
+  {
+   "q": "Why did Esther's many safe flights fail to reduce her fear?",
+   "options": [
+    "Safe landings are not real evidence",
+    "She did not fly often enough",
+    "Her core belief filtered information so only confirming evidence got through",
+    "She was taking medication that blocked learning"
+   ],
+   "answer": 2,
+   "why": "Core beliefs act as a filter; each flight felt like a narrow escape rather than proof of safety.",
+   "page": 75
+  },
+  {
+   "q": "According to the chapter, what happens to negative core beliefs in people prone to depression when mood drops?",
+   "options": [
+    "They disappear",
+    "They stay exactly the same",
+    "They turn into positive beliefs",
+    "They increase, raising the risk of future episodes"
+   ],
+   "answer": 3,
+   "why": "Negative beliefs can lie dormant and rise during low mood; CBT reduces the size of this rise.",
+   "page": 75
+  },
+  {
+   "q": "In the downward arrow, what question is asked at each step?",
+   "options": [
+    "If this were true, what would it mean?",
+    "What is the evidence for this?",
+    "How strongly do you believe this from 0 to 100?",
+    "Who taught you this?"
+   ],
+   "answer": 0,
+   "why": "Each step asks what it would mean if the thought were true, moving down to the core belief.",
+   "page": 75
+  },
+  {
+   "q": "What does the chapter say about genes and core beliefs?",
+   "options": [
+    "Genes determine the exact content of core beliefs",
+    "Genes shape neuroticism, which is linked to core beliefs, but specific beliefs come from experience",
+    "Genes have no role at all",
+    "Only identical twins share core beliefs"
+   ],
+   "answer": 1,
+   "why": "Neuroticism is largely inherited and tied to core beliefs, but specific beliefs depend on life experience.",
+   "page": 76
+  },
+  {
+   "q": "A man was raised by an abusive parent and still believes 'I am helpless' at 45. How does the chapter frame this belief?",
+   "options": [
+    "It was never accurate",
+    "It is purely genetic",
+    "It reflected his real powerlessness as a child but may no longer fit",
+    "It proves he is still helpless"
+   ],
+   "answer": 2,
+   "why": "Some beliefs made sense earlier in life but are less useful now that the person is no longer a helpless child.",
+   "page": 77
+  },
+  {
+   "q": "A resident's patient completes the core belief form and writes the alternative belief 'I am brilliant at everything.' What is the best feedback?",
+   "options": [
+    "Excellent, the more positive the better",
+    "Keep the old belief until the new one feels true",
+    "Delete the evidence column instead",
+    "Replace it with a realistic, believable belief supported by the evidence"
+   ],
+   "answer": 3,
+   "why": "The book warns against overcompensating with extreme positive beliefs that may not be factual and are hard to believe.",
+   "page": 80
+  },
+  {
+   "q": "In 'cycling the puck', what is the puck?",
+   "options": [
+    "Evidence against the core belief",
+    "Medication",
+    "The negative automatic thought",
+    "The therapist's advice"
+   ],
+   "answer": 0,
+   "why": "The puck is evidence against the core belief, passed around repeatedly until the mind absorbs it.",
+   "page": 81
+  },
+  {
+   "q": "Sudden gains in CBT for depression are linked to which outcome?",
+   "options": [
+    "Higher dropout",
+    "Lower likelihood of later relapse",
+    "Need for longer treatment",
+    "Worse sleep"
+   ],
+   "answer": 1,
+   "why": "Sudden gains are associated with a lower chance of relapse, suggesting cognitive change is protective.",
+   "page": 81
+  },
+  {
+   "q": "A teacher dreads parent conferences because she believes she is incompetent. What does 'lead with the positive' recommend?",
+   "options": [
+    "Wait until the thoughts appear and then challenge them",
+    "Avoid conferences until the belief changes",
+    "Predict likely thoughts, write rational responses in advance, and review them beforehand",
+    "Repeat a generic affirmation like 'I am amazing'"
+   ],
+   "answer": 2,
+   "why": "Knowing what the mind will say lets us plan tailored responses ahead, rather than always playing defence.",
+   "page": 82
+  },
+  {
+   "q": "Why does the chapter advise writing your plan on a coping card?",
+   "options": [
+    "So the therapist can grade it",
+    "Writing makes thoughts disappear",
+    "Cards are required by CBT protocols",
+    "Counter-evidence is hardest to find when the belief is activated"
+   ],
+   "answer": 3,
+   "why": "When negative beliefs are active and thoughts are flooding in, it is hard to generate contradicting evidence, so the plan should be prepared in writing.",
+   "page": 83
+  },
+  {
+   "q": "Apart from before a challenging situation, when does the chapter suggest rehearsing realistic thoughts?",
+   "options": [
+    "On waking and at bedtime",
+    "Only during therapy sessions",
+    "Only after a panic attack",
+    "At lunch"
+   ],
+   "answer": 0,
+   "why": "Morning and night are two times when the mind tends to dwell on negative thoughts.",
+   "page": 83
+  },
+  {
+   "q": "A patient asks what to write in the three good things log. Which instruction is correct?",
+   "options": [
+    "Three things that went wrong and how to fix them",
+    "Three things that went well and why they went well",
+    "Three goals for tomorrow",
+    "Three compliments from other people only"
+   ],
+   "answer": 1,
+   "why": "Write three things that went well each day and why: luck, your action, or someone else's.",
+   "page": 83
+  },
+  {
+   "q": "A patient chooses the brush-off phrase 'Shut up, you idiot.' What is the concern?",
+   "options": [
+    "It is too short",
+    "It should be in English",
+    "It is self-critical and makes the exercise punishing",
+    "Brush-off phrases should never be used"
+   ],
+   "answer": 2,
+   "why": "The book cautions against phrases that feel self-critical.",
+   "page": 84
+  },
+  {
+   "q": "When is it appropriate to move from full analysis of a thought to brushing it off?",
+   "options": [
+    "From the very first time the thought appears",
+    "Never; every thought must be analysed",
+    "Only after a sudden gain",
+    "Once you know with confidence the thought is not telling the truth"
+   ],
+   "answer": 3,
+   "why": "First work thoughts fully; once confident they are false, shift to quick dismissal.",
+   "page": 84
+  },
+  {
+   "q": "Which pair describes the 'double duty' of core beliefs?",
+   "options": [
+    "They produce automatic thoughts and filter how we evaluate them",
+    "They cause sleep problems and appetite change",
+    "They come from genes and from parents",
+    "They protect us and motivate us"
+   ],
+   "answer": 0,
+   "why": "Core beliefs both generate negative automatic thoughts and create a filter that blocks objective evaluation.",
+   "page": 85
+  }
+ ],
+ "tagalog": {
+  "title": "Kilalanin at Baguhin ang Inyong mga Pangunahing Paniniwala (Core Beliefs)",
+  "points": [
+   "Ang core belief ay ang pinakamalalim na paniniwala natin tungkol sa sarili, sa ibang tao at sa mundo. Malawak ito, matigas, at sobrang pangkalahatan.",
+   "Hindi basta-basta lumilitaw ang mga negatibong iniisip. Kapag paulit-ulit ang tema, malamang may core belief sa likod nito, parang istasyon ng radyo na iisang klase ng kanta ang pinapatugtog.",
+   "Parang salaan ang core belief: pinapapasok lang nito ang impormasyong sumasang-ayon dito, at hindi pinapansin ang ebidensyang kontra.",
+   "Puwedeng tahimik ang negatibong paniniwala kapag maayos ang pakiramdam, pero lumalabas ito kapag malungkot o mabigat ang emosyon. Nakakatulong ang CBT para hindi na ito masyadong lumakas.",
+   "Nabubuo ang core beliefs mula sa paulit-ulit na pagtrato sa atin, sa matinding trauma, at sa nakita natin sa bahay habang lumalaki. May mga paniniwalang tama noon pero hindi na akma ngayon.",
+   "Sinusuri natin ang core belief na parang eksperimento: inililista ang ebidensyang sumusuporta at sumasalungat, mula sa nakaraan at sa araw-araw, para makita kung gaano ito katotoo.",
+   "Ang bagong paniniwala ay dapat makatotohanan at kapani-paniwala, hindi sobrang positibo. Normal lang na matagal bago ito maramdamang totoo.",
+   "Kapag alam na natin ang sasabihin ng isip sa isang sitwasyon, maghanda na ng sagot at isulat sa coping card, at basahin bago pumasok, sa paggising at bago matulog.",
+   "Gabi-gabi, isulat ang tatlong bagay na naging maayos at kung bakit. Nakakagaan ito ng loob at nagbibigay ng ebidensya laban sa negatibong paniniwala.",
+   "Kapag sigurado na tayong hindi totoo ang isang lumang iniisip, puwede na itong palampasin gamit ang maikling, mabait na linya."
+  ],
+  "phrases": [
+   {
+    "en": "Have you noticed that the same kind of thought keeps coming back in different situations?",
+    "tl": "Napansin n'yo po ba na paulit-ulit 'yung parehong klase ng iniisip kahit iba-iba ang sitwasyon?"
+   },
+   {
+    "en": "If that thought were true, what would it mean about you?",
+    "tl": "Kung totoo po 'yang iniisip na 'yan, ano po ang ibig sabihin nito tungkol sa inyo?"
+   },
+   {
+    "en": "What do you imagine other people think of you when this happens?",
+    "tl": "Ano po sa tingin n'yo ang iniisip ng ibang tao tungkol sa inyo kapag nangyayari ito?"
+   },
+   {
+    "en": "Where do you think you first learned to see yourself this way?",
+    "tl": "Saan po kaya ninyo unang natutunang tingnan ang sarili ninyo nang ganito?"
+   },
+   {
+    "en": "Let's treat this belief as an experiment, not a fact.",
+    "tl": "Ituring po natin itong paniniwala na parang eksperimento, hindi pa tiyak na katotohanan."
+   },
+   {
+    "en": "What evidence from your life goes against this belief?",
+    "tl": "Ano po ang mga pangyayari sa buhay ninyo na sumasalungat sa paniniwalang ito?"
+   },
+   {
+    "en": "We don't need an extreme positive belief, just one that is fair and believable.",
+    "tl": "Hindi po natin kailangan ng sobrang positibong paniniwala, 'yung patas lang at kaya ninyong paniwalaan."
+   },
+   {
+    "en": "It's normal if the new belief doesn't feel true yet. It takes practice.",
+    "tl": "Normal lang po kung hindi pa ramdam na totoo ang bagong paniniwala. Kailangan lang itong sanayin."
+   },
+   {
+    "en": "Let's write your answers on a small card so you can read it before you go in.",
+    "tl": "Isulat po natin ang mga sagot ninyo sa maliit na card para mabasa ninyo bago kayo pumasok."
+   },
+   {
+    "en": "Tonight, please write three things that went well today, and why.",
+    "tl": "Mamayang gabi po, isulat ninyo ang tatlong bagay na naging maayos ngayong araw, at kung bakit."
+   },
+   {
+    "en": "When that old thought shows up, you can just say, 'There it is again,' and carry on.",
+    "tl": "Kapag lumitaw ulit 'yung lumang iniisip, puwede n'yo lang pong sabihin, 'Ayan na naman,' at ituloy ang ginagawa ninyo."
+   },
+   {
+    "en": "Choose words that are kind to yourself, not harsh.",
+    "tl": "Pumili po kayo ng salitang mabait sa sarili ninyo, hindi masakit."
+   }
+  ]
+ },
+ "extras": {
+  "downwardArrow": {
+   "case": "Esther",
+   "start": "I have cancer.",
+   "steps": [
+    "There is no cure for it.",
+    "I am going to die soon.",
+    "My children will be left without a mother."
+   ],
+   "coreBelief": "I am going to die young and abandon my children.",
+   "note": "Esther's health anxiety had many surface thoughts (heart attack, brain tumour, spinal meningitis, Lou Gehrig's disease, cancer, plane crash). Following the cancer thought down with 'what would it mean if this were true?' ends in a fear about leaving her children, close to the central belief in her diagram."
+  },
+  "coreBeliefExample": {
+   "case": "Sophie",
+   "belief": "I am fundamentally flawed; I am not good enough.",
+   "supporting": [
+    "Learned to read late as a bright child with ADHD",
+    "Repeated kindergarten after changing school districts",
+    "Sensed her parents' disappointment and felt they loved her sister Claire more",
+    "Modest marks in high school"
+   ],
+   "contradicting": [
+    "Admitted to a good college despite modest high school marks",
+    "Graduated magna cum laude",
+    "Is a hard worker, a strength she noticed when she caught herself discounting her success"
+   ],
+   "accuracy": "Probably not entirely accurate. Reviewing her past, she found at least as much evidence for strengths as for flaws, and saw that a negative filter made her discount her achievements.",
+   "alternative": "I have many strengths.",
+   "note": "Illustration only. The items are taken from the book's account of Sophie; the book does not give her filled-in form, so the sorting into columns is an example for study."
+  },
+  "formFields": [
+   "Core belief",
+   "Evidence supporting belief",
+   "Evidence contradicting belief",
+   "Accuracy of my core belief",
+   "Alternative belief"
+  ],
+  "arrowPractice": [
+   {
+    "start": "My supervisor didn't reply to my message.",
+    "steps": [
+     "She is annoyed with me.",
+     "She thinks my work is poor.",
+     "I will not pass this rotation.",
+     "I am not cut out for this."
+    ],
+    "coreBelief": "I am incompetent."
+   },
+   {
+    "start": "My friends went out without inviting me.",
+    "steps": [
+     "They don't really want me around.",
+     "Nobody enjoys my company.",
+     "I will end up alone."
+    ],
+    "coreBelief": "I am unlikable."
+   },
+   {
+    "start": "I forgot to pay the electric bill.",
+    "steps": [
+     "I can't even manage simple things.",
+     "I let my family down again.",
+     "I always fail at what matters."
+    ],
+    "coreBelief": "I am a failure."
+   },
+   {
+    "start": "My chest feels tight.",
+    "steps": [
+     "Something is seriously wrong with my heart.",
+     "I could collapse at any time.",
+     "No one will be able to help me in time."
+    ],
+    "coreBelief": "The world is dangerous and I am vulnerable."
+   },
+   {
+    "start": "My husband came home quiet and tired.",
+    "steps": [
+     "He is unhappy with me.",
+     "He will eventually leave.",
+     "People I love always leave."
+    ],
+    "coreBelief": "I am unlovable."
+   },
+   {
+    "start": "I got a lower grade than my classmate.",
+    "steps": [
+     "She is smarter than me.",
+     "I will never be as good as others.",
+     "I don't measure up."
+    ],
+    "coreBelief": "I am inferior to others."
+   },
+   {
+    "start": "My sister asked to borrow money again.",
+    "steps": [
+     "She only calls when she needs something.",
+     "My family only values me for what I give.",
+     "My own needs never count."
+    ],
+    "coreBelief": "I am unappreciated."
+   },
+   {
+    "start": "The landlord raised the rent.",
+    "steps": [
+     "We won't be able to afford it.",
+     "We will lose our home.",
+     "There is never enough and there never will be."
+    ],
+    "coreBelief": "There is never enough for me."
+   }
+  ],
+  "responsePairs": [
+   {
+    "thought": "The audience has lost interest.",
+    "response": "Several people stayed after my last talk to ask follow-up questions."
+   },
+   {
+    "thought": "They can tell I have not mastered this topic.",
+    "response": "I prepared well, and colleagues tell me my explanations are useful."
+   },
+   {
+    "thought": "They look puzzled by what I am saying.",
+    "response": "People often say they can follow my explanations easily."
+   },
+   {
+    "thought": "I am a poor speaker.",
+    "response": "My supervisor has praised my presenting more than once."
+   },
+   {
+    "thought": "Nobody is getting anything out of this.",
+    "response": "Listeners often mention specific things they learned from me."
+   },
+   {
+    "thought": "The consultant will think my case work-up is sloppy.",
+    "response": "My last two write-ups came back with only minor comments."
+   },
+   {
+    "thought": "My coworkers will see me as useless if I ask a question.",
+    "response": "Colleagues usually thank me when my questions clarify things for the whole team."
+   },
+   {
+    "thought": "My patient didn't smile, so I must have handled the visit badly.",
+    "response": "Patients often tell me they feel listened to, and one quiet face is not proof of failure."
+   }
+  ]
+ }
+}

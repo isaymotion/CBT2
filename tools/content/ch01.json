@@ -1,0 +1,1122 @@
+{
+ "n": 1,
+ "title": "Your CBT Starter Guide",
+ "short": "CBT starter guide",
+ "pages": "2-17",
+ "strapline": "Where CBT came from, the principles that guide it, why it works, and how it applies to depression, anxiety, panic, worry, stress and anger.",
+ "objectives": [
+  "After this chapter you can trace how behaviour therapy, cognitive therapy and the mindfulness third wave came together to form CBT.",
+  "After this chapter you can list the core principles of CBT and explain each one to a patient.",
+  "After this chapter you can explain the thoughts, feelings and behaviours triangle using an anxiety example.",
+  "After this chapter you can describe the four features that make CBT effective: breaking problems down, structured training, repeated practice and clinical science.",
+  "After this chapter you can outline how CBT is applied to depression, anxiety, panic, worry, stress and anger.",
+  "After this chapter you can recognise when self-help is not enough and urgent professional help is needed."
+ ],
+ "sections": [
+  {
+   "id": "beginnings",
+   "title": "CBT: the beginnings",
+   "pages": "2-4",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "The book opens by calling CBT the best-tested approach for a wide range of psychological conditions. **Cognitive behavioral therapy (CBT)** is a solution-focused psychotherapy that tries to ease symptoms and lift well-being quickly. It has two building blocks: a **cognitive** part that changes problem thinking patterns, and a **behavioural** part that develops useful actions. The two were developed fairly separately before being joined."
+    },
+    {
+     "t": "p",
+     "text": "**Behaviour therapy.** In the first half of the twentieth century the main talk therapy was psychoanalysis, built on Freud's theory of the mind. It often meant years of regular sessions exploring childhood. Many people were helped, but some specialists wanted faster relief. They were inspired by new discoveries about how animals, humans included, learn, and used those learning principles for problems such as anxiety and depression. Psychiatrist Joseph Wolpe and psychologist Arnold Lazarus were among those who developed behaviour therapy. They showed that simple changes in behaviour could bring relief. For example, a person with a phobia could overcome the fear by facing the feared thing step by step. A few sessions of focused work could now give lasting relief, without years of digging into the past."
+    },
+    {
+     "t": "p",
+     "text": "**Cognitive therapy.** Soon after, psychiatrist Aaron T. Beck and psychologist Albert Ellis proposed that thoughts strongly shape feelings and actions, so distress grows out of how we think. Depression, for instance, was seen as driven by very negative beliefs about the self and the world, such as the belief that one is a failure. Treatment first finds the problem thoughts, then works to replace them with more accurate and helpful ones. With practice, people build thinking habits that support better feelings and behaviour."
+    },
+    {
+     "t": "p",
+     "text": "**Combining the two.** The two approaches turned out to complement each other and were merged into CBT not long after they appeared. Beck himself renamed his approach cognitive behavior therapy once behavioural techniques were added. Patients benefit because they now get a fuller treatment package."
+    },
+    {
+     "t": "callout",
+     "kind": "key",
+     "title": "The CBT triangle: thoughts, feelings, behaviours",
+     "text": "The book shows thoughts, feelings and behaviours as three linked corners, each affecting the others. In anxiety, for example, a high level of fear brings thoughts about danger. Those thoughts raise the fear further. Thoughts and fear together push us to avoid what scares us, and avoidance keeps the anxiety going. Seeing these links makes it easier to find a way to feel better."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Strand",
+      "Key figures in the book",
+      "Core idea"
+     ],
+     "rows": [
+      [
+       "Behaviour therapy",
+       "Joseph Wolpe, Arnold Lazarus",
+       "Change what you do, using learning principles; for example, gradually face a feared thing."
+      ],
+      [
+       "Cognitive therapy",
+       "Aaron T. Beck, Albert Ellis",
+       "Thoughts drive feelings and actions; find distorted thoughts and replace them with accurate, helpful ones."
+      ],
+      [
+       "Third wave (mindfulness)",
+       "Jon Kabat-Zinn, Zindel Segal",
+       "Attend to the present moment with openness instead of dwelling on past or future."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "third-wave",
+   "title": "A third wave: mindfulness-based therapy",
+   "pages": "5",
+   "blocks": [
+    {
+     "t": "callout",
+     "kind": "box",
+     "title": "A third wave: mindfulness-based therapy",
+     "text": "In the 1970s Jon Kabat-Zinn, originally a molecular biologist, began testing **mindfulness-based stress reduction (MBSR)**, which draws on practices thousands of years old. **Mindfulness** holds that suffering can ease when we pay attention to what is happening in the present, instead of brooding over the past or fretting about the future. It also includes a deliberate openness to reality as it is. His team found that MBSR strongly reduced distress in people with chronic pain. Mindfulness-based treatments have since been developed and tested for depression, insomnia and anxiety. As happened with the earlier merger, mindfulness has been added to some CBT programmes: Zindel Segal and colleagues found that mindfulness training combined with cognitive therapy lowered the chance of depression returning once therapy had finished. These approaches form the **third wave** of CBT, supported by many clinical trials, which is why the author includes mindfulness techniques throughout the book."
+    }
+   ]
+  },
+  {
+   "id": "principles",
+   "title": "CBT principles",
+   "pages": "5-8",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "The book sets out nine core principles that guide effective CBT practice, plus the author's Think, Act, Be grouping of techniques."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Principle",
+      "What it means in practice"
+     ],
+     "rows": [
+      [
+       "Collaboration and active participation",
+       "CBT works best when the patient helps set the goals and decide how to reach them. The therapist or book supplies general know-how; working together tailors it to the person."
+      ],
+      [
+       "Goal oriented, focused on specific problems",
+       "Naming the problem clearly makes it feel more manageable. Setting clear goals that matter to the person focuses energy and drives the work."
+      ],
+      [
+       "Rooted in the here and now",
+       "The focus is on how present thoughts and actions keep a struggle going, and how changing them could help. Early learning is considered, but the focus on the present is empowering because it targets what we can control."
+      ],
+      [
+       "Teaches you to be your own therapist",
+       "The person learns a few core skills, practises them, and can then use them alone, even for new problems. Like teaching someone to fish, the benefit lasts after therapy ends."
+      ],
+      [
+       "Emphasises relapse prevention",
+       "Knowing what fed the problem lets the person watch for early warning signs. Because of this, relapse is lower after CBT than after medication for depression and anxiety. Skills must be kept up, like practising a musical instrument."
+      ],
+      [
+       "Time-limited",
+       "Relief comes fairly quickly. A typical depression programme is about 16 sessions; a phobia such as fear of dogs can be treated in one session of two to four hours. A short course also adds urgency and motivation."
+      ],
+      [
+       "Structured",
+       "Treatment parts come in a set order, each building on the last. Each session has the same routine: review practice since last time, cover new material, then plan how to use it in the coming days."
+      ],
+      [
+       "Addresses negative automatic thoughts",
+       "Thoughts that pop up on their own often mislead us. CBT teaches us to notice them (they can run outside awareness), test them for accuracy, and with practice think more helpfully."
+      ],
+      [
+       "Uses a variety of techniques",
+       "From relaxation training and cognitive restructuring to behavioural activation, exposure and meditation. Part of the work is finding which ones help this particular person."
+      ],
+      [
+       "Think, Act, Be",
+       "The author groups techniques as Think (cognitive), Act (behavioural) and Be (mindfulness), labels used across the book."
+      ]
+     ]
+    },
+    {
+     "t": "callout",
+     "kind": "example",
+     "title": "Example: an automatic thought",
+     "text": "A nurse learns that a colleague got the charge-nurse post she wanted. Her mind instantly says, Things never go my way. In CBT she first catches that thought, then checks whether it is really accurate, and over time learns a more balanced view. (The book's own example is a man passed over for a promotion.)"
+    },
+    {
+     "t": "callout",
+     "kind": "example",
+     "title": "Example: relapse prevention",
+     "text": "The book notes that a woman who has recovered from depression can stay alert to her tendency to pull back from the activities that keep her well. Spotting that early is a warning sign she can act on."
+    }
+   ]
+  },
+  {
+   "id": "how-why-works",
+   "title": "How and why CBT works",
+   "pages": "8-10",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Most CBT ideas are not surprising; facing fears to beat them is an old idea. Patients sometimes doubt that simple steps like planning activities or watching their thoughts could help, since if it were that easy they would already be better. The answer is that CBT is about how we do things, not only what we do. Four features make it powerful."
+    },
+    {
+     "t": "list",
+     "items": [
+      "**Breaking it down.** A huge problem is split into smaller parts. Overwhelming depression becomes a set of thoughts, feelings and behaviours, and each part gets a matching technique, for example cognitive restructuring for depressed thinking. Tasks that seem impossible are also split into doable steps.",
+      "**Structured training.** Knowing what would help only takes us part of the way. A systematic programme makes sure we practise techniques often enough to get their benefit. For example, we may know our angry thoughts are biased, but writing them down lets us examine and correct them more carefully.",
+      "**Repeated practice.** Much of the work is done away from the session or after the reading. Habits that do not serve us are well rehearsed, so new ones need repetition before our automatic reactions to hard situations change.",
+      "**Clinical science.** CBT has been tied to evidence and results from the start. Its sessions follow a clear plan, so programmes can be standardised and compared with control groups, giving a sense of the average effect of a set number of sessions on a given condition. More recent studies show CBT can help even with no therapist."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "medications-box",
+   "title": "Box: common psychiatric medications",
+   "pages": "9",
+   "blocks": [
+    {
+     "t": "callout",
+     "kind": "box",
+     "title": "Common psychiatric medications",
+     "text": "The book names two common medicine groups for depression and anxiety. **SSRIs** (selective serotonin reuptake inhibitors) are called antidepressants but treat anxiety about as well as depression, and at high doses can treat obsessive-compulsive disorder. **Benzodiazepines** calm the nervous system quickly, acting on the same brain receptors as alcohol and barbiturates; besides anxiety they are used for insomnia and agitation. These medicines can work as well as CBT, but relapse is more common when they are stopped. Many people do well with CBT plus medication. Prescribers weigh benefits against common side effects. The book itself focuses on CBT and advises seeing a primary care doctor or psychiatrist for a medication consultation."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Group",
+      "Examples named in the book",
+      "Side effects listed in the book"
+     ],
+     "rows": [
+      [
+       "SSRIs",
+       "fluoxetine (Prozac), fluvoxamine (Luvox), sertraline (Zoloft)",
+       "nausea or vomiting, weight gain, diarrhoea, sleepiness, sexual problems"
+      ],
+      [
+       "Benzodiazepines",
+       "alprazolam (Xanax), lorazepam (Ativan), clonazepam (Klonopin)",
+       "nausea, blurred vision, headache, confusion, tiredness, nightmares, memory impairment, among others"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "safety",
+   "title": "Attention: when to get help now",
+   "pages": "10",
+   "blocks": [
+    {
+     "t": "callout",
+     "kind": "caution",
+     "title": "Attention! Safety first",
+     "text": "A self-help book is not the right starting point for everyone. A person with severe depression, serious thoughts of self-harm or another major mental health problem should set the book aside and contact a psychologist, psychiatrist or other health professional. In a psychiatric or medical emergency, contact emergency services or go to the nearest emergency room. The book lists a US suicide prevention line for its American readers. Philippine crisis numbers are on this app's About page."
+    }
+   ]
+  },
+  {
+   "id": "conditions",
+   "title": "How can you help yourself? CBT for specific problems",
+   "pages": "11-15",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "CBT works best when aimed at the person's own needs, such as low mood, an uncontrolled temper or constant worry. The book shows how CBT applies to six common problems."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Problem",
+      "How it works, per the book",
+      "CBT tools named"
+     ],
+     "rows": [
+      [
+       "Depression",
+       "Thoughts, feelings and behaviours form a **downward spiral**. Low mood and poor motivation make even once-enjoyed things unpleasant, we see ourselves and the world negatively, and we withdraw from activities, which deepens the depression.",
+       "Break the negative thinking habit, which makes getting active easier; more engagement lifts mood and self-view; mindfulness helps us take thoughts less seriously. Together they form a **virtuous circle**."
+      ],
+      [
+       "Anxiety",
+       "Arises when we care about an uncertain outcome, such as a first date or arriving on time for a job interview. A low to moderate level is normal and useful: it sharpens attention, boosts motivation and supplies energy to perform. Beyond a certain point it backfires; for example, heavy social anxiety makes it hard to think on our feet or stay present with the other person.",
+       "Progressive muscle relaxation and meditation calm the nervous system; cognitive techniques tackle the exaggerated sense of danger (such as fearing harsh judgement for blushing in class); exposure to feared situations, which grow less scary with repeated practice."
+      ],
+      [
+       "Panic",
+       "Like a fire alarm in body and brain that signals disaster. With no obvious outside threat, the mind finds an inner one, such as a heart attack, going crazy or fainting. Most people with panic disorder start to fear places where panic is likely, especially ones that are hard to escape, like a bridge or a cinema.",
+       "Control the breath; test panic thoughts such as I will pass out; practise progressively harder situations. Over time panic becomes less likely, and we learn to see it as extreme anxiety, which on its own is not dangerous."
+      ],
+      [
+       "Worry",
+       "The slow counterpart to panic's alarm, like a dripping tap that wears away our peace. Any event, big or small, can set it off; its core question is What if? It often comes with muscle tension, irritability, poor sleep and restlessness. It is the core feature of generalised anxiety disorder.",
+       "Learn to notice worrying (often outside awareness); challenge beliefs about worry, such as that it helps us plan; get out of our heads through activity and mindful awareness of the present; relaxation and meditation to ease physical tension."
+      ],
+      [
+       "Stress",
+       "Pressure felt when life demands a response, such as family illness, deadlines or conflict. Some stress helps, like an athlete rising to a big championship match. Stress hormones such as cortisol and adrenaline set off a whole-body response; acute stress triggers the sympathetic nervous system to fight, flee or freeze. We handle brief spikes well, but chronic stressors, such as a two-hour traffic commute five days a week, an abusive workplace or a long, contested divorce, drain coping, leading to more illness, depression or other signs of overload.",
+       "Breathing techniques that turn down fight-or-flight; change thinking that amplifies stress, such as seeing work challenges as chances to fail rather than succeed; take self-care more seriously to handle frequent stress."
+      ],
+      [
+       "Anger",
+       "Useful when it energises us to right a wrong or face injustice. A problem when frequent enough to harm health and relationships. Often built on beliefs that may be untrue, such as assuming a driver cut us off on purpose rather than misjudging the gap. Our belief about intent shapes our feeling and whether we retaliate.",
+       "Fix thoughts that drive excess anger; arrange life to reduce anger triggers (for example, leaving 15 minutes earlier for the commute); learn to express anger constructively rather than destructively."
+      ]
+     ]
+    },
+    {
+     "t": "callout",
+     "kind": "example",
+     "title": "Example: anger and the belief behind it",
+     "text": "A jeepney swerves in front of you. If you believe the driver did it to insult you, anger and the urge to retaliate rise. If you think he simply misjudged the space, the anger fades. CBT works on that belief."
+    }
+   ]
+  },
+  {
+   "id": "numbers-box",
+   "title": "Box: mood disorders by the numbers",
+   "pages": "15",
+   "blocks": [
+    {
+     "t": "callout",
+     "kind": "box",
+     "title": "Mood disorders by the numbers",
+     "text": "The book uses US adult figures to show that people struggling with strong emotions are far from alone."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Condition (US adults)",
+      "Figure given in the book"
+     ],
+     "rows": [
+      [
+       "Any anxiety disorder, lifetime",
+       "nearly 29%"
+      ],
+      [
+       "Phobias, lifetime",
+       "12%"
+      ],
+      [
+       "Social anxiety disorder, lifetime",
+       "12%"
+      ],
+      [
+       "Generalised anxiety disorder, lifetime",
+       "6%"
+      ],
+      [
+       "Panic disorder, lifetime",
+       "5%"
+      ],
+      [
+       "Major depressive disorder, lifetime",
+       "up to 25%"
+      ],
+      [
+       "Anxiety disorder in a given year",
+       "more than 44 million people"
+      ],
+      [
+       "Major depressive disorder in a given year",
+       "more than 16 million people"
+      ],
+      [
+       "Women compared with men",
+       "70% more likely to have depression and anxiety"
+      ],
+      [
+       "Anger severe enough to cause significant problems",
+       "about 8%, slightly higher in men than women"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "using-the-book",
+   "title": "Getting the most out of this book",
+   "pages": "16",
+   "blocks": [
+    {
+     "t": "list",
+     "items": [
+      "Use as much or as little of the book as you need, and jump between chapters to find what suits you; but do read through chapter 2 on goal setting.",
+      "Start with only a few techniques, about one or two a week. For depression, simply becoming more active is enough for the first week. Thinking patterns, self-care and mindfulness can follow in later weeks.",
+      "When you find what applies to you, spend time with it and do the recommended exercises so the ideas sink in. Knowing what helps is very different from doing it. CBT is action-based, and that is where the benefit lies.",
+      "Your well-being deserves the time and energy, and the effort now can keep paying off for years."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "title": "Chapter summary and homework",
+   "pages": "16-17",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "The chapter covered where CBT came from, how it developed, and why it is effective for depression, anxiety, panic, worry, stress and anger. The main message: CBT works by giving structured ways to practise simple but powerful techniques."
+    },
+    {
+     "t": "p",
+     "text": "Each chapter ends with homework. It is not something to fear: it is practice the person actually wants to do in order to feel better, and the person stays in charge."
+    },
+    {
+     "t": "list",
+     "items": [
+      "What is the single biggest issue you hope this book will help with?",
+      "What have you already tried for relief?",
+      "What worked and what did not?",
+      "How does CBT as described compare with what you tried before?",
+      "How are you feeling after reading this first chapter?",
+      "Get a journal set aside for CBT work before starting chapter 2."
+     ]
+    }
+   ]
+  }
+ ],
+ "highYield": [
+  {
+   "text": "CBT is a solution-focused therapy with a cognitive part (change unhelpful thinking) and a behavioural part (build helpful actions).",
+   "page": 2
+  },
+  {
+   "text": "Behaviour therapy (Wolpe, Lazarus) used learning principles to give faster relief than psychoanalysis, for example gradual facing of phobias.",
+   "page": 3
+  },
+  {
+   "text": "Cognitive therapy (Beck, Ellis) holds that thoughts drive feelings and behaviour; treatment finds problem thoughts and replaces them with accurate, helpful ones.",
+   "page": 3
+  },
+  {
+   "text": "Thoughts, feelings and behaviours affect each other; in anxiety, danger thoughts raise fear and lead to avoidance, which maintains the anxiety.",
+   "page": 4
+  },
+  {
+   "text": "The third wave is mindfulness-based: Kabat-Zinn's MBSR helped chronic pain, and Segal showed mindfulness plus cognitive therapy reduced depression relapse.",
+   "page": 5
+  },
+  {
+   "text": "CBT is collaborative, goal oriented, present-focused, teaches self-therapy, prevents relapse, is time-limited and structured, targets negative automatic thoughts and uses many techniques.",
+   "page": 5
+  },
+  {
+   "text": "Relapse rates for depression and anxiety are lower after CBT than after medication, provided the person keeps practising.",
+   "page": 6
+  },
+  {
+   "text": "A typical CBT course for depression is about 16 sessions; a specific phobia can be treated in a single 2 to 4 hour session.",
+   "page": 7
+  },
+  {
+   "text": "Every session follows the same routine: review practice, cover new material, plan how to apply it.",
+   "page": 7
+  },
+  {
+   "text": "Techniques are grouped as Think (cognitive), Act (behavioural) and Be (mindfulness).",
+   "page": 8
+  },
+  {
+   "text": "CBT works through breaking problems down, structured training, repeated practice and clinical science; it can work even without a therapist.",
+   "page": 8
+  },
+  {
+   "text": "Medications such as SSRIs and benzodiazepines can be as effective as CBT, but relapse is more common after stopping them; many people benefit from both.",
+   "page": 9
+  },
+  {
+   "text": "Severe depression, serious self-harm thoughts or other major problems need a professional now, not a self-help book.",
+   "page": 10
+  },
+  {
+   "text": "Depression is a downward spiral of thoughts, mood and withdrawal; CBT builds a virtuous circle by changing thinking, increasing activity and practising mindfulness.",
+   "page": 11
+  },
+  {
+   "text": "Panic is a false fire alarm; it is extreme anxiety, which by itself is not dangerous. Worry is the dripping faucet built on What if, the core of GAD.",
+   "page": 13
+  },
+  {
+   "text": "Start with one or two techniques a week; CBT is about action, not just knowing.",
+   "page": 16
+  }
+ ],
+ "cases": [],
+ "techniques": [
+  {
+   "id": "c1-break-it-down",
+   "name": "Break it down",
+   "strand": "think",
+   "problems": [
+    "general",
+    "depression",
+    "procrastination"
+   ],
+   "what": "Split an overwhelming problem into its thoughts, feelings and behaviours, and split a huge task into doable steps, so each piece can be matched to a technique.",
+   "how": [
+    "Name the big problem in one line.",
+    "List the thoughts, feelings and behaviours that make it up.",
+    "Pick one technique for one piece, for example restructuring for depressed thoughts.",
+    "For a task that feels impossible, write a short series of doable steps and start with the first."
+   ],
+   "page": 8,
+   "patient_en": "When a problem feels too big, we cut it into smaller pieces. We look at your thoughts, your feelings and what you are doing, one at a time. Each piece has its own tool, and small steps are easier to start.",
+   "patient_tl": "Kapag parang sobrang laki ng problema, hinahati po natin ito sa maliliit na bahagi. Titingnan natin isa-isa ang iniisip ninyo, ang nararamdaman ninyo, at ang ginagawa ninyo. May kanya-kanyang paraan para sa bawat bahagi, at mas madaling simulan ang maliliit na hakbang."
+  },
+  {
+   "id": "c1-catch-test-thoughts",
+   "name": "Catch and test automatic thoughts",
+   "strand": "think",
+   "problems": [
+    "depression",
+    "anxiety",
+    "anger",
+    "stress",
+    "general"
+   ],
+   "what": "Negative automatic thoughts arise on their own and often mislead us. Noticing them, writing them down and checking their accuracy allows more helpful thinking.",
+   "how": [
+    "Notice the thought your mind produces in a hard moment.",
+    "Write it down rather than only thinking about it.",
+    "Ask whether it is accurate.",
+    "Replace it with a more accurate, helpful thought, and repeat with practice."
+   ],
+   "page": 7,
+   "patient_en": "Our minds throw out quick thoughts that we believe without checking, like I never get a break. First we learn to catch these thoughts. Writing them down helps us look at them clearly. Then we check if they are really true and find a fairer way to see things.",
+   "patient_tl": "May mga mabilis na pumapasok na isip na agad nating pinaniniwalaan, gaya ng Wala na talaga akong swerte. Una, aaralin po nating mahuli ang mga ganitong isip. Makakatulong kung isusulat ninyo ito para makita nang malinaw. Tapos titingnan natin kung totoo ba talaga, at hahanap tayo ng mas patas na pananaw."
+  },
+  {
+   "id": "c1-get-active",
+   "name": "Get more active",
+   "strand": "act",
+   "problems": [
+    "depression"
+   ],
+   "what": "Depression pulls us away from activities, which deepens it. Re-engaging with life lifts mood and self-view and starts a virtuous circle.",
+   "how": [
+    "Notice which activities you have pulled back from.",
+    "Choose one to bring back this week.",
+    "Plan when you will do it.",
+    "Notice the effect on mood, and build from there in later weeks."
+   ],
+   "page": 11,
+   "patient_en": "When we are depressed we tend to stop doing things, and that makes us feel even lower. Getting a little more active, step by step, helps lift the mood. For the first week, this alone is enough.",
+   "patient_tl": "Kapag may depression po tayo, madalas tumitigil tayo sa mga dating ginagawa, at lalo tayong nalulungkot. Kapag unti-unti tayong gumalaw at bumalik sa mga gawain, gumagaan ang pakiramdam. Sa unang linggo, sapat na po ito."
+  },
+  {
+   "id": "c1-exposure",
+   "name": "Face fears step by step (exposure)",
+   "strand": "act",
+   "problems": [
+    "anxiety",
+    "panic"
+   ],
+   "what": "Gradually and repeatedly facing feared situations makes them less frightening; avoidance only keeps the fear alive.",
+   "how": [
+    "Name the situation you avoid.",
+    "Start with an easier version.",
+    "Stay with it and repeat until it feels less scary.",
+    "Move to progressively harder situations."
+   ],
+   "page": 12,
+   "patient_en": "Avoiding what scares us keeps the fear strong. If we face it a little at a time, and repeat it, the fear gets smaller. We start with something easier and move up slowly.",
+   "patient_tl": "Kapag iniiwasan natin ang kinatatakutan natin, lalo pong lumalakas ang takot. Kung haharapin natin ito nang paunti-unti at paulit-ulit, lumiliit ang takot. Magsisimula tayo sa mas madali, tapos dahan-dahan tayong aakyat."
+  },
+  {
+   "id": "c1-calm-body",
+   "name": "Calm the body: breathing and relaxation",
+   "strand": "act",
+   "problems": [
+    "anxiety",
+    "panic",
+    "stress",
+    "worry"
+   ],
+   "what": "Breath control, progressive muscle relaxation and meditation directly settle an agitated nervous system and turn down fight-or-flight.",
+   "how": [
+    "Notice signs of tension or alarm in the body.",
+    "Use a specific breathing technique to dial down the fight-or-flight response, or to steady yourself when everything feels out of control.",
+    "Use progressive muscle relaxation or meditation to calm an agitated nervous system and ease physical tension.",
+    "Repeat the practice, since new habits take repetition."
+   ],
+   "page": 12,
+   "patient_en": "Stress and anxiety put the body on alert. Simple breathing and relaxation exercises tell the body it can settle down. Practising them often makes them work better when you need them.",
+   "patient_tl": "Kapag stressed o may anxiety po tayo, naka-alerto ang katawan. Ang simpleng tamang paghinga at relaxation ay nagsasabi sa katawan na puwede na itong kumalma. Kapag madalas ninyong praktisin, mas epektibo ito kapag kailangan na."
+  },
+  {
+   "id": "c1-mindful-present",
+   "name": "Mindful awareness of the present",
+   "strand": "be",
+   "problems": [
+    "depression",
+    "worry",
+    "stress",
+    "anxiety"
+   ],
+   "what": "Attending openly to the present moment, instead of dwelling on the past or the future, eases suffering, helps us take thoughts less seriously and frees the mind from anxious preoccupation.",
+   "how": [
+    "Bring attention to what is happening right now.",
+    "Notice thoughts as thoughts, without needing to believe them.",
+    "Stay open to your experience as it is.",
+    "Return to the present whenever the mind drifts to past or future."
+   ],
+   "page": 5,
+   "patient_en": "Much of our suffering comes from replaying the past or worrying about tomorrow. Mindfulness means gently bringing attention back to right now. It also helps us not take every thought so seriously.",
+   "patient_tl": "Madalas po, nahihirapan tayo dahil paulit-ulit nating iniisip ang nakaraan o inaalala ang bukas. Ang mindfulness ay dahan-dahang pagbabalik ng atensyon sa ngayon. Natutulungan din tayo nitong hindi seryosohin ang bawat naiisip."
+  },
+  {
+   "id": "c1-notice-worry",
+   "name": "Notice worry and question beliefs about it",
+   "strand": "think",
+   "problems": [
+    "worry",
+    "anxiety"
+   ],
+   "what": "Worry often runs outside awareness. Recognising it gives us a say in whether to carry on, and examining beliefs such as the idea that worry helps us plan loosens its hold.",
+   "how": [
+    "Train yourself to notice when you are worrying.",
+    "Name it as worry.",
+    "Ask what you believe worry does for you, such as helping you plan.",
+    "Choose to step out of your head through activity or present-moment awareness."
+   ],
+   "page": 13,
+   "patient_en": "Worry can run in the background without us noticing. Once we catch it, we can decide whether to keep going. We also look at whether worrying really helps us plan.",
+   "patient_tl": "Puwede pong tuloy-tuloy ang pag-aalala natin nang hindi natin namamalayan. Kapag nahuli na natin ito, tayo na ang makakapagpasya kung itutuloy pa. Titingnan din natin kung talaga bang nakakatulong ang pag-aalala sa pagpaplano."
+  },
+  {
+   "id": "c1-reshape-life-anger",
+   "name": "Rearrange life to reduce anger and stress",
+   "strand": "act",
+   "problems": [
+    "anger",
+    "stress"
+   ],
+   "what": "Practical changes in routine and better self-care reduce triggers and build capacity to handle stress, and anger can be expressed constructively.",
+   "how": [
+    "Spot a regular situation that sets off anger or stress.",
+    "Change the set-up, for example leave 15 minutes earlier for the commute.",
+    "Take self-care seriously so you can handle frequent stress.",
+    "Plan a constructive way to express anger instead of a destructive one."
+   ],
+   "page": 15,
+   "patient_en": "Sometimes a small change in routine prevents a lot of anger, like leaving earlier so traffic does not make us impatient. Taking care of ourselves also gives us more room to handle stress. And anger can be expressed in a way that helps instead of hurts.",
+   "patient_tl": "Minsan po, maliit na pagbabago lang sa routine ang kailangan para maiwasan ang galit, gaya ng pag-alis nang mas maaga para hindi mainip sa trapik. Ang pag-aalaga sa sarili ay nagbibigay din ng lakas para kayanin ang stress. At puwedeng ipahayag ang galit sa paraang nakakatulong, hindi nakakasakit."
+  }
+ ],
+ "homework": [
+  {
+   "id": "c1h1",
+   "text": "Name the number one issue you hope the book will help with.",
+   "page": 17
+  },
+  {
+   "id": "c1h2",
+   "text": "List what you have already tried for relief.",
+   "page": 17
+  },
+  {
+   "id": "c1h3",
+   "text": "Note what has worked and what has not.",
+   "page": 17
+  },
+  {
+   "id": "c1h4",
+   "text": "Compare CBT as described with what you tried in the past.",
+   "page": 17
+  },
+  {
+   "id": "c1h5",
+   "text": "Check in on how you feel after reading chapter 1.",
+   "page": 17
+  },
+  {
+   "id": "c1h6",
+   "text": "Get a journal dedicated to CBT work before starting chapter 2.",
+   "page": 17
+  }
+ ],
+ "glossary": [
+  {
+   "term": "Cognitive behavioral therapy (CBT)",
+   "def": "A solution-focused psychotherapy that combines changing unhelpful thinking with building helpful behaviour to reduce symptoms quickly.",
+   "page": 2
+  },
+  {
+   "term": "Psychoanalysis",
+   "def": "The dominant talk therapy of the early twentieth century, based on Freud's theory, often lasting years and exploring childhood.",
+   "page": 3
+  },
+  {
+   "term": "Behaviour therapy",
+   "def": "Therapy that applies principles of learning so that straightforward changes in behaviour bring relief.",
+   "page": 3
+  },
+  {
+   "term": "Cognitive therapy",
+   "def": "Therapy based on the idea that thoughts shape feelings and behaviour; it identifies problem thoughts and replaces them with accurate, helpful ones.",
+   "page": 3
+  },
+  {
+   "term": "Mindfulness",
+   "def": "Focusing attention on present-moment experience with deliberate openness, rather than ruminating on the past or worrying about the future.",
+   "page": 5
+  },
+  {
+   "term": "MBSR",
+   "def": "Mindfulness-based stress reduction, Jon Kabat-Zinn's programme, first shown to reduce distress in chronic pain.",
+   "page": 5
+  },
+  {
+   "term": "Third wave",
+   "def": "The mindfulness-based treatments integrated into CBT, supported by many clinical trials.",
+   "page": 5
+  },
+  {
+   "term": "Negative automatic thoughts",
+   "def": "Thoughts that arise spontaneously, often outside awareness, and frequently lead us astray.",
+   "page": 7
+  },
+  {
+   "term": "Relapse prevention",
+   "def": "Learning what contributed to the problem and watching for warning signs so that gains last.",
+   "page": 6
+  },
+  {
+   "term": "Think, Act, Be",
+   "def": "The author's grouping of CBT techniques into cognitive, behavioural and mindfulness strands.",
+   "page": 8
+  },
+  {
+   "term": "Virtuous circle",
+   "def": "Mutually reinforcing improvements in thoughts, feelings and behaviours, the opposite of depression's downward spiral.",
+   "page": 11
+  },
+  {
+   "term": "Exposure",
+   "def": "Facing feared situations repeatedly so they become less frightening.",
+   "page": 12
+  },
+  {
+   "term": "Sympathetic nervous system",
+   "def": "The system activated by acute stress, preparing the body to fight, flee or freeze.",
+   "page": 14
+  }
+ ],
+ "cards": [
+  {
+   "q": "What are the two components of CBT?",
+   "a": "A cognitive component that changes unhelpful thinking, and a behavioural component that builds helpful actions.",
+   "page": 2
+  },
+  {
+   "q": "Why did behaviour therapy develop when psychoanalysis already existed?",
+   "a": "Specialists wanted quicker relief than years of exploring childhood, so they applied learning principles to change behaviour directly.",
+   "page": 3
+  },
+  {
+   "q": "Who are the two behaviour therapy pioneers named?",
+   "a": "Psychiatrist Joseph Wolpe and psychologist Arnold Lazarus.",
+   "page": 3
+  },
+  {
+   "q": "Who are the two cognitive therapy pioneers named?",
+   "a": "Psychiatrist Aaron T. Beck and psychologist Albert Ellis.",
+   "page": 3
+  },
+  {
+   "q": "What two steps did cognitive therapy treatment involve?",
+   "a": "First identify the offending thoughts, then replace them with more accurate and helpful ones.",
+   "page": 3
+  },
+  {
+   "q": "What did Beck rename his approach, and why?",
+   "a": "Cognitive behavior therapy, because behavioural techniques had been added to it.",
+   "page": 4
+  },
+  {
+   "q": "Using anxiety, explain how thoughts, feelings and behaviours interact.",
+   "a": "Fear brings danger thoughts, which raise fear; both lead to avoidance, which reinforces the anxiety.",
+   "page": 4
+  },
+  {
+   "q": "What did Kabat-Zinn first show MBSR could help?",
+   "a": "Distress in people with chronic pain.",
+   "page": 5
+  },
+  {
+   "q": "What did Zindel Segal's work add?",
+   "a": "Adding mindfulness training to cognitive therapy reduced depression relapse after therapy ended.",
+   "page": 5
+  },
+  {
+   "q": "Why does CBT's present focus feel empowering?",
+   "a": "It targets current thoughts and actions, which are within our control.",
+   "page": 6
+  },
+  {
+   "q": "Why does the book compare CBT to teaching someone to fish?",
+   "a": "It teaches skills the person can use alone, including for new problems, after therapy ends.",
+   "page": 6
+  },
+  {
+   "q": "How do relapse rates after CBT compare with medication for depression and anxiety?",
+   "a": "They are lower after CBT, provided the person keeps practising the new habits.",
+   "page": 6
+  },
+  {
+   "q": "How long is a typical CBT course for depression, and for a dog phobia?",
+   "a": "About 16 sessions for depression; a single session of two to four hours for a phobia like fear of dogs.",
+   "page": 7
+  },
+  {
+   "q": "What are the three parts of every CBT session?",
+   "a": "Review practice since the last session, cover the day's material, and plan how to apply it in the coming days.",
+   "page": 7
+  },
+  {
+   "q": "What are the steps for handling negative automatic thoughts?",
+   "a": "Recognise what the mind is saying, test it for accuracy, and with practice develop more helpful thinking.",
+   "page": 7
+  },
+  {
+   "q": "What do Think, Act and Be stand for?",
+   "a": "Cognitive, behavioural and mindfulness techniques.",
+   "page": 8
+  },
+  {
+   "q": "Why does writing down angry thoughts help, even if we know they are biased?",
+   "a": "It puts us in a better position to examine the thoughts carefully and replace them. This is the structured training that gives an adequate dose of technique.",
+   "page": 10
+  },
+  {
+   "q": "Where does most CBT work happen?",
+   "a": "Outside the session or after the reading, through repeated practice.",
+   "page": 10
+  },
+  {
+   "q": "Why can CBT be tested in clinical trials so readily?",
+   "a": "Its sessions are clearly laid out, so programmes can be standardised and compared with control groups.",
+   "page": 10
+  },
+  {
+   "q": "Name the two medicine groups in the medications box and one key difference from CBT.",
+   "a": "SSRIs and benzodiazepines. They can be as effective as CBT, but relapse is more common when they are stopped.",
+   "page": 9
+  },
+  {
+   "q": "Why is some anxiety useful?",
+   "a": "Mild anxiety sharpens attention, increases motivation and gives energy to perform.",
+   "page": 11
+  },
+  {
+   "q": "Why does the mind blame an internal threat during panic?",
+   "a": "There is usually no obvious outside danger, so it concludes something like a heart attack or going crazy.",
+   "page": 12
+  },
+  {
+   "q": "Contrast panic and worry using the book's images.",
+   "a": "Panic is a fire alarm that strikes all at once; worry is a dripping faucet that slowly wears away peace.",
+   "page": 13
+  },
+  {
+   "q": "What is the core question of chronic worry, and which disorder has worry at its core?",
+   "a": "What if? Worry is the core feature of generalised anxiety disorder.",
+   "page": 13
+  },
+  {
+   "q": "Give one thinking pattern that amplifies stress.",
+   "a": "Seeing work challenges as chances to fail instead of chances to succeed.",
+   "page": 14
+  },
+  {
+   "q": "A patient asks how many techniques to start with. What does the book advise?",
+   "a": "No more than one or two a week; for depression, getting more active is enough for the first week.",
+   "page": 16
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Which statement best describes CBT according to the book?",
+   "options": [
+    "A long-term therapy exploring childhood conflicts",
+    "A solution-focused therapy combining changes in thinking and behaviour",
+    "A medication-based treatment for mood disorders",
+    "A purely relaxation-based method"
+   ],
+   "answer": 1,
+   "why": "CBT is solution-focused and has cognitive and behavioural components.",
+   "page": 2
+  },
+  {
+   "q": "Which pair is credited with developing cognitive therapy?",
+   "options": [
+    "Wolpe and Lazarus",
+    "Kabat-Zinn and Segal",
+    "Beck and Ellis",
+    "Freud and Wolpe"
+   ],
+   "answer": 2,
+   "why": "Aaron T. Beck and Albert Ellis proposed that thoughts drive feelings and behaviour.",
+   "page": 3
+  },
+  {
+   "q": "A patient with a fear of lifts is helped to face lifts gradually. Which tradition does this come from?",
+   "options": [
+    "Behaviour therapy",
+    "Psychoanalysis",
+    "Cognitive therapy alone",
+    "Mindfulness-based stress reduction"
+   ],
+   "answer": 0,
+   "why": "Behaviour therapy showed phobias could be overcome by gradually facing the feared thing.",
+   "page": 3
+  },
+  {
+   "q": "According to the book, avoidance in anxiety does what?",
+   "options": [
+    "Resolves the anxiety over time",
+    "Has no effect",
+    "Reinforces the anxiety",
+    "Only affects thoughts"
+   ],
+   "answer": 2,
+   "why": "Danger thoughts and fear lead to avoidance, which reinforces anxiety.",
+   "page": 4
+  },
+  {
+   "q": "Zindel Segal and colleagues found that adding mindfulness to cognitive therapy:",
+   "options": [
+    "Reduced chronic pain",
+    "Reduced depression relapse after therapy ended",
+    "Replaced the need for behavioural work",
+    "Worked only with medication"
+   ],
+   "answer": 1,
+   "why": "Integrating mindfulness into cognitive therapy lowered depression relapse.",
+   "page": 5
+  },
+  {
+   "q": "Which is NOT one of the CBT principles listed in the book?",
+   "options": [
+    "Time-limited",
+    "Structured",
+    "Focused mainly on childhood events",
+    "Emphasises relapse prevention"
+   ],
+   "answer": 2,
+   "why": "CBT is rooted in the here and now, although it does consider early learning.",
+   "page": 6
+  },
+  {
+   "q": "A resident tells a patient with depression to expect about how many CBT sessions, based on the book's typical programme?",
+   "options": [
+    "4",
+    "8",
+    "30",
+    "16"
+   ],
+   "answer": 3,
+   "why": "A typical depression programme is about 16 sessions.",
+   "page": 7
+  },
+  {
+   "q": "What is the usual order of a CBT session?",
+   "options": [
+    "New material, then review, then homework",
+    "Review of practice, then new material, then planning application",
+    "Planning, then free discussion",
+    "Relaxation, then review"
+   ],
+   "answer": 1,
+   "why": "Each session reviews practice, covers new material, then plans how to apply it.",
+   "page": 7
+  },
+  {
+   "q": "A man passed over for promotion thinks, I can never catch a break. In CBT, what is the first step?",
+   "options": [
+    "Recognise the thought",
+    "Replace it with a positive affirmation",
+    "Ignore it",
+    "Start medication"
+   ],
+   "answer": 0,
+   "why": "First recognise what the mind is saying, then test it for accuracy.",
+   "page": 7
+  },
+  {
+   "q": "The book's Be strand refers to:",
+   "options": [
+    "Behavioural activation",
+    "Cognitive restructuring",
+    "Mindfulness",
+    "Medication"
+   ],
+   "answer": 2,
+   "why": "Think is cognitive, Act is behavioural, Be is mindfulness.",
+   "page": 8
+  },
+  {
+   "q": "What does the medications box say about relapse?",
+   "options": [
+    "Relapse is more common after stopping medication",
+    "Medication prevents all relapse",
+    "CBT has higher relapse than medication",
+    "Relapse is the same for both"
+   ],
+   "answer": 0,
+   "why": "Medications can be as effective as CBT, but relapse is more common when stopped.",
+   "page": 9
+  },
+  {
+   "q": "A patient reading a CBT book tells you he has serious thoughts of hurting himself. What does the book advise?",
+   "options": [
+    "Finish the book first",
+    "Do the homework daily",
+    "Try mindfulness alone",
+    "Contact a mental health professional now and seek emergency care if needed"
+   ],
+   "answer": 3,
+   "why": "The Attention box says to stop and get professional or emergency help.",
+   "page": 10
+  },
+  {
+   "q": "A woman with panic attacks fears she is about to faint. Which CBT element targets this directly?",
+   "options": [
+    "Testing the panic-related thought",
+    "Exploring her childhood",
+    "Avoiding crowded places",
+    "Increasing caffeine"
+   ],
+   "answer": 0,
+   "why": "CBT for panic tests thoughts like I am going to pass out, along with breath control and graded practice.",
+   "page": 12
+  },
+  {
+   "q": "A teacher worries constantly about trivial and major events, with tension and poor sleep. This is the core feature of:",
+   "options": [
+    "Panic disorder",
+    "Major depressive disorder",
+    "Social anxiety disorder",
+    "Generalised anxiety disorder"
+   ],
+   "answer": 3,
+   "why": "Worry is the core feature of generalised anxiety disorder.",
+   "page": 13
+  },
+  {
+   "q": "A driver is furious after being cut off. Per the book, what most shapes his anger and urge to retaliate?",
+   "options": [
+    "His belief about the other driver's intention",
+    "The make of the other car",
+    "The time of day",
+    "His blood sugar"
+   ],
+   "answer": 0,
+   "why": "Our belief about the other person's intent affects our emotion and whether we retaliate.",
+   "page": 14
+  },
+  {
+   "q": "Which practical step does the book give for reducing anger?",
+   "options": [
+    "Avoid driving entirely",
+    "Start the morning commute 15 minutes earlier",
+    "Suppress all anger",
+    "Vent at the other driver"
+   ],
+   "answer": 1,
+   "why": "Structuring life, like leaving earlier, reduces stress and impatience.",
+   "page": 15
+  },
+  {
+   "q": "About what share of US adults will have an anxiety disorder in their lifetime, per the book?",
+   "options": [
+    "5%",
+    "12%",
+    "Nearly 29%",
+    "70%"
+   ],
+   "answer": 2,
+   "why": "Nearly 29% will have an anxiety disorder at some point.",
+   "page": 15
+  },
+  {
+   "q": "A depressed patient wants to try every technique in the book this week. Best advice per the book?",
+   "options": [
+    "Try all of them at once",
+    "Start with one or two, such as getting more active",
+    "Read only, do no exercises",
+    "Skip goal setting"
+   ],
+   "answer": 1,
+   "why": "The book recommends one or two techniques per week; getting active is enough for week one in depression.",
+   "page": 16
+  }
+ ],
+ "tagalog": {
+  "title": "Ang Inyong Gabay sa Pagsisimula ng CBT",
+  "points": [
+   "Ang CBT ay therapy na nakatuon sa solusyon. May bahagi itong tungkol sa pag-iisip at bahagi tungkol sa mga ginagawa natin.",
+   "Magkakaugnay po ang iniisip, nararamdaman, at ginagawa natin. Kapag nagbago ang isa, nagbabago rin ang iba.",
+   "Ang mindfulness, o pagtuon sa kasalukuyan nang bukas ang loob, ay bahagi na rin ng CBT ngayon at nakakatulong para hindi bumalik ang depression.",
+   "Sa CBT, magkatuwang ang pasyente at doktor. May malinaw na goal, nakatuon sa ngayon, at may takdang haba ang therapy.",
+   "Tinuturuan kayo ng CBT na maging sarili ninyong therapist, kaya nananatili ang galing kahit tapos na ang sessions.",
+   "Mas mababa ang pagbabalik ng sakit pagkatapos ng CBT kaysa gamot lang, basta tuloy-tuloy ang pagpa-practice.",
+   "Ang mga paraan sa CBT ay nahahati sa Isip (Think), Kilos (Act), at Pagiging naroroon (Be).",
+   "Karamihan ng pagbabago ay nangyayari sa labas ng clinic, sa paulit-ulit na pagsasanay.",
+   "Kung malala ang depression o may iniisip na saktan ang sarili, kailangan agad ng tulong ng propesyonal o ng emergency room.",
+   "Magsimula sa isa o dalawang paraan lang kada linggo. Ang CBT ay tungkol sa paggawa, hindi lang pag-alam."
+  ],
+  "phrases": [
+   {
+    "en": "In CBT, we work as a team. You help decide what we focus on.",
+    "tl": "Sa CBT po, magkatuwang tayo. Kayo rin ang tutulong magpasya kung ano ang pagtutuunan natin."
+   },
+   {
+    "en": "Your thoughts, feelings and actions affect each other.",
+    "tl": "Magkakaugnay po ang iniisip ninyo, nararamdaman ninyo, at ginagawa ninyo."
+   },
+   {
+    "en": "We will focus on what is happening in your life now.",
+    "tl": "Pagtutuunan po natin ang nangyayari sa buhay ninyo ngayon."
+   },
+   {
+    "en": "Each session we will review your practice, learn something new, and plan your week.",
+    "tl": "Sa bawat session, titingnan natin ang mga pinraktis ninyo, may bago tayong aaralin, at pagpaplanuhan natin ang linggo ninyo."
+   },
+   {
+    "en": "Most of the change happens when you practise at home.",
+    "tl": "Karamihan po ng pagbabago ay nangyayari kapag nagpa-practice kayo sa bahay."
+   },
+   {
+    "en": "The goal is for you to become your own therapist.",
+    "tl": "Ang goal po ay kayo mismo ang maging sarili ninyong therapist."
+   },
+   {
+    "en": "A panic attack feels terrible, but on its own it is not dangerous.",
+    "tl": "Nakakatakot po ang panic attack, pero sa sarili nito, hindi ito delikado."
+   },
+   {
+    "en": "Some anxiety is normal and even helps us perform.",
+    "tl": "Normal po ang kaunting anxiety, at nakakatulong pa nga ito para gumanda ang performance natin."
+   },
+   {
+    "en": "Let us start with just one or two things this week.",
+    "tl": "Isa o dalawang bagay lang po muna ang sisimulan natin ngayong linggo."
+   },
+   {
+    "en": "If you ever have thoughts of hurting yourself, please tell me or go to the emergency room right away.",
+    "tl": "Kung may maisip po kayong saktan ang sarili ninyo, sabihin agad sa akin o pumunta kaagad sa emergency room."
+   },
+   {
+    "en": "Please get a notebook just for your CBT work.",
+    "tl": "Maghanda po kayo ng isang notebook para lang sa CBT ninyo."
+   }
+  ]
+ },
+ "extras": {}
+}

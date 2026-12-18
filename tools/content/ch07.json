@@ -1,0 +1,353 @@
+{
+ "n": 7,
+ "title": "Stay on Task: Push Through Procrastination",
+ "short": "Procrastination",
+ "pages": "104-119",
+ "strapline": "Why we put off tasks we know we need to do, and a Think, Act, Be toolkit for breaking the habit.",
+ "objectives": [
+  "After this chapter you can recognise the everyday signs that procrastination has become a problem.",
+  "After this chapter you can explain the four drivers of procrastination, including negative reinforcement.",
+  "After this chapter you can name and teach the Think (cognitive), Act (behavioural) and Be (mindfulness) strategies for beating procrastination.",
+  "After this chapter you can coach a patient through punctuality, internet-use and to-do list principles.",
+  "After this chapter you can screen for depression, ADHD or anxiety that may be driving procrastination.",
+  "After this chapter you can build a weekly anti-procrastination plan with a patient using a few strategies from each domain."
+ ],
+ "sections": [
+  {
+   "id": "opening-alec",
+   "title": "Opening case: Alec and the final paper",
+   "pages": "104",
+   "blocks": [
+    {"t": "p", "text": "The chapter asks why we delay things we know we must do, and then offers many CBT tools for breaking the habit. It opens with **Alec**, a student whose final paper is due at 5 p.m. the next day."},
+    {"t": "callout", "kind": "example", "title": "Alec", "text": "Alec tells himself a full day is plenty of time. Looking at his reference books, he feels a knot of anxiety about how the paper will turn out. When another funny pet video autoplays, he decides to watch it, and maybe one more. He feels a little guilty but mostly relieved."},
+    {"t": "callout", "kind": "key", "title": "Teaching point", "text": "Alec shows several drivers at once: anxiety about quality, a permission-giving thought that shrinks the delay ('just this one'), and the short-term relief that rewards avoiding the task."}
+   ]
+  },
+  {
+   "id": "problem-check",
+   "title": "Do you have a procrastination problem?",
+   "pages": "105",
+   "blocks": [
+    {"t": "p", "text": "People differ in how much they procrastinate and in which tasks they delay. The book offers a self-check. Ask whether any of these happen regularly because of putting things off:"},
+    {"t": "list", "items": [
+     "Finding there is not enough time left to finish a task by its deadline.",
+     "Arriving at meetings underprepared.",
+     "Having to force yourself through a task.",
+     "Rushing to appointments, stressed about the time.",
+     "Hiding the fact that you have not been working on something.",
+     "Turning in work of lower quality than you can really produce.",
+     "Telling yourself you will deal with it later.",
+     "Waiting until you feel inspired or motivated before starting.",
+     "Finding ways to fill time instead of doing the needed task.",
+     "Depending on last-minute pressure to get things done."
+    ]}
+   ]
+  },
+  {
+   "id": "drivers",
+   "title": "What drives procrastination?",
+   "pages": "106-107",
+   "blocks": [
+    {"t": "p", "text": "Delaying tasks rarely helps us. The book notes that procrastination is linked with **worse academic performance** and **more sickness**. Yet we keep doing it. Four factors feed the habit:"},
+    {"t": "table", "head": ["Driver", "What happens"], "rows": [
+     ["Fear that it will be unpleasant", "The mind jumps to the worst parts of a task (for example, wrestling with a ladder when picturing gutter cleaning, or struggling for words when picturing a paper). The more we dwell on these parts, the less we want to begin."],
+     ["Fear of not doing a good job", "We seldom know how a piece of work will turn out. That uncertainty breeds fear of doing badly and of letting ourselves or others down, as when Alec worried he would have nothing smart to say."],
+     ["Permission-giving thoughts", "We tell ourselves we have earned a break or will work better later. Sometimes a break truly is wise, but often these statements excuse avoidance."],
+     ["Negative reinforcement", "Each time we put off a task we expect to dislike, we feel relief. The brain reads relief as a reward, so the delay becomes more likely next time."]
+    ]},
+    {"t": "callout", "kind": "key", "title": "Negative versus positive reinforcement", "text": "**Negative reinforcement** strengthens a behaviour by removing something unpleasant (avoiding the dreaded task brings relief). **Positive reinforcement** strengthens a behaviour by adding something we like (a paycheck reinforces going to work). The relief from avoidance is a very hard pattern to overcome."},
+    {"t": "callout", "kind": "box", "title": "Box: Is procrastination always a bad thing?", "text": "Some researchers argue procrastination has benefits. Delay gives more time to find solutions and can let deadline pressure energise effort. Management professor Adam Grant, in his book Originals, links delay with creativity: first ideas tend to be conventional, and extra time can lead to more original solutions that we would miss by finishing as fast as possible. These possible gains must be weighed against the stress, missed deadlines and weaker work tied to procrastinating."},
+    {"t": "p", "text": "Reflection exercise: note any task you keep putting off or routinely delay, which of the four drivers fits, and write it in a notebook or journal."}
+   ]
+  },
+  {
+   "id": "strategies-overview",
+   "title": "Strategies for beating procrastination: overview and conditions to rule out",
+   "pages": "108",
+   "blocks": [
+    {"t": "p", "text": "Knowing the causes points to the cures. Because many factors drive procrastination, we need a wide range of tools, grouped into three domains. Over time each person finds the mix that works for them."},
+    {"t": "table", "head": ["Domain", "Focus", "Number of strategies in the chapter"], "rows": [
+     ["Think (cognitive)", "Changing how we think about the task and our ability and willingness to do it", "6"],
+     ["Act (behavioural)", "Changing what we do, so we rely less on willpower", "12"],
+     ["Be (mindfulness)", "Presence and acceptance", "4"]
+    ]},
+    {"t": "callout", "kind": "caution", "title": "Look for an underlying condition", "text": "Some conditions make procrastination more likely. **Depression** drains energy and motivation. **ADHD** brings trouble focusing on a task and low motivation to finish it, so deadlines are missed. **Anxiety disorders** can cause delay, for example avoiding an e-mail out of fear of sounding foolish. These strategies help anyone, but treat any underlying diagnosis that may be driving the delay."}
+   ]
+  },
+  {
+   "id": "think-strategies",
+   "title": "Think: cognitive strategies",
+   "pages": "108-111",
+   "blocks": [
+    {"t": "p", "text": "A lot of delay starts in our heads, in what we believe about the task and about whether we are willing and able to do it. Shifting those beliefs on purpose loosens the habit. Chapters 4 and 5 explain how to respond to unhelpful thoughts in more depth."},
+    {"t": "table", "head": ["Think strategy", "Core idea"], "rows": [
+     ["1. Notice permission-giving thoughts that bend the truth", "Watch for excuses, and for thoughts that shrink how long the other activity will really take ('just one video first'). Treat them like any unhelpful automatic thought (chapter 4)."],
+     ["2. Remind yourself why you don't want to procrastinate", "Delay can mean lateness and poor work, and it spoils free time with dread and guilt about the undone task. Recall these costs when you need a push."],
+     ["3. Beware of 'virtuous avoidance'", "When avoiding a task we may do other useful-looking things (tidying cabinets, helping a friend, busywork). Feeling productive makes the delay easier to justify."],
+     ["4. Decide to start", "We often delay because we do not yet know how to do the task, such as what to say in a hard e-mail. Working out the how is part of the task itself. Commit, and a way will appear."],
+     ["5. Acknowledge you probably won't feel like it later, either", "Waiting to feel like it assumes a future moment when the task will be easy. That moment rarely comes. Stop waiting for it."],
+     ["6. Challenge beliefs about doing it 'perfectly'", "Unrealistically high standards stop us starting. Completion, not perfection, is the aim."]
+    ]},
+    {"t": "p", "text": "The book suggests choosing the Think strategies that fit you best and writing them in your notebook so you can practise them when needed."}
+   ]
+  },
+  {
+   "id": "being-on-time",
+   "title": "Box: Being on time",
+   "pages": "110-111",
+   "blocks": [
+    {"t": "p", "text": "Lateness is a particular kind of procrastination: delay in getting ourselves from one place to another by a deadline. The boxed sidebar gives six principles for punctuality:"},
+    {"t": "callout", "kind": "box", "title": "Box: Being on time", "text": "Be realistic about the time needed: time the actual trip, add incidentals such as saying goodbye to family, and add a buffer for surprises like traffic. Count backward from the arrival time to set your leaving time (for example, a 45-minute trip including buffer for a 6 p.m. arrival means leaving by 5:15 p.m.). Set an alarm early enough to avoid lateness; knowing you will be prompted also lets you relax. Be careful about setting a watch or clock ahead, because we know it is fast and end up ignoring it. Avoid starting an activity close to leaving time, since a 'quick' task often runs over. Bring something to do in case you are early, such as a book, if you fear wasting time."},
+    {"t": "p", "text": "Combine these with the chapter's other CBT tools. For instance, use a Think strategy: remind yourself how much nicer it feels when the GPS shows you arriving a few minutes early rather than a few minutes late."}
+   ]
+  },
+  {
+   "id": "act-strategies",
+   "title": "Act: behavioural strategies",
+   "pages": "111-114",
+   "blocks": [
+    {"t": "p", "text": "Pushing ourselves by force of will alone tends to fail. A better route is to change what we actually do, because small changes in behaviour give us more traction against avoidance."},
+    {"t": "table", "head": ["Act strategy", "How to use it"], "rows": [
+     ["1. Use external reminders", "Make the task harder to ignore: an alarm, a sticky note, a goal on a whiteboard, or objects placed where you will see them. If you cannot act right away, set another reminder."],
+     ["2. Create a distraction-free zone", "Close the browser if you can, silence or put away the phone, and remove other likely distractions. We reach for these out of habit when the task makes us anxious or uncomfortable."],
+     ["3. Use a calendar", "Specific plans are more likely to be done. Put the task in your calendar and protect that time. If it must move, reschedule it as soon as possible."],
+     ["4. Break a big task into manageable subtasks", "As in chapter 3, make steps as small as needed to feel doable, and give each its own mini-deadline so you know you are on track."],
+     ["5. Just get started", "Commit only to starting and working briefly, such as five minutes outlining an e-mail. You may keep going past that modest goal."],
+     ["6. Finish a task, even if it's hard", "When the end is in sight, keep going and use your momentum, instead of facing a cold restart later."],
+     ["7. Commit to starting a task imperfectly", "Perfectionism paralyses because perfection is impossible. Embrace imperfection, for example by deciding to write a rough opening paragraph. Starting builds momentum."],
+     ["8. Work next to others who are working", "Use positive social pressure. We goof off less when people around us are on task."],
+     ["9. Use shorter, uninterrupted work sessions", "Starting is easier when the work period is limited. The **Pomodoro technique** (created by software developer Francesco Cirillo) uses 25-minute bursts of focused work with short breaks between. Apps exist, but a timer is enough. The author uses it for all his writing."],
+     ["10. Figure out how to do things", "If missing knowledge feeds the delay, add learning as a subtask, such as watching an online tutorial on building a certain spreadsheet."],
+     ["11. Give yourself small rewards", "Use positive reinforcement to counter the negative reinforcement of delay. Research shows incentives alone change behaviour significantly. Examples: a 15-minute free break after 50 minutes of work, or a small treat after every five pages read. Avoid rewards that pull you away from the task, such as an addictive video game."],
+     ["12. Track your progress", "Seeing progress is itself rewarding. Alec could have outlined his paper and crossed off each section as it was done, and that satisfaction would have fuelled him."]
+    ]}
+   ]
+  },
+  {
+   "id": "be-strategies",
+   "title": "Be: mindfulness strategies",
+   "pages": "114-115",
+   "blocks": [
+    {"t": "p", "text": "The third pillar of CBT uses **presence** and **acceptance** to push through procrastination."},
+    {"t": "table", "head": ["Be strategy", "Core idea"], "rows": [
+     ["1. Accept discomfort", "We often treat discomfort as a reason to wait. It may be fine to feel uncomfortable for the sake of something we value more than comfort. If we are willing to open to the discomfort, we can move through it and begin."],
+     ["2. Come into the present", "Fear of doing badly points to the future. Focusing on the present lets us drop performance worries and put our energy into the piece of the task in front of us."],
+     ["3. Return to your intended focus", "Meditation trains the mind to come back when it drifts. Likewise, when we notice ourselves slipping into procrastination, we catch it and return to the work."],
+     ["4. Notice and acknowledge how you work best", "Pay attention to what really makes you productive, not what you wish did. Someone may like the idea of working from home but in practice get little done there."]
+    ]},
+    {"t": "callout", "kind": "box", "title": "Box: Beating internet-based procrastination", "text": "The internet made procrastination even harder to beat, because it runs on endlessly with one link leading to another. Psychologist and ADHD expert Ari Tuckman offers four tips. Accept that you will probably always want to see one more thing: online content is built to keep us clicking, so remind yourself you must step away at some point and sooner is better. Do work before entertainment: if your work is on the computer, finish it before social media. Set a timer to interrupt absorption online: it reminds you to return to work and lets you enjoy downtime because you know it ends. Don't start using the internet if you don't have time: stopping is harder than never starting."}
+   ]
+  },
+  {
+   "id": "todo-list",
+   "title": "Making your to-do list work for you",
+   "pages": "117-118",
+   "blocks": [
+    {"t": "p", "text": "To-do lists can be used well or badly. The chapter gives six guidelines from psychologist Ari Tuckman:"},
+    {"t": "steps", "items": [
+     "Have a single list. Several lists overlap and confuse. Keep one master list somewhere important, such as a special notebook.",
+     "Use it consistently. A list only helps if you check it as often as needed.",
+     "Give list items their own slot in your calendar. Do not work straight off the list; tasks with scheduled time are far more likely to get done.",
+     "Delete items you will realistically never do. This saves mental energy and spares you guilt.",
+     "Update your list regularly. Rewrite it after crossing off and adding items; the time spent pays back in efficiency.",
+     "Prioritise items on the list. Marking high-priority items lets you do those first and relax about lower-priority ones."
+    ]},
+    {"t": "p", "text": "The book provides a planning template with three columns: **Priority**, **Tasks** and **Due date**. Write each activity and its due date, give it a priority (low, medium or high, or 0 to 10), then schedule a time in your calendar to do each one. The form is also available online from the publisher."},
+    {"t": "table", "head": ["Priority", "Tasks", "Due date"], "rows": [
+     ["High", "Submit case write-up for grand rounds", "Friday"],
+     ["Medium", "Renew professional licence documents", "End of month"],
+     ["Low", "Sort old journal articles", "No fixed date"]
+    ]}
+   ]
+  },
+  {
+   "id": "summary",
+   "title": "Chapter summary and homework",
+   "pages": "118-119",
+   "blocks": [
+    {"t": "p", "text": "We procrastinate mostly from fear of doing a task badly or finding it unpleasant. Negative reinforcement and maladaptive thoughts also push us to postpone."},
+    {"t": "p", "text": "Each Think, Act, Be strategy may have only a small effect alone. Research shows, for example, that rewarding ourselves for productivity gives only a small advantage by itself. Combining approaches raises the odds of success. Finding what works takes trial and error, and practice builds new habits to replace old ones."},
+    {"t": "steps", "items": [
+     "Think carefully about how procrastination affects your life.",
+     "Pick one task you have been meaning to do, or one you usually delay, to work on this week.",
+     "Choose one or two strategies from each domain (Think, Act, Be) for that task. A long list backfires, because the plan then becomes too much to manage.",
+     "Track your progress and what helps.",
+     "Add more techniques as needed.",
+     "Keep a list of techniques you can rely on.",
+     "Apply what works to other areas where you tend to procrastinate."
+    ]},
+    {"t": "callout", "kind": "key", "title": "Enjoy the payoff", "text": "Give yourself credit whenever you hit a deadline, and observe how much lighter it feels to have no unfinished work looming. Finishing on time means more success with less stress."}
+   ]
+  }
+ ],
+ "highYield": [
+  {"text": "Procrastination is linked with worse academic performance and greater sickness.", "page": 106},
+  {"text": "Four drivers: fear the task will be unpleasant, fear of not doing a good job, permission-giving thoughts, and negative reinforcement.", "page": 106},
+  {"text": "Negative reinforcement: the relief of avoiding a dreaded task acts as a reward, so delay becomes more likely. Positive reinforcement adds something pleasant, like a paycheck.", "page": 107},
+  {"text": "Procrastination may have some benefits (more time for solutions, creative ideas, deadline energy), but these must be weighed against stress, missed deadlines and poorer work.", "page": 107},
+  {"text": "Depression, ADHD and anxiety disorders can drive procrastination; treat the underlying diagnosis.", "page": 108},
+  {"text": "Strategies fall into Think (cognitive), Act (behavioural) and Be (mindfulness) domains.", "page": 108},
+  {"text": "Virtuous avoidance: doing other worthwhile-looking tasks makes procrastination easier to justify.", "page": 109},
+  {"text": "Figuring out how to do a task is part of the task; you won't feel more like doing it later.", "page": 109},
+  {"text": "Relying on sheer willpower is less effective than changing actions and environment.", "page": 111},
+  {"text": "Perfectionism is paralysing; the antidote is embracing imperfection, such as committing to a rough first paragraph.", "page": 113},
+  {"text": "Pomodoro technique: 25-minute focused intervals with short breaks; a timer is all you need.", "page": 113},
+  {"text": "Small rewards use positive reinforcement to counter the negative reinforcement of procrastination, but avoid rewards that keep you from returning.", "page": 114},
+  {"text": "Be strategies: accept discomfort, come into the present, return to your intended focus, and notice how you actually work best.", "page": 115},
+  {"text": "To-do list rules: one list, used consistently, items scheduled in the calendar, unrealistic items removed, updated regularly, and prioritised.", "page": 117},
+  {"text": "Each strategy alone may have a small effect; combining one or two from each domain improves success.", "page": 119}
+ ],
+ "cases": [
+  {"name": "Alec", "page": 104, "summary": "Alec has a final paper due the next afternoon but reassures himself he still has a whole day. Anxious about how it will turn out, he keeps watching funny pet videos, feeling guilty yet relieved. He also worries he will have nothing intelligent to say.", "lesson": "Shows fear of doing badly, permission-giving thoughts that understate the delay, and the relief that negatively reinforces avoidance. Outlining the paper and crossing off sections (tracking progress) could have kept him motivated."}
+ ],
+ "techniques": [
+  {"id": "c7-permission-thoughts", "name": "Notice permission-giving thoughts that bend the truth", "strand": "think", "problems": ["procrastination"], "what": "Catch the excuses we give ourselves for delay, especially ones that understate how long the distraction will last. Once caught, they can be examined like any unhelpful automatic thought.", "how": ["Notice thoughts like 'I deserve a break' or 'I'll do one small thing first'.", "Ask how long the 'quick' activity will really take.", "Respond to the thought as you would to any unhelpful automatic thought (chapter 4).", "Give the thought a more accurate reply, then start the task."], "page": 109, "patient_en": "Sometimes our mind gives us permission to put things off, like 'just one more video'. These thoughts often bend the truth about how much time we will lose. When you catch one, pause and ask if it is really true, then give yourself an honest answer.", "patient_tl": "Minsan, ang isip natin mismo ang nagbibigay ng permiso na ipagpaliban ang gawain, tulad ng 'isang video na lang'. Madalas, hindi totoo ang mga ganitong isip tungkol sa oras na mauubos. Kapag napansin ninyo ito, huminto po muna at tanungin ang sarili kung totoo ba talaga, tapos sagutin ito nang tapat."},
+  {"id": "c7-remember-costs", "name": "Remind yourself why you don't want to procrastinate", "strand": "think", "problems": ["procrastination"], "what": "Recall the real costs of delay: lateness, poorer work, and free time tainted by dread and guilt. These reminders supply motivation to start.", "how": ["Recall that delay can mean lateness and poorer work.", "Recall the dread and guilt that spoil your free time while the task hangs over you.", "Bring these costs to mind when you need motivation to get started."], "page": 109, "patient_en": "Putting things off does not only make work late or rushed. It also spoils your rest, because the unfinished task hangs over you. When it is hard to start, remind yourself of these costs.", "patient_tl": "Ang pagpapaliban ay hindi lang nagpapa-late o nagpapamadali ng trabaho. Sinisira din nito ang pahinga ninyo, kasi parang may nakabitin pa rin na gawain. Kapag mahirap magsimula, paalalahanan po ninyo ang sarili sa mga kapalit na ito."},
+  {"id": "c7-virtuous-avoidance", "name": "Beware of virtuous avoidance", "strand": "think", "problems": ["procrastination"], "what": "When avoiding a task we may fill time with other useful-seeming jobs, and feeling productive makes the delay easier to excuse.", "how": ["Notice when you suddenly feel driven to tidy, help others or do busywork.", "Ask whether this is helping you avoid the task you actually need to do.", "Go back to the target task."], "page": 109, "patient_en": "Sometimes we avoid an important task by doing other good things, like cleaning or helping a friend. It feels productive, so it is easy to excuse. Check whether the good task is really a way of hiding from the one you need to do.", "patient_tl": "Minsan, iniiwasan natin ang mahalagang gawain sa pamamagitan ng ibang mabubuting bagay, tulad ng paglilinis o pagtulong sa kaibigan. Parang productive, kaya madaling idahilan. Tingnan po ninyo kung ito ba ay paraan lang ng pagtatago sa talagang kailangang gawin."},
+  {"id": "c7-decide-to-start", "name": "Decide to start", "strand": "think", "problems": ["procrastination"], "what": "Not knowing exactly how to do something often causes delay, but working out the how is part of the task. Committing to begin lets the method emerge.", "how": ["Notice if 'I don't know how yet' is holding you back.", "Remind yourself that figuring it out is part of the job.", "Make the decision to begin now and let the approach take shape as you work."], "page": 109, "patient_en": "We often wait because we are not sure how to do a task. But figuring it out is part of the task itself. Once you decide to start, you will find a way.", "patient_tl": "Madalas, naghihintay tayo kasi hindi pa natin alam kung paano gagawin. Pero bahagi na po ng gawain ang pag-alam kung paano. Kapag nagpasya na kayong magsimula, makakahanap din kayo ng paraan."},
+  {"id": "c7-wont-feel-like-it", "name": "Acknowledge you probably won't feel like doing it later, either", "strand": "think", "problems": ["procrastination"], "what": "We assume a future moment will come when the task feels easy, but we usually won't want to do it later any more than now.", "how": ["Notice the thought 'I'll do it when I feel like it'.", "Ask yourself honestly whether you will feel more like it later.", "Drop the wait for a perfect moment and begin now."], "page": 109, "patient_en": "It is natural to wait until we feel like doing something. But most of the time, we will not feel any more like it tomorrow than we do today. So there is no need to wait for a magic moment.", "patient_tl": "Natural lang na hintayin natin ang oras na gusto na nating gawin ang isang bagay. Pero kadalasan po, hindi naman tayo mas gaganahan bukas kaysa ngayon. Kaya hindi na kailangang hintayin ang perpektong sandali."},
+  {"id": "c7-challenge-perfection", "name": "Challenge beliefs about having to do something perfectly", "strand": "think", "problems": ["procrastination", "self-criticism"], "what": "Unrealistically high standards stop us from starting. Reminding ourselves that the task only needs to be done, not perfect, lowers the barrier.", "how": ["Notice standards like 'it has to be excellent'.", "Ask what 'good enough' would look like for this task.", "Remind yourself that finished matters more than flawless."], "page": 111, "patient_en": "Sometimes we do not start because we think the work must be perfect. That standard is too high and it freezes us. Remind yourself that the goal is to get it done, not to make it perfect.", "patient_tl": "Minsan hindi tayo nakakapagsimula kasi iniisip natin na dapat perpekto ang gawa. Masyadong mataas po ang ganoong pamantayan at nakaka-freeze. Paalalahanan ang sarili na ang goal ay matapos, hindi maging perpekto."},
+  {"id": "c7-external-reminders", "name": "Use external reminders", "strand": "act", "problems": ["procrastination"], "what": "Making a task harder to ignore increases the odds of starting it.", "how": ["Set an alarm or post a note.", "Write the goal on a whiteboard, or place items where they will prompt you.", "If you cannot start right away, set another reminder."], "page": 112, "patient_en": "Our memory and good intentions are not always enough. Put reminders around you, like an alarm, a note, or the things you need placed where you will see them. If you cannot do it yet, set another reminder.", "patient_tl": "Hindi laging sapat ang alaala at mabuting intensyon. Maglagay po kayo ng paalala sa paligid, tulad ng alarm, sulat, o ilagay ang mga gamit kung saan ninyo makikita. Kung hindi pa magawa, mag-set ulit ng panibagong paalala."},
+  {"id": "c7-distraction-free", "name": "Create a distraction-free zone", "strand": "act", "problems": ["procrastination"], "what": "Procrastination is harder when time wasters are not within reach, because we turn to them out of habit when a task makes us uneasy.", "how": ["Close the internet browser if possible.", "Silence the phone or put it away.", "Remove any other likely distractions from your work space."], "page": 112, "patient_en": "When we feel uneasy about a task, we reach for the phone or the internet out of habit. Make it harder by putting them away before you start. Fewer distractions means fewer chances to drift.", "patient_tl": "Kapag hindi tayo komportable sa isang gawain, nakasanayan na nating hawakan ang cellphone o mag-internet. Gawin po nating mas mahirap iyon sa pamamagitan ng pagtatabi ng mga ito bago magsimula. Mas kaunting distraction, mas kaunting pagkakataong malihis."},
+  {"id": "c7-use-calendar", "name": "Use a calendar", "strand": "act", "problems": ["procrastination"], "what": "Specific plans are more likely to be completed, so scheduling the task and protecting that time helps.", "how": ["Put the task in your calendar at a set time.", "Protect that time as you would an appointment.", "If you must move it, reschedule it for the soonest possible time."], "page": 112, "patient_en": "The more specific our plan, the more likely we follow through. Put the task in your calendar like an appointment and guard that time. If something comes up, move it to the next free slot right away.", "patient_tl": "Mas specific ang plano, mas malamang nating matupad. Ilagay po ang gawain sa calendar na parang appointment at bantayan ang oras na iyon. Kung may sumulpot, ilipat agad sa pinakamalapit na bakanteng oras."},
+  {"id": "c7-break-down", "name": "Break down a big task into manageable subtasks", "strand": "act", "problems": ["procrastination"], "what": "Overwhelming tasks are easier to start when split into small steps, each with its own mini-deadline (see chapter 3).", "how": ["List the parts of the big task.", "Make each step small enough to feel doable.", "Give each subtask a mini-deadline to show you are on track."], "page": 112, "patient_en": "A big task can feel too heavy to start. Cut it into small pieces, as small as you need, and give each one its own deadline. Then you only need to do the next small piece.", "patient_tl": "Ang malaking gawain ay parang sobrang bigat simulan. Hatiin po ito sa maliliit na bahagi, kahit gaano kaliit, at bigyan ng sariling deadline ang bawat isa. Tapos, ang kailangan lang ninyong gawin ay ang susunod na maliit na hakbang."},
+  {"id": "c7-just-start", "name": "Just get started", "strand": "act", "problems": ["procrastination"], "what": "Seeing the whole task is daunting, so commit only to starting and working for a short time. You may continue beyond the small goal.", "how": ["Pick a short time, such as five minutes.", "Do one small piece, like outlining an e-mail.", "Stop if you wish when time is up, or keep going if you have momentum."], "page": 112, "patient_en": "Instead of thinking about the whole job, just promise yourself five minutes. Often, once you start, you will want to keep going. And if not, you have still made progress.", "patient_tl": "Sa halip na isipin ang buong trabaho, mangako lang po kayo sa sarili ng limang minuto. Madalas, kapag nagsimula na, gusto na ninyong ituloy. At kung hindi man, may nagawa pa rin kayo."},
+  {"id": "c7-finish-task", "name": "Finish a task, even if it's hard", "strand": "act", "problems": ["procrastination"], "what": "Near the end of a project, pushing on uses existing momentum and avoids having to overcome inertia from a cold start later.", "how": ["Notice when the finish line is close.", "Keep working through the hard last part.", "Remind yourself that restarting later will cost more effort."], "page": 113, "patient_en": "When you are close to finishing, keep going even if the last part is tough. Starting again later is harder than finishing now while you are already moving.", "patient_tl": "Kapag malapit na kayong matapos, ituloy na po kahit mahirap ang huling bahagi. Mas mahirap magsimula ulit mamaya kaysa tapusin na ngayon habang tuloy-tuloy pa kayo."},
+  {"id": "c7-start-imperfectly", "name": "Commit to starting a task imperfectly", "strand": "act", "problems": ["procrastination", "self-criticism"], "what": "Perfectionism paralyses because perfection is impossible; deliberately embracing imperfection gets us started and builds momentum.", "how": ["Choose a first piece to do roughly on purpose, like an imperfect opening paragraph.", "Write or do it without fixing it as you go.", "Use the momentum to continue, and improve later if needed."], "page": 113, "patient_en": "Trying to be perfect can freeze us. Give yourself permission to do a rough first try, like a messy first paragraph. Once you are moving, it gets easier.", "patient_tl": "Ang pagsubok na maging perpekto ay puwedeng makapag-freeze sa atin. Bigyan po ninyo ang sarili ng permiso na gumawa ng magulong unang subok, tulad ng hindi pa maayos na unang talata. Kapag umaandar na, mas gumagaan."},
+  {"id": "c7-work-near-others", "name": "Work next to others who are working", "strand": "act", "problems": ["procrastination"], "what": "Positive social pressure from people who are on task makes us less likely to goof off.", "how": ["Find a place where others are working, such as a library or shared office.", "Sit and work alongside them.", "Let their focus help you stay on task."], "page": 113, "patient_en": "We are less likely to waste time when the people around us are busy working. Try working in a place where others are also working, like a library. Their focus helps carry yours.", "patient_tl": "Mas maliit ang tsansang mag-aksaya tayo ng oras kapag busy sa trabaho ang mga tao sa paligid. Subukan po ninyong magtrabaho sa lugar na may iba ring nagtatrabaho, tulad ng library. Nakakahawa ang kanilang focus."},
+  {"id": "c7-pomodoro", "name": "Use shorter, uninterrupted work sessions (Pomodoro technique)", "strand": "act", "problems": ["procrastination"], "what": "Knowing the work period is limited makes it easier to start. The Pomodoro technique uses 25-minute focused intervals with short breaks.", "how": ["Set a timer for 25 minutes.", "Work with full focus and no interruptions until it rings.", "Take a short break.", "Repeat for as many rounds as needed."], "page": 113, "patient_en": "It is easier to begin when you know you only need to focus for a short time. Set a timer for 25 minutes, work without interruption, then take a short break. Repeat as needed.", "patient_tl": "Mas madaling magsimula kung alam ninyong saglit lang ang kailangang pag-focus. Mag-set po ng timer na 25 minuto, magtrabaho nang walang istorbo, tapos magpahinga sandali. Ulitin hangga't kailangan."},
+  {"id": "c7-figure-out-how", "name": "Figure out how to do things", "strand": "act", "problems": ["procrastination"], "what": "If a lack of knowledge feeds the delay, make the needed learning a subtask of the project.", "how": ["Ask whether not knowing how is behind the delay.", "Name exactly what you need to learn.", "Add the learning (for example, an online tutorial) as a subtask with its own time."], "page": 114, "patient_en": "Sometimes we delay because we do not know how to do part of the task. Make learning that skill one of your steps, like watching a short tutorial. Then the task becomes doable.", "patient_tl": "Minsan, nagpapaliban tayo kasi hindi natin alam kung paano gawin ang isang bahagi. Gawin po ninyong isang hakbang ang pag-aaral nito, tulad ng panonood ng maikling tutorial. Kapag ganoon, kaya na ang gawain."},
+  {"id": "c7-small-rewards", "name": "Give yourself small rewards", "strand": "act", "problems": ["procrastination"], "what": "Positive reinforcement counters the negative reinforcement of procrastination; research shows incentives alone change behaviour significantly.", "how": ["Choose a small reward, such as a 15-minute break after 50 minutes of work or a treat after five pages.", "Give the reward only after the work is done.", "Avoid rewards that make it hard to return, like an addictive game."], "page": 114, "patient_en": "Putting off a task feels good for a moment, and that keeps the habit going. Fight it by rewarding yourself for working, like a short break or a small treat after a set amount of work. Just pick rewards that let you get back to work afterwards.", "patient_tl": "Masarap sa pakiramdam sandali ang pagpapaliban, kaya tuloy-tuloy ang ugali. Labanan po ito sa pagbibigay ng gantimpala sa sarili kapag nagtrabaho, tulad ng maikling pahinga o kaunting meryenda pagkatapos ng takdang gawain. Pumili lang ng reward na hindi kayo mapipigilang bumalik sa trabaho."},
+  {"id": "c7-track-progress", "name": "Track your progress", "strand": "act", "problems": ["procrastination"], "what": "Seeing progress toward a goal is itself a reward that feeds motivation.", "how": ["Make an outline or checklist of the task's parts.", "Cross off each part as you finish it.", "Look back at what you have completed to boost motivation."], "page": 114, "patient_en": "Seeing how far you have come is motivating. Make a simple checklist and cross off each part as you finish. Each tick mark is a small win.", "patient_tl": "Nakakaganang makita kung gaano na kalayo ang narating ninyo. Gumawa po ng simpleng checklist at i-cross out ang bawat bahaging natapos. Bawat tsek ay maliit na tagumpay."},
+  {"id": "c7-accept-discomfort", "name": "Accept discomfort", "strand": "be", "problems": ["procrastination"], "what": "Discomfort need not be a reason to delay. Being willing to feel uncomfortable for something we value lets us move through it and start.", "how": ["Notice the discomfort that comes when you think of the task.", "Remind yourself what you care about more than comfort here.", "Open to the feeling instead of fighting it, and begin while it is present."], "page": 115, "patient_en": "We often wait until we feel comfortable before starting. But it is okay to feel uncomfortable while doing something that matters to you. Let the feeling be there and start anyway.", "patient_tl": "Madalas, hinihintay muna nating maging komportable bago magsimula. Pero okay lang po na hindi komportable habang ginagawa ang isang bagay na mahalaga sa inyo. Hayaan lang ang pakiramdam at magsimula pa rin."},
+  {"id": "c7-come-present", "name": "Come into the present", "strand": "be", "problems": ["procrastination", "anxiety"], "what": "Fear of not doing well is future-focused. Attending to the present lets us release performance worries and focus on the current piece of work.", "how": ["Notice worries about how the work will turn out.", "Bring attention to what you are doing right now.", "Put your energy into the single piece of the task in front of you."], "page": 115, "patient_en": "Worry about how things will turn out lives in the future. When you bring your attention back to what you are doing right now, the worry loosens. Just focus on the part in front of you.", "patient_tl": "Ang pag-aalala kung paano kalalabasan ang isang bagay ay nasa hinaharap. Kapag ibinalik po ninyo ang atensyon sa ginagawa ngayon, lumuluwag ang pag-aalala. Ituon lang ang pansin sa bahaging nasa harap ninyo."},
+  {"id": "c7-return-focus", "name": "Return to your intended focus", "strand": "be", "problems": ["procrastination"], "what": "As in meditation, when we notice the mind has drifted into procrastination, we gently bring it back to the work.", "how": ["Notice when you have drifted from the task.", "Without self-criticism, label it as drifting.", "Bring your attention back to the work, as often as needed."], "page": 115, "patient_en": "In meditation we learn to bring the mind back when it wanders. You can do the same with work. When you notice you are drifting, just gently come back to the task.", "patient_tl": "Sa meditation, natututo tayong ibalik ang isip kapag lumilipad ito. Ganoon din po sa trabaho. Kapag napansin ninyong lumilihis na kayo, dahan-dahang bumalik lang sa gawain."},
+  {"id": "c7-how-you-work-best", "name": "Notice and acknowledge how you work best", "strand": "be", "problems": ["procrastination"], "what": "Paying honest attention to what actually makes us productive, rather than what we wish worked, lowers the odds of procrastinating.", "how": ["Observe when and where you actually get work done.", "Compare this with what you assume or wish works.", "Arrange your work to fit what truly works for you."], "page": 115, "patient_en": "Be honest about what really helps you work. You may like the idea of working at home, but if you never get much done there, notice that. Set yourself up based on what actually works.", "patient_tl": "Maging tapat po tungkol sa kung ano talaga ang nakakatulong sa inyong magtrabaho. Baka gusto ninyo ang ideya ng pagtatrabaho sa bahay, pero kung wala naman kayong natatapos doon, pansinin iyon. Ayusin ang sarili batay sa talagang gumagana."},
+  {"id": "c7-being-on-time", "name": "Punctuality principles (being on time)", "strand": "act", "problems": ["procrastination", "stress"], "what": "Lateness is procrastination in moving ourselves to a place by a deadline. Realistic timing, counting backward, alarms and avoiding last-minute activities improve punctuality.", "how": ["Time the real trip, add incidentals and a buffer.", "Count backward from the arrival time to set when to leave.", "Set an alarm early enough; avoid setting your watch ahead.", "Do not start a new activity close to leaving time.", "Bring something to do in case you arrive early."], "page": 110, "patient_en": "Being late is a kind of putting things off. Find out how long the trip really takes, add extra time, and work backward to know when to leave. Set an alarm, avoid starting something new just before leaving, and bring something to do if you arrive early.", "patient_tl": "Ang pagiging late ay isang uri rin ng pagpapaliban. Alamin po kung gaano talaga katagal ang biyahe, dagdagan ng palugit, at bilangin pabalik kung anong oras dapat umalis. Mag-alarm, huwag nang magsimula ng bagong gawain bago umalis, at magdala ng mapagkakaabalahan kung sakaling maaga kayo."},
+  {"id": "c7-internet-limits", "name": "Beat internet-based procrastination", "strand": "act", "problems": ["procrastination"], "what": "Online content is designed to keep us engaged. Ari Tuckman suggests accepting the pull, doing work first, using a timer, and not starting when time is short.", "how": ["Accept you will always want to see one more thing, and plan to step away.", "Do work before entertainment such as social media.", "Set a timer to break absorption online.", "Do not go online at all if you do not have time."], "page": 116, "patient_en": "The internet is made to keep us scrolling, so there will always be one more video. Do your work first, set a timer when you go online, and if you are short on time, do not open it at all. It is easier not to start than to stop.", "patient_tl": "Ang internet ay ginawa para tuloy-tuloy tayong mag-scroll, kaya laging may isa pang video. Unahin po ang trabaho, mag-set ng timer kapag mag-o-online, at kung kulang ang oras, huwag na munang buksan. Mas madaling hindi magsimula kaysa huminto."},
+  {"id": "c7-todo-list", "name": "Make your to-do list work for you", "strand": "act", "problems": ["procrastination", "stress"], "what": "Tuckman's guidelines make to-do lists useful: one list, used consistently, items scheduled, unrealistic items removed, regularly updated and prioritised.", "how": ["Keep a single master list in one important place.", "Write each task with its due date and a priority level.", "Schedule each task at a specific time in your calendar.", "Delete tasks you will never realistically do.", "Rewrite and update the list regularly."], "page": 117, "patient_en": "Keep one list only, check it often, and mark which tasks matter most. Put each task into your calendar at a set time instead of working straight from the list. Remove things you will never really do, so the list stays clear.", "patient_tl": "Isang listahan lang po ang gamitin, tingnan ito nang madalas, at markahan kung alin ang pinakamahalaga. Ilagay ang bawat gawain sa calendar sa takdang oras, sa halip na basta sundan ang listahan. Tanggalin ang mga bagay na hindi naman talaga ninyo gagawin para malinis ang listahan."}
+ ],
+ "homework": [
+  {"id": "c7h1", "text": "Write in your notebook any tasks you keep putting off and which drivers seem to fuel each one.", "page": 107},
+  {"id": "c7h2", "text": "Write down the Think strategies that resonate with you so you can practise them.", "page": 111},
+  {"id": "c7h3", "text": "Make a to-do list using the Priority, Tasks and Due date template, and schedule each task in your calendar.", "page": 118},
+  {"id": "c7h4", "text": "Consider carefully how procrastination is affecting your life.", "page": 119},
+  {"id": "c7h5", "text": "Identify one task you have been meaning to do, or habitually delay, to work on this week.", "page": 119},
+  {"id": "c7h6", "text": "Choose one or two strategies from each of Think, Act and Be for that task, without choosing too many.", "page": 119},
+  {"id": "c7h7", "text": "Keep track of your progress and of what helps.", "page": 119},
+  {"id": "c7h8", "text": "Use additional techniques as needed.", "page": 119},
+  {"id": "c7h9", "text": "Maintain a list of techniques you can rely on.", "page": 119},
+  {"id": "c7h10", "text": "Apply what works to other areas where you tend to procrastinate.", "page": 119},
+  {"id": "c7h11", "text": "Praise yourself whenever you finish something on time, and observe how much more relaxed you feel.", "page": 119}
+ ],
+ "glossary": [
+  {"term": "Procrastination", "def": "Delaying tasks we know we need to do, often to our own cost.", "page": 104},
+  {"term": "Permission-giving thoughts", "def": "Self-statements that justify delay, such as deserving a break or working better later; sometimes valid, but often they excuse avoidance.", "page": 106},
+  {"term": "Negative reinforcement", "def": "Strengthening of a behaviour by removing something seen as aversive; the relief of avoiding a task rewards procrastination.", "page": 107},
+  {"term": "Positive reinforcement", "def": "Strengthening of a behaviour by getting something we like, such as a paycheck for working.", "page": 107},
+  {"term": "Virtuous avoidance", "def": "Avoiding the real task by doing other productive-seeming things, which makes the delay easier to justify.", "page": 109},
+  {"term": "Perfectionism", "def": "Unrealistically high standards for how well a task must be done; it paralyses because perfection is impossible.", "page": 111},
+  {"term": "Think, Act, Be", "def": "The book's three domains of strategies: cognitive, behavioural and mindfulness.", "page": 108},
+  {"term": "Distraction-free zone", "def": "A work setting with time wasters such as the browser and phone removed.", "page": 112},
+  {"term": "Subtasks", "def": "Small, doable steps of a larger task, each with its own mini-deadline.", "page": 112},
+  {"term": "Pomodoro technique", "def": "A method created by Francesco Cirillo using 25-minute intervals of focused work separated by short breaks.", "page": 113},
+  {"term": "Buffer", "def": "Extra time added to travel estimates for incidentals and unexpected delays such as traffic.", "page": 110},
+  {"term": "Master to-do list", "def": "A single list of tasks kept in one important place, prioritised and regularly updated.", "page": 117}
+ ],
+ "cards": [
+  {"q": "Name the four factors the chapter says drive procrastination.", "a": "Fear that the task will be unpleasant, fear of not doing a good job, permission-giving thoughts, and negative reinforcement.", "page": 106},
+  {"q": "Why is procrastination called negatively reinforced?", "a": "Avoiding the dreaded task removes something aversive and brings relief. The brain treats that relief as a reward, so delay is repeated.", "page": 107},
+  {"q": "Give the book's example of positive reinforcement.", "a": "Receiving a paycheck reinforces doing one's job.", "page": 107},
+  {"q": "What outcomes does the book link with procrastination?", "a": "Worse academic performance and greater sickness.", "page": 106},
+  {"q": "What possible benefits of procrastination does the sidebar describe?", "a": "More time to find solutions, energy from deadline pressure, and, per Adam Grant, more original ideas since first ideas tend to be conventional.", "page": 107},
+  {"q": "Which conditions can make procrastination especially likely?", "a": "Depression, ADHD and anxiety disorders. The underlying diagnosis should be addressed.", "page": 108},
+  {"q": "What are the three domains of anti-procrastination strategies?", "a": "Think (cognitive), Act (behavioural) and Be (mindfulness).", "page": 108},
+  {"q": "What is 'virtuous avoidance'?", "a": "Doing other useful-seeming tasks, like organising cabinets or helping a friend, to avoid the real task. Feeling productive makes the delay easier to rationalise.", "page": 109},
+  {"q": "A patient says, 'I don't know what to write, so I can't start the e-mail yet.' Which Think strategy fits?", "a": "Decide to start. Working out how to do it is part of the task, and a way will appear once they commit.", "page": 109},
+  {"q": "Why should we stop waiting until we feel like doing a task?", "a": "We probably won't feel like doing it later any more than now, so there is no effortless moment to wait for.", "page": 109},
+  {"q": "What is the reminder for perfectionistic standards?", "a": "Getting it finished matters more than making it flawless.", "page": 111},
+  {"q": "Why does the book discourage relying on willpower alone?", "a": "Forcing ourselves rarely works; changing what we do gives more traction against avoidance.", "page": 111},
+  {"q": "How do you calculate leaving time in the 'Being on time' box?", "a": "Count backward from the arrival time using the realistic trip length plus buffer, for example leaving by 5:15 p.m. for a 45-minute trip to arrive at 6 p.m.", "page": 110},
+  {"q": "Why can setting your watch ahead backfire?", "a": "We know the watch is fast, so we may end up ignoring it altogether.", "page": 110},
+  {"q": "Why avoid starting an activity just before you need to leave?", "a": "A 'one minute' task often takes longer than the time available and makes you late.", "page": 110},
+  {"q": "What should you do after breaking a big task into subtasks?", "a": "Make each step as small as needed to feel doable and give each its own mini-deadline.", "page": 112},
+  {"q": "Why finish a task even when the end is hard?", "a": "To use your momentum instead of overcoming inertia from a cold start later.", "page": 113},
+  {"q": "What is the antidote to perfectionism in the Act section?", "a": "Embracing imperfection, such as committing to write an imperfect opening paragraph to get started.", "page": 113},
+  {"q": "Describe the Pomodoro technique.", "a": "Created by Francesco Cirillo: very focused work in 25-minute intervals with short breaks in between. Only a timer is needed.", "page": 113},
+  {"q": "What caution comes with using rewards?", "a": "Make sure the reward does not keep you from getting back to the task, as an addictive video game might.", "page": 114},
+  {"q": "How could Alec have tracked his progress?", "a": "By outlining his paper and crossing off each section as he finished it.", "page": 114},
+  {"q": "Why does coming into the present help with procrastination?", "a": "Procrastination is often based on future-focused fear of not doing well; present focus lets go of performance worries.", "page": 115},
+  {"q": "What does 'notice how you work best' warn against?", "a": "Acting on what you wish worked rather than what actually works, like working from home when you are never productive there.", "page": 115},
+  {"q": "List Ari Tuckman's four tips for internet-based procrastination.", "a": "Accept you'll always want one more thing, do work before entertainment, set a timer to interrupt absorption, and don't start going online without time.", "page": 116},
+  {"q": "Why put to-do items in your calendar rather than working from the list?", "a": "We are much more likely to do something when we have given it space in our schedule.", "page": 117},
+  {"q": "What columns does the chapter's task planning template have?", "a": "Priority, Tasks and Due date, after which each task is scheduled in the calendar.", "page": 118},
+  {"q": "Why combine strategies from several domains?", "a": "Each strategy alone may have a small effect (rewards alone give only a small advantage); combining them increases the odds of success.", "page": 119},
+  {"q": "What caution comes with choosing strategies for the weekly plan?", "a": "Choosing too many makes the plan unmanageable and works against you; pick one or two per domain.", "page": 119}
+ ],
+ "quiz": [
+  {"q": "A student watches videos instead of studying and feels relieved each time. According to the chapter, what keeps this pattern going?", "options": ["Positive reinforcement", "Negative reinforcement", "Selective attention", "Virtuous avoidance"], "answer": 1, "why": "The relief from avoiding an unpleasant task is a removal of something aversive, which the brain treats as a reward. That is negative reinforcement.", "page": 107},
+  {"q": "Which is NOT one of the four drivers of procrastination named in the chapter?", "options": ["Fear of not doing a good job", "Permission-giving thoughts", "Fear that it will be unpleasant", "Lack of intelligence"], "answer": 3, "why": "The four drivers are fear of unpleasantness, fear of doing poorly, permission-giving thoughts and negative reinforcement.", "page": 106},
+  {"q": "A resident spends the afternoon reorganising the ward supply cabinet instead of writing an overdue report, telling herself at least she is being useful. This is best called:", "options": ["Virtuous avoidance", "Behavioural activation", "Positive reinforcement", "Rumination"], "answer": 0, "why": "Doing productive-seeming tasks to avoid the target task is virtuous avoidance, which makes procrastination easier to justify.", "page": 109},
+  {"q": "According to the sidebar, Adam Grant argues that delay may help because:", "options": ["Deadlines are always harmful", "First ideas tend to be conventional, and more time allows more original ones", "Procrastination lowers stress", "It improves sleep"], "answer": 1, "why": "Grant links procrastination with creativity because initial ideas are usually traditional; extra time can produce more innovative ones.", "page": 107},
+  {"q": "A patient with long-standing trouble focusing and meeting deadlines asks for procrastination tips. What does the chapter advise in addition to the strategies?", "options": ["Use only cognitive strategies", "Avoid all reminders", "Address any underlying condition such as ADHD", "Wait until motivation returns"], "answer": 2, "why": "Depression, ADHD and anxiety disorders can drive procrastination, so an underlying diagnosis should be addressed.", "page": 108},
+  {"q": "You must arrive at 6 p.m. and the trip, including buffer, takes 45 minutes. When should you leave at the latest?", "options": ["5:45 p.m.", "5:30 p.m.", "5:00 p.m.", "5:15 p.m."], "answer": 3, "why": "Counting backward 45 minutes from 6 p.m. gives 5:15 p.m.", "page": 110},
+  {"q": "Which punctuality approach does the 'Being on time' box warn may backfire?", "options": ["Setting your watch ahead", "Setting an alarm", "Bringing a book in case you are early", "Adding a buffer for traffic"], "answer": 0, "why": "Because we know the watch is fast, we may disregard it altogether.", "page": 110},
+  {"q": "The Pomodoro technique uses focused work intervals of:", "options": ["10 minutes", "50 minutes", "25 minutes", "90 minutes"], "answer": 2, "why": "Cirillo's method uses 25-minute intervals with short breaks.", "page": 113},
+  {"q": "A patient says, 'I'll write it when I'm in the mood.' Which Think strategy most directly answers this?", "options": ["Decide to start", "Acknowledge you probably won't feel like doing it later, either", "Beware of virtuous avoidance", "Return to your intended focus"], "answer": 1, "why": "This strategy reminds us there is no future moment when the task will feel effortless.", "page": 109},
+  {"q": "Which of these belongs to the Be (mindfulness) domain?", "options": ["Use a calendar", "Give yourself small rewards", "Track your progress", "Accept discomfort"], "answer": 3, "why": "The Be strategies are accept discomfort, come into the present, return to your intended focus, and notice how you work best.", "page": 115},
+  {"q": "A nurse cannot start a spreadsheet report because she does not know how to build a pivot table. The best Act strategy is:", "options": ["Figure out how to do things by adding learning as a subtask", "Work next to others", "Set her watch ahead", "Finish the task even if it's hard"], "answer": 0, "why": "When lack of knowledge feeds procrastination, add the needed learning, such as an online tutorial, as a subtask.", "page": 114},
+  {"q": "What caution does the book give about rewards?", "options": ["Rewards never work", "Only money works as a reward", "Rewards should not keep you from getting back to the task", "Rewards must be large"], "answer": 2, "why": "A reward like an addictive video game could stop you returning to work.", "page": 114},
+  {"q": "Which is one of Ari Tuckman's to-do list guidelines?", "options": ["Keep several lists for different areas", "Work directly from the list", "Never delete tasks", "Put items in your calendar for specific times"], "answer": 3, "why": "Tuckman advises scheduling items in the calendar rather than working directly from the list; he also advises a single list and removing items you'll never do.", "page": 117},
+  {"q": "A man says, 'I always mean to stop after one video, but the hours disappear.' Which tip from the internet sidebar fits best?", "options": ["Set a timer to interrupt absorption", "Work from home", "Count backward from arrival time", "Commit to an imperfect paragraph"], "answer": 0, "why": "A timer reminds him to get back to work and lets him enjoy downtime knowing it is limited.", "page": 116},
+  {"q": "Why does the chapter recommend combining strategies from Think, Act and Be?", "options": ["Each domain only works for one diagnosis", "Each strategy alone may have only a small effect", "Willpower is the main ingredient", "Mindfulness cannot be used alone"], "answer": 1, "why": "Research shows single strategies, such as rewards, give only a small advantage; combining them raises success.", "page": 119},
+  {"q": "A perfectionistic resident cannot begin her thesis introduction. Which Act strategy fits best?", "options": ["Use external reminders", "Remind yourself why you don't want to procrastinate", "Commit to starting the task imperfectly", "Come into the present"], "answer": 2, "why": "Deliberately writing an imperfect opening is the antidote to perfectionism and gives momentum.", "page": 113}
+ ],
+ "tagalog": {
+  "title": "Manatili sa Gawain: Labanan ang Pagpapaliban",
+  "points": [
+   "Ang pagpapaliban (procrastination) ay ang pag-antala sa mga bagay na alam nating kailangang gawin. Nauugnay ito sa mas mababang marka sa pag-aaral at mas madalas na pagkakasakit.",
+   "Apat ang nagtutulak dito: takot na hindi kaaya-aya ang gawain, takot na hindi maganda ang kalalabasan, mga kaisipang nagbibigay ng permiso, at ang ginhawang nararamdaman tuwing umiiwas.",
+   "Ang ginhawa kapag ipinagpaliban natin ang gawain ay parang gantimpala sa utak, kaya inuulit-ulit natin. Ito ang tinatawag na negative reinforcement.",
+   "Kung may depression, ADHD, o anxiety disorder, kailangan ding gamutin ang mga ito dahil puwede silang magpalala ng pagpapaliban.",
+   "Sa Think: pansinin ang mga katwirang binabaluktot ang totoo, alalahanin ang kapalit ng pagpapaliban, mag-ingat sa 'virtuous avoidance', magpasyang magsimula, tanggaping hindi rin kayo gaganahan mamaya, at hindi kailangang perpekto.",
+   "Sa Act: gumamit ng paalala, calendar, at lugar na walang istorbo; hatiin ang malaking gawain; magsimula kahit maikli; magtrabaho kasama ng iba; gamitin ang Pomodoro na 25 minuto; at bigyan ng maliit na reward ang sarili.",
+   "Sa Be: tanggapin ang hindi komportableng pakiramdam, bumalik sa kasalukuyan, ibalik ang atensyon kapag lumilihis, at alamin nang tapat kung paano kayo talagang nakakapagtrabaho nang maayos.",
+   "Para hindi ma-late: alamin ang tunay na tagal ng biyahe, dagdagan ng palugit, at bilangin pabalik kung kailan dapat umalis.",
+   "Isang to-do list lang, may priority, may due date, at nakalagay sa calendar ang bawat gawain.",
+   "Mas epektibo kapag pinagsama ang isa o dalawang paraan mula sa Think, Act, at Be, at sinubukan nang paulit-ulit."
+  ],
+  "phrases": [
+   {"en": "Which task have you been putting off the longest?", "tl": "Ano po ang gawaing pinakamatagal na ninyong ipinagpapaliban?"},
+   {"en": "When you avoid it, you feel relief, and that relief keeps the habit going.", "tl": "Kapag iniiwasan ninyo ito, gumiginhawa kayo, at iyon mismong ginhawa ang nagpapatuloy sa ugali."},
+   {"en": "Is that thought really true, or is it giving you permission to delay?", "tl": "Totoo po ba talaga ang iniisip ninyong iyan, o binibigyan lang kayo nito ng permiso na ipagpaliban?"},
+   {"en": "Let's break this task into small steps, each with its own deadline.", "tl": "Hatiin po natin ang gawaing ito sa maliliit na hakbang, at bigyan ng sariling deadline ang bawat isa."},
+   {"en": "Can you commit to just five minutes today?", "tl": "Kaya po ba ninyong mangako ng limang minuto lang ngayong araw?"},
+   {"en": "Finished is better than perfect. Let's aim for finished.", "tl": "Hindi po kailangang perpekto. Ang mahalaga, matapos."},
+   {"en": "Try putting your phone in another room while you work.", "tl": "Subukan po ninyong ilagay ang cellphone sa ibang kuwarto habang nagtatrabaho kayo."},
+   {"en": "Let's put this in your calendar at a specific time.", "tl": "Ilagay po natin ito sa calendar ninyo sa isang tiyak na oras."},
+   {"en": "It's okay to feel uncomfortable while you start. Let the feeling be there.", "tl": "Okay lang pong hindi komportable habang nagsisimula. Hayaan lang ninyo ang pakiramdam."},
+   {"en": "When you notice your mind drifting, gently bring it back to the task.", "tl": "Kapag napansin ninyong lumilipad ang isip, dahan-dahan lang itong ibalik sa gawain."},
+   {"en": "Pick one or two strategies from each group, not too many.", "tl": "Pumili po ng isa o dalawang paraan sa bawat grupo, huwag masyadong marami."},
+   {"en": "Congratulate yourself every time you meet a deadline.", "tl": "Batiin po ninyo ang sarili tuwing natatapos ninyo ang isang bagay sa tamang oras."}
+  ]
+ },
+ "extras": {
+  "drivers": [
+   {"name": "Fear that it will be unpleasant", "explain": "Picturing the most tedious or difficult parts of a task lowers the incentive to begin."},
+   {"name": "Fear of not doing a good job", "explain": "Uncertainty about the outcome breeds fear of doing badly and disappointing ourselves or others, which blocks starting."},
+   {"name": "Permission-giving thoughts", "explain": "Telling ourselves we deserve a break or will work better later justifies delay; occasionally true, but often a cover for avoidance."},
+   {"name": "Negative reinforcement", "explain": "Putting off a dreaded task brings relief, which the brain treats as a reward, making future delay more likely."}
+  ],
+  "plannerFields": ["Priority", "Tasks", "Due date"],
+  "permissionThoughts": [
+   {"thought": "I'll just check my messages for a minute first.", "reply": "Checking messages usually turns into twenty minutes. I can check them after my first work block."},
+   {"thought": "I work better under pressure, so I'll start tomorrow night.", "reply": "Last-minute work stresses me and the quality drops. Starting today gives me room to do it properly."},
+   {"thought": "I've had a long day; I deserve to rest before I start.", "reply": "I can rest, but I'll feel more relaxed after doing even 25 minutes first, then the break will be guilt-free."},
+   {"thought": "I'm not in the right mood to write yet.", "reply": "I probably won't be in a better mood later. Starting is what usually brings the mood."},
+   {"thought": "I should clean my desk before I can really focus.", "reply": "Tidying is a way of avoiding the real task. The desk is fine as it is for now."},
+   {"thought": "There's plenty of time before the deadline.", "reply": "That is what I told myself last time. If I start a small piece now, I protect myself from a last-minute rush."},
+   {"thought": "One more episode won't make a difference.", "reply": "Shows are made to keep me watching. If I don't stop now, one episode becomes three."},
+   {"thought": "I'll do it once I've figured out exactly how.", "reply": "Working out how is part of the task. I'll figure it out as I go once I begin."}
+  ]
+ }
+}

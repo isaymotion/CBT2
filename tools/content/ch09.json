@@ -1,0 +1,1520 @@
+{
+ "n": 9,
+ "title": "Keep Calm: Manage Excessive Anger",
+ "short": "Anger",
+ "pages": "142-157",
+ "strapline": "What anger is, when it becomes a problem, and Think, Act, Be strategies for keeping it in check.",
+ "objectives": [
+  "After this chapter you can describe the range and common core of angry feelings, and why anger can be useful.",
+  "After this chapter you can draw the chapter's model of anger, from triggering situation to expression, and separate experience from expression.",
+  "After this chapter you can explain how selective attention, biased thinking and rumination raise anger levels.",
+  "After this chapter you can teach the Think (cognitive), Act (behavioural) and Be (mindfulness) anger strategies, including planning in advance.",
+  "After this chapter you can guide a patient through the meditation for managing anger.",
+  "After this chapter you can recognise conditions (depression, PTSD, GAD, OCD) that may underlie excessive anger."
+ ],
+ "sections": [
+  {
+   "id": "opening-alan",
+   "title": "Opening case: Alan on hold",
+   "pages": "142-143",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Anger is a powerful emotion that can work for good or ill. The chapter looks at problem anger and how to manage it well."
+    },
+    {
+     "t": "callout",
+     "kind": "example",
+     "title": "Alan",
+     "text": "Alan spends 45 minutes fighting an automated phone line to exchange a product that arrived late after he moved and his new address did not register. The representative calmly repeats a strict 14-day policy and says updating the address was his job. He insults her, is transferred and cut off, nearly throws his phone, and later swears at a second agent. Catching sight of his red, furious face in a mirror, he thinks he looks like a maniac."
+    },
+    {
+     "t": "p",
+     "text": "We all meet irritating people and situations: customer service staff, customers, friends, spouses, parents, children, bosses and strangers. Channelled well, anger can be a force for good. Excessive anger harms both **health** and **relationships**."
+    }
+   ]
+  },
+  {
+   "id": "understanding-anger",
+   "title": "Understanding anger and the anger model",
+   "pages": "143-145",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Many words describe anger. Annoyance and irritation are milder; rage and fury are more intense. The quality varies too: **frustrated** when our aims are blocked, **exasperated** when anger mixes with disbelief, **outraged** when we see a gross violation of what is right. Other words carry their own shades: resentful, bitter, indignant, livid, apoplectic, incensed, vexed, cross, seething and irate."
+    },
+    {
+     "t": "callout",
+     "kind": "key",
+     "title": "The common core",
+     "text": "All forms of anger share a sense of **having been wronged**. When someone or something produces a worse outcome than we expected, we are prone to anger. The thoughts we have when things go badly largely set how angry we become."
+    },
+    {
+     "t": "p",
+     "text": "Alan thought the call was a total waste of his time. Just under awareness was a further interpretation: these people do not care that they are wasting his time. That belief pushed him into rage. He also had thoughts about expressing anger, feeling he needed to punish the agent so they would know he was not a pushover. Meanwhile his body was reacting: blood pressure and heart rate rose, attention narrowed on the target, and breathing quickened as his **sympathetic nervous system** fully activated, more fight than flight."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Stage in the model",
+      "What it means"
+     ],
+     "rows": [
+      [
+       "Triggering situation",
+       "Some violation of our expectation of how we should be treated."
+      ],
+      [
+       "Thoughts",
+       "Interpretations of the situation, driven by our core beliefs (chapter 5)."
+      ],
+      [
+       "Feelings",
+       "The emotional reaction that follows from the thoughts."
+      ],
+      [
+       "Physical sensations",
+       "Bodily arousal such as faster heart rate and breathing."
+      ],
+      [
+       "Expression of anger",
+       "What we do with the anger, from letting it go to a measured response to an attack."
+      ]
+     ]
+    },
+    {
+     "t": "callout",
+     "kind": "key",
+     "title": "Experience versus expression",
+     "text": "Thoughts, feelings and physical sensations together form the **experience of anger**. The **expression of anger** is separate. Experience shapes expression, but we have some choice in whether and how we act. Breaking anger into parts shows places to intervene."
+    },
+    {
+     "t": "p",
+     "text": "Example: when someone cuts us off in traffic we might let it go, respond in a measured way while keeping our wits, or give full vent with harsh words or even physical action. At the extreme, uncontrolled anger can end in abuse or even homicide."
+    },
+    {
+     "t": "p",
+     "text": "Thoughts strongly shape expression. Beliefs such as 'if people treat me badly, I must punish them' produce **permission-giving thoughts** like 'they deserve it' or 'I should teach them a lesson', which make acting on anger more likely."
+    }
+   ]
+  },
+  {
+   "id": "utility-of-anger",
+   "title": "The utility of anger, and when it becomes a problem",
+   "pages": "145-146",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Like other emotions, anger exists for good reason. It is a highly energised state that can push us to stand up for ourselves and for what is right. The author was angered when cars repeatedly ran red lights at a crossing families used to reach a playground, and that anger moved him to ask the local commissioner for more safety measures. Anger can be very motivating."
+    },
+    {
+     "t": "list",
+     "items": [
+      "Anger signals clearly to others that they have crossed our boundaries, and people tend to pay attention, so it can aid clear communication.",
+      "Under-expressing anger can be as much of a problem as over-expressing it.",
+      "As with anxiety, anger becomes a problem when its costs outweigh its benefits."
+     ]
+    },
+    {
+     "t": "p",
+     "text": "Signs of problem anger: feeling angry all the time, even for no clear reason; quickly making faulty interpretations, such as assuming criticism that is not there; difficulty calming down after an episode; or expressing anger in unhealthy ways."
+    },
+    {
+     "t": "callout",
+     "kind": "caution",
+     "title": "Conditions that can drive anger",
+     "text": "**Depression**: irritability is a very common symptom. **PTSD**: irritability or even aggression can be part of hyperarousal. **GAD**: pervasive worry often leads to irritability. **OCD**: people may get angry when others seem to trigger obsessions or block compulsions. Treat the underlying condition; as it improves, anger and irritability should lessen."
+    }
+   ]
+  },
+  {
+   "id": "contributors",
+   "title": "What contributes to excessive anger?",
+   "pages": "147",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "People differ in how often and how intensely they feel and express anger. Three mental processes are linked to high anger:"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Process",
+      "How it raises anger"
+     ],
+     "rows": [
+      [
+       "Selective attention",
+       "Anger-prone people notice anger triggers, such as other drivers' rude moves or possibly critical remarks from a partner. The more we look, the more reasons we find."
+      ],
+      [
+       "Biased thinking",
+       "Core beliefs drive thoughts in triggering situations (chapter 5). The more we read others' actions as hostile or inconsiderate, the angrier we get."
+      ],
+      [
+       "Rumination",
+       "Turning upsetting events over and over: replaying interactions, wondering how people could be so unfair, even scripting arguments that may never happen. Dwelling on anger memories and moods makes anger worse."
+      ]
+     ]
+    },
+    {
+     "t": "callout",
+     "kind": "key",
+     "title": "Rumination keeps anger going",
+     "text": "Rumination keeps anger alive with no new trigger. We can get stuck replaying a hurt or rehearsing imagined fights. The chapter returns to it twice: noticing when we feed anger-related thoughts (Think) and focusing on the present to disengage from rumination (Be)."
+    }
+   ]
+  },
+  {
+   "id": "think-strategies",
+   "title": "Strategies overview and Think: cognitive strategies",
+   "pages": "148-152",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Anger usually flares quickly and pushes us to lash out, which is why we call some people short-fused. What we need is a way to slow down, cool off and leave room to pick our response. Every strategy here helps you stay in charge instead of letting the emotion take over. They fall into Think (cognitive), Act (behavioural) and Be (mindfulness)."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Think strategy",
+      "Core idea"
+     ],
+     "rows": [
+      [
+       "1. Know your triggers",
+       "Most of us have people or situations that reliably test our patience, such as driving, time pressure, or certain disagreements with a loved one. Many strategies need advance knowledge, so write your triggers down."
+      ],
+      [
+       "2. Remember the costs of excessive anger",
+       "In the moment it is easy to ignore the fallout. Ask what anger has cost your peace of mind, close relationships and work life."
+      ],
+      [
+       "3. Examine your thoughts",
+       "Use chapter 4 tools to identify anger-related thoughts and look for thinking errors. Are there other explanations that fit better and irritate less?"
+      ],
+      [
+       "4. Question your 'shoulds'",
+       "'Should' thoughts (it shouldn't be this hard; they should treat me better) usually reflect a thinking error: we prefer an outcome, but no real rule is broken. Checking the sense of violation cuts needless anger."
+      ],
+      [
+       "5. Talk yourself down",
+       "Speak to yourself as you would to an upset friend. Prepare short calming phrases to use when you start winding up."
+      ],
+      [
+       "6. Notice when you're feeding anger-related thoughts",
+       "We can fuel anger with no ongoing trigger by going over upsets, even arguing with imagined people. Mindfulness (chapter 6) helps redirect this rumination."
+      ],
+      [
+       "7. Remember your larger goal",
+       "Anger narrows focus onto its target and crowds out bigger goals, like the relationship we want with our children. Write down how anger has blocked your goals and recall what matters when anger rises."
+      ],
+      [
+       "8. Question your explanations of others' behaviour",
+       "We blame our own mistakes on outside causes but others' on their character. Look for a kinder, more accurate explanation."
+      ],
+      [
+       "9. Question your 'have to' assumptions",
+       "Anger produces imperatives (I have to teach that driver a lesson; you have to admit I'm right). With few exceptions these are overstated preferences, and life goes on if they are not met. Mindful acceptance fits well here."
+      ],
+      [
+       "10. Question the utility of angry responses",
+       "Anger justifies itself. Drivers who retaliate say it will teach others a lesson, but have you ever become a better driver because someone raged at you? Be wary of thoughts that make lashing out sound like a plan."
+      ]
+     ]
+    },
+    {
+     "t": "callout",
+     "kind": "example",
+     "title": "Rick",
+     "text": "Rick finds the basement lights left on again, swears, and thinks his kids never remember to switch them off. Then he realises it has happened only twice this week. He still wants them to be more consistent, but checking his thinking lowers his annoyance."
+    },
+    {
+     "t": "callout",
+     "kind": "caution",
+     "title": "In the heat of the moment",
+     "text": "Reasoning may be unrealistic when anger is overpowering. Then simply notice the thoughts running through your head and come back to evaluate them once you are calmer."
+    },
+    {
+     "t": "callout",
+     "kind": "example",
+     "title": "The author's headlights",
+     "text": "The author used to be irritated by drivers who drove at night with lights off and did not respond to his flashing high beams, assuming they were foolish. Then he drove all the way to a destination without his own lights on. Seeing that anyone can make this mistake, he stopped getting annoyed. Similarly, the driver who cut you off may be on the phone with a doctor about a sick child."
+    },
+    {
+     "t": "callout",
+     "kind": "box",
+     "title": "Box: Planning in advance to manage anger",
+     "text": "Angry episodes have specific antecedents. Looking back, we can usually trace the chain of events, a bit like kindling that needed only one spark. With practice we can spot warning signs ahead of time and use what works for us: a helpful mind-set, a few calming breaths to lower arousal, enough time to reduce pressure, and the chapter's other techniques. We cannot always avoid anger, but we can prevent perfect setups by planning ahead."
+    }
+   ]
+  },
+  {
+   "id": "act-strategies",
+   "title": "Act: behavioural strategies",
+   "pages": "152-153",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "How we experience and express anger also depends on the behaviours we practise."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Act strategy",
+      "Core idea"
+     ],
+     "rows": [
+      [
+       "1. Get enough sleep",
+       "Research by the author's University of Pennsylvania colleagues shows sleep loss lowers tolerance of minor frustrations. Poor sleep can also lower inhibitions, raising the risk of aggression and even violence (see chapter 10)."
+      ],
+      [
+       "2. Notice other states of physical discomfort",
+       "Hunger, pain or other discomfort makes anger harder to control. The author often got cranky cooking dinner without realising he was overheating; removing a sweater helped. Caring for physical well-being reduces problem anger."
+      ],
+      [
+       "3. Provide yourself with adequate time",
+       "Running late makes us stressed and impatient, which sets us up for an outburst. Allow enough time to prevent needless stress."
+      ],
+      [
+       "4. Postpone arguments when necessary",
+       "Most disagreements need not be settled immediately. If conflict escalates or you near boiling point, pause until calm. Ask whether you have ever regretted handling something calmly instead of in anger."
+      ],
+      [
+       "5. Assert your needs",
+       "Many people swing between passivity and aggression. Swallowed anger builds pressure that bursts out all at once. Address violations of your needs as they happen instead of storing them up. The book's Resources section has more on assertiveness."
+      ]
+     ]
+    },
+    {
+     "t": "callout",
+     "kind": "example",
+     "title": "Martin",
+     "text": "For the fourth night in a week, Martin cannot sleep because of his neighbour's loud music. Finally fed up, he marches over in robe and slippers, pounds on the door and screams at the neighbour. His stored-up frustration exploded instead of being raised calmly earlier."
+    }
+   ]
+  },
+  {
+   "id": "be-strategies",
+   "title": "Be: mindfulness strategies",
+   "pages": "153-155",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Mindfulness tools are especially useful when feelings are intense and clear thinking is difficult. Anger pushes us to act on impulse. **Dr. Aaron T. Beck** suggested reframing anger as a signal **not** to act, since we will probably regret actions taken in anger even if our heated thoughts say otherwise. Often the best thing to do when angry is nothing. Some relaxation techniques are included; strictly they are not mindfulness practices but overlap with it."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Be strategy",
+      "Core idea"
+     ],
+     "rows": [
+      [
+       "1. Focus on the present to disengage from anger rumination",
+       "Use whatever you are doing as an anchor for attention. If cooking, tune into the feel of chopping, the sizzle and the smell of garlic and onion (chapter 6, mindfulness in daily activities)."
+      ],
+      [
+       "2. Practise acceptance",
+       "Much anger comes from believing things should be different. Mindful awareness lets go of these judgements and opens to what is happening. Especially helpful for releasing resentful rumination."
+      ],
+      [
+       "3. Recognise your anger",
+       "Become aware of anger-related thoughts, feelings and behaviours, such as noticing tension and readiness to fight when raising a hard topic with a spouse. Awareness gives a chance to manage anger before acting in ways we regret."
+      ],
+      [
+       "4. Learn your patterns",
+       "Notice the times or situations in which you tend toward anger."
+      ],
+      [
+       "5. Identify your primary emotions",
+       "Anger often covers other feelings: hurt or rejection (anger may feel more comfortable), or fear, as when a near-crash turns instantly to rage. Deal with the source feeling instead of getting lost in the anger layered on top."
+      ],
+      [
+       "6. Relax",
+       "Anger is tension; physical relaxation defuses it. A reminder to relax with a calming breath helps. Practise deep relaxation when not angry so you can release tension on command (progressive muscle relaxation, pages 170-171)."
+      ],
+      [
+       "7. Breathe with your anger",
+       "We need not react; we can tolerate anger and let it swell, peak and fade like a wave. Mindful breathing engages the **parasympathetic nervous system**, quieting fight-or-flight."
+      ],
+      [
+       "8. Observe the anger",
+       "Step back into the role of observer instead of identifying 100 percent with being angry. Seeing reactions as passing through us shows we do not have to act on them."
+      ]
+     ]
+    },
+    {
+     "t": "callout",
+     "kind": "example",
+     "title": "Gene",
+     "text": "Gene noticed he often became irritable and impatient on most nights after dinner, snapping at his family. Stepping out of autopilot let him use emotion-management strategies at these vulnerable times."
+    }
+   ]
+  },
+  {
+   "id": "anger-meditation",
+   "title": "Box: Meditation for managing anger",
+   "pages": "156",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "This boxed practice uses the body and breath to work with unresolved anger."
+    },
+    {
+     "t": "steps",
+     "items": [
+      "Start with a few moments of basic breath meditation (page 95). Feel the body and any sensations from toes to head.",
+      "Picture as vividly as you can the circumstances that made you angry, and open to the emotions they stir.",
+      "Notice where anger shows in the body, such as a tight jaw or a knot in the stomach. Breathe with these sensations, bring compassion, and make room for the emotion. Do not resist the feelings or criticise yourself for them.",
+      "Practise witnessing your experience, observing emotions without getting fully tangled in them. If being the observer is hard, that is fine. If you feel overwhelmed at any point, gently shift attention to the breath until anger's grip loosens.",
+      "Keep breathing with the sensations as long as you like, noticing how emotions change. When intensity eases, return to the breath before opening your eyes, and notice how you feel."
+     ]
+    },
+    {
+     "t": "callout",
+     "kind": "key",
+     "title": "Why it helps",
+     "text": "The meditation trains a pause between feeling angry and reacting, which gives more choice in handling strong emotions."
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "title": "Chapter summary and homework",
+   "pages": "157",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Uncontrolled anger can lead to conflict, aggression and even violence. The chapter covered what leads to excessive anger and how to manage it. The aim is not to banish anger but to keep it in check."
+    },
+    {
+     "t": "steps",
+     "items": [
+      "Complete an anger diagram for a specific situation that made you angry.",
+      "Use a thought record to capture and examine anger-related thoughts in a situation that arises.",
+      "Start noting situations in which you would like to practise managing anger.",
+      "Choose one or two techniques from each of Think, Act and Be to begin practising.",
+      "Note the results of each technique you try, and bring in others when you need them.",
+      "Review your list of strategies often to remember what works best for you."
+     ]
+    }
+   ]
+  }
+ ],
+ "highYield": [
+  {
+   "text": "Excessive anger harms both health and relationships, but channelled well anger can be a force for good.",
+   "page": 143
+  },
+  {
+   "text": "Every form of anger shares a sense of having been wronged: an outcome worse than we expected.",
+   "page": 144
+  },
+  {
+   "text": "Model: triggering situation, thoughts (driven by core beliefs), feelings, physical sensations, then expression of anger.",
+   "page": 144
+  },
+  {
+   "text": "Thoughts, feelings and sensations make up the experience of anger; expression is separate, and we have some choice over it.",
+   "page": 145
+  },
+  {
+   "text": "Beliefs such as 'people who wrong me must be punished' create permission-giving thoughts that make acting on anger more likely.",
+   "page": 145
+  },
+  {
+   "text": "Anger is energising, signals boundary violations, and aids communication; under-expressing it can be as much a problem as over-expressing.",
+   "page": 146
+  },
+  {
+   "text": "Depression, PTSD, GAD and OCD can all drive irritability or anger; treat the underlying condition.",
+   "page": 146
+  },
+  {
+   "text": "Selective attention, biased thinking and rumination are linked to high anger.",
+   "page": 147
+  },
+  {
+   "text": "'Should' thoughts usually reflect a preference, not a real rule being broken.",
+   "page": 150
+  },
+  {
+   "text": "We blame our own mistakes on circumstances but others' on their character; look for a kinder, more accurate explanation.",
+   "page": 151
+  },
+  {
+   "text": "When anger overwhelms reason, just note the thoughts and evaluate them later when calm.",
+   "page": 149
+  },
+  {
+   "text": "Sleep loss lowers frustration tolerance and inhibitions, raising aggression risk; hunger, pain, heat and time pressure also raise anger.",
+   "page": 152
+  },
+  {
+   "text": "Swallowed anger builds pressure; assert needs as they arise instead of storing them up.",
+   "page": 153
+  },
+  {
+   "text": "Beck: treat anger as a signal not to act; often the best response to anger is to do nothing.",
+   "page": 153
+  },
+  {
+   "text": "Anger often masks primary emotions such as hurt, rejection or fear.",
+   "page": 155
+  },
+  {
+   "text": "Mindful breathing engages the parasympathetic nervous system and lets anger swell and fade like a wave.",
+   "page": 155
+  }
+ ],
+ "cases": [
+  {
+   "name": "Alan",
+   "page": 142,
+   "summary": "After 45 minutes with an automated phone system, Alan is refused an exchange under a 14-day policy despite his late delivery and moving house. He insults one agent, is cut off, and swears at another. He thinks the company does not care about wasting his time and wants to punish them.",
+   "lesson": "Shows the full anger model: a trigger, hostile interpretations, an urge to punish (permission-giving thoughts), sympathetic arousal, and an unhealthy expression."
+  },
+  {
+   "name": "Rick",
+   "page": 149,
+   "summary": "Rick finds the basement lights on and thinks his kids never turn them off. He then notes it has happened only twice that week, and his annoyance eases though he still wants them to be more consistent.",
+   "lesson": "Examining the thought lowers anger without giving up a reasonable wish."
+  },
+  {
+   "name": "Martin",
+   "page": 153,
+   "summary": "Martin loses sleep for the fourth night in a week to his neighbour's loud music. Fed up, he storms over and screams at the neighbour.",
+   "lesson": "Swallowing anger lets pressure build until it bursts out; dealing with a violated need as it happens works better."
+  },
+  {
+   "name": "Gene",
+   "page": 154,
+   "summary": "Gene notices that most nights after dinner he becomes irritable and short with his family. Leaving autopilot, he uses anger strategies at these vulnerable times.",
+   "lesson": "Mindful awareness of one's patterns allows planned coping at high-risk times."
+  }
+ ],
+ "techniques": [
+  {
+   "id": "c9-know-triggers",
+   "name": "Know your triggers",
+   "strand": "think",
+   "problems": [
+    "anger"
+   ],
+   "what": "Most people have situations or people that reliably test their patience. Knowing them in advance is needed for many other anger strategies.",
+   "how": [
+    "Think back over recent angry episodes.",
+    "List common triggers, such as driving, time pressure or specific disagreements with loved ones.",
+    "Keep the list and add to it as you notice new ones."
+   ],
+   "page": 148,
+   "patient_en": "Most of us have certain situations that set us off, like traffic, being in a rush, or a touchy topic at home. If you know them ahead of time, you can prepare. Let's write yours down.",
+   "patient_tl": "Karamihan sa atin ay may mga sitwasyong madaling nagpapainit ng ulo, tulad ng traffic, pagmamadali, o isang sensitibong usapan sa bahay. Kapag alam na ninyo ito, makakapaghanda kayo. Isulat po natin ang sa inyo."
+  },
+  {
+   "id": "c9-remember-costs",
+   "name": "Remember the costs of excessive anger",
+   "strand": "think",
+   "problems": [
+    "anger"
+   ],
+   "what": "In the moment, the fallout of anger is easy to ignore. Recalling its costs builds motivation to manage it.",
+   "how": [
+    "Ask what anger has cost your peace of mind.",
+    "Ask how it has affected your closest relationships.",
+    "Ask how it has affected your work.",
+    "Keep these answers handy as motivation."
+   ],
+   "page": 148,
+   "patient_en": "When we are angry, we forget what anger has cost us. Think about how it has affected your peace of mind, your family, and your work. Remembering this gives you a reason to work on it.",
+   "patient_tl": "Kapag galit tayo, nakakalimutan natin ang naging kapalit ng galit. Isipin po ninyo kung paano ito nakaapekto sa kapayapaan ng isip ninyo, sa pamilya, at sa trabaho. Ang pag-alala rito ay nagbibigay ng dahilan para pagtrabahuhan ito."
+  },
+  {
+   "id": "c9-examine-thoughts",
+   "name": "Examine your thoughts",
+   "strand": "think",
+   "problems": [
+    "anger"
+   ],
+   "what": "Using chapter 4 methods, identify anger-related thoughts, look for thinking errors, and seek more sensible, less irritating explanations. If too angry to reason, note the thoughts and examine them later.",
+   "how": [
+    "Write down the thought behind the anger.",
+    "Look for thinking errors that may be fuelling the anger.",
+    "Ask what other explanation might make more sense.",
+    "If you are too heated, just note the thought and return to it when calm."
+   ],
+   "page": 148,
+   "patient_en": "What we tell ourselves about a situation decides how angry we get. Write down the thought, then check if it is fully true or if there is another way to see it. If you are too upset to think clearly, just note it and look at it later.",
+   "patient_tl": "Ang sinasabi natin sa sarili tungkol sa isang pangyayari ang nagdedesisyon kung gaano tayo kagagalit. Isulat po ang iniisip, tapos tingnan kung buong totoo ba o may ibang paraan ng pagtingin. Kung sobrang init pa ng ulo, itala lang muna at balikan mamaya."
+  },
+  {
+   "id": "c9-question-shoulds",
+   "name": "Question your 'shoulds'",
+   "strand": "think",
+   "problems": [
+    "anger"
+   ],
+   "what": "'Should' thoughts usually turn a preference into a rule that is not really being broken. Checking the sense of violation reduces needless anger.",
+   "how": [
+    "Notice 'should' or 'shouldn't' in your angry thoughts.",
+    "Ask whether a real rule is being broken or just your preference.",
+    "Rephrase as a preference, such as 'I would like...'."
+   ],
+   "page": 150,
+   "patient_en": "Anger often hides behind the word 'should', like 'they should treat me better'. Usually this is something we prefer, not a real rule. Saying 'I would prefer' instead can take some of the heat out.",
+   "patient_tl": "Madalas nagtatago ang galit sa salitang 'dapat', tulad ng 'dapat mas maayos ang trato nila sa akin'. Kadalasan po, ito ay gusto lang natin, hindi tunay na patakaran. Kapag sinabi ninyong 'mas gusto ko sana', nababawasan ang init."
+  },
+  {
+   "id": "c9-talk-down",
+   "name": "Talk yourself down",
+   "strand": "think",
+   "problems": [
+    "anger"
+   ],
+   "what": "Speak to yourself the way you would to an upset friend, using prepared calming phrases when you start to wind up.",
+   "how": [
+    "Prepare a few short calming phrases in advance.",
+    "Notice early signs that you are winding up.",
+    "Say the phrase to yourself as a friend would."
+   ],
+   "page": 150,
+   "patient_en": "Talk to yourself the way you would calm down a friend who is upset. Have a few short phrases ready, like 'Easy lang' or 'Slow breath, slow down'. Use them as soon as you feel yourself getting worked up.",
+   "patient_tl": "Kausapin po ninyo ang sarili gaya ng pagpapakalma ninyo sa kaibigang naiinis. Maghanda ng ilang maikling salita, tulad ng 'Easy lang' o 'Hinga muna, dahan-dahan'. Gamitin agad ito kapag nararamdaman ninyong umiinit na kayo."
+  },
+  {
+   "id": "c9-notice-feeding",
+   "name": "Notice when you're feeding anger-related thoughts",
+   "strand": "think",
+   "problems": [
+    "anger"
+   ],
+   "what": "We can stoke anger without any current trigger by mentally replaying upsets or imagining arguments. Noticing this rumination is the first step; mindfulness helps redirect it.",
+   "how": [
+    "Notice when you are replaying an upsetting event or rehearsing an argument.",
+    "Label it as feeding the anger.",
+    "Redirect attention using a mindfulness practice (chapter 6)."
+   ],
+   "page": 150,
+   "patient_en": "Sometimes we keep ourselves angry by replaying what happened or imagining arguments that never happen. When you notice it, call it what it is: feeding the anger. Then gently move your attention elsewhere.",
+   "patient_tl": "Minsan, tayo mismo ang nagpapatagal ng galit sa pag-replay ng nangyari o pag-iimagine ng away na hindi naman nangyayari. Kapag napansin ninyo ito, tawagin ninyo sa tamang pangalan: pinapakain ko ang galit. Tapos dahan-dahang ilipat ang atensyon."
+  },
+  {
+   "id": "c9-larger-goal",
+   "name": "Remember your larger goal",
+   "strand": "think",
+   "problems": [
+    "anger"
+   ],
+   "what": "Anger narrows focus onto its target and pushes out bigger goals, such as the relationship we want with our children.",
+   "how": [
+    "Write down how anger has interfered with your goals.",
+    "Name what matters most in the relationship or situation.",
+    "When anger rises, remind yourself of that bigger goal."
+   ],
+   "page": 150,
+   "patient_en": "When we are angry, we only see the thing that annoyed us and forget what really matters, like our relationship with our kids. Write down your bigger goals. When anger rises, remind yourself of them.",
+   "patient_tl": "Kapag galit tayo, ang nakikita lang natin ay ang nakakainis at nakakalimutan ang talagang mahalaga, tulad ng relasyon natin sa mga anak. Isulat po ninyo ang mas malalaking goal ninyo. Kapag tumataas ang galit, alalahanin ninyo ang mga ito."
+  },
+  {
+   "id": "c9-question-explanations",
+   "name": "Question your explanations of others' behaviour",
+   "strand": "think",
+   "problems": [
+    "anger"
+   ],
+   "what": "We excuse our own mistakes by circumstances but blame others' mistakes on their character. Looking for kinder, more accurate explanations lowers anger.",
+   "how": [
+    "Notice when you blame someone's action on who they are.",
+    "Recall times you made the same mistake.",
+    "Ask what kinder, more accurate reason might explain it."
+   ],
+   "page": 151,
+   "patient_en": "When we make a mistake, we blame the situation. When others do, we blame the person. Next time, ask if there could be a kinder reason, like the driver who cut you off being worried about a sick child.",
+   "patient_tl": "Kapag tayo ang nagkamali, sinisisi natin ang sitwasyon. Kapag iba, sinisisi natin ang tao. Sa susunod, tanungin po ninyo kung may mas mabait na paliwanag, tulad ng drayber na sumingit na baka nag-aalala sa may sakit na anak."
+  },
+  {
+   "id": "c9-question-have-to",
+   "name": "Question your 'have to' assumptions",
+   "strand": "think",
+   "problems": [
+    "anger"
+   ],
+   "what": "Anger generates imperatives that push us toward actions we regret. With few exceptions they are overstated preferences, and life goes on if they are not met.",
+   "how": [
+    "Notice 'I have to' or 'you have to' thoughts.",
+    "Ask what really happens if this does not occur.",
+    "Restate it as a preference, and practise mindful acceptance."
+   ],
+   "page": 151,
+   "patient_en": "Anger tells us things like 'I have to teach him a lesson' or 'she has to admit I'm right'. Usually these are just strong wishes. If they do not happen, life still goes on.",
+   "patient_tl": "Sinasabi ng galit ang mga bagay tulad ng 'kailangan ko siyang turuan ng leksyon' o 'kailangan niyang aminin na tama ako'. Kadalasan po, matinding gusto lang ang mga ito. Kung hindi mangyari, tuloy pa rin ang buhay."
+  },
+  {
+   "id": "c9-question-utility",
+   "name": "Question the utility of angry responses",
+   "strand": "think",
+   "problems": [
+    "anger"
+   ],
+   "what": "Anger justifies itself and the actions it urges. Asking whether lashing out actually works exposes these justifications.",
+   "how": [
+    "Notice thoughts that make lashing out sound like a good plan.",
+    "Ask whether this response has ever changed anyone's behaviour, including yours.",
+    "Choose a response based on what actually helps."
+   ],
+   "page": 151,
+   "patient_en": "Anger always has a reason why lashing out is a good idea. Ask yourself: has anyone's anger at you ever made you change for the better? If not, it probably will not work on them either.",
+   "patient_tl": "Laging may dahilan ang galit kung bakit magandang ideya ang pumutok. Tanungin po ninyo ang sarili: may pagkakataon bang nagbago kayo dahil may nagalit sa inyo? Kung wala, malamang hindi rin ito uubra sa kanila."
+  },
+  {
+   "id": "c9-plan-ahead",
+   "name": "Plan in advance to manage anger (sidebar)",
+   "strand": "think",
+   "problems": [
+    "anger"
+   ],
+   "what": "Angry episodes have antecedents. Spotting warning signs ahead lets us use our best strategies and avoid perfect setups.",
+   "how": [
+    "Look back at an angry episode and trace the chain of events that led to it.",
+    "Identify warning signs that come before your anger.",
+    "Plan your strategies for those moments: a helpful mind-set, calming breaths, extra time."
+   ],
+   "page": 149,
+   "patient_en": "Anger usually does not come out of nowhere; things pile up like dry wood waiting for a spark. Look at what usually comes before your anger. Then plan ahead, like leaving early or taking a few calming breaths before a hard talk.",
+   "patient_tl": "Kadalasan, hindi basta-basta sumusulpot ang galit; nag-iipon muna ang mga bagay, parang tuyong kahoy na naghihintay ng spark. Tingnan po natin kung ano ang madalas mauna bago kayo magalit. Tapos magplano, tulad ng pag-alis nang maaga o ilang malalim na hinga bago ang mahirap na usapan."
+  },
+  {
+   "id": "c9-sleep",
+   "name": "Get enough sleep",
+   "strand": "act",
+   "problems": [
+    "anger",
+    "sleep"
+   ],
+   "what": "Sleep deprivation lowers tolerance for small frustrations and lowers inhibitions, raising the risk of aggression and violence.",
+   "how": [
+    "Notice whether irritability follows poor sleep.",
+    "Protect enough sleep time (see chapter 10).",
+    "Take extra care with triggers when you are short on sleep."
+   ],
+   "page": 152,
+   "patient_en": "When we lack sleep, small things irritate us more and we have less control. Getting enough rest is one of the simplest ways to keep anger down.",
+   "patient_tl": "Kapag kulang tayo sa tulog, mas naiinis tayo sa maliliit na bagay at mas mahina ang kontrol natin. Ang sapat na tulog po ay isa sa pinakasimpleng paraan para mapigilan ang galit."
+  },
+  {
+   "id": "c9-physical-discomfort",
+   "name": "Notice other states of physical discomfort",
+   "strand": "act",
+   "problems": [
+    "anger"
+   ],
+   "what": "Hunger, pain, heat and other discomfort make anger harder to control. Looking after physical well-being lowers problem anger.",
+   "how": [
+    "When irritable, check your body: hungry, in pain, too hot?",
+    "Fix what you can, such as eating or removing a layer of clothing.",
+    "Plan to care for these needs before known triggers."
+   ],
+   "page": 152,
+   "patient_en": "Our body affects our temper. When you feel cranky, check if you are hungry, in pain, or too hot. Sometimes eating something or taking off a jacket makes a big difference.",
+   "patient_tl": "Nakakaapekto ang katawan sa ating init ng ulo. Kapag mainit ang ulo ninyo, tingnan po kung gutom ba kayo, may masakit, o naiinitan. Minsan, malaking tulong ang pagkain o pagtanggal ng jacket."
+  },
+  {
+   "id": "c9-adequate-time",
+   "name": "Provide yourself with adequate time",
+   "strand": "act",
+   "problems": [
+    "anger",
+    "stress"
+   ],
+   "what": "Running late breeds stress and impatience, which sets us up for an outburst. Allowing enough time prevents this.",
+   "how": [
+    "Estimate how long tasks and travel really take.",
+    "Build in extra time.",
+    "Leave or start early, especially before known triggers."
+   ],
+   "page": 152,
+   "patient_en": "When we are rushing, we become impatient and easy to anger. Give yourself extra time so delays do not push you over the edge.",
+   "patient_tl": "Kapag nagmamadali tayo, nagiging mainipin at madaling magalit. Bigyan po ninyo ang sarili ng sobrang oras para hindi kayo maubusan ng pasensya kapag may abala."
+  },
+  {
+   "id": "c9-postpone-arguments",
+   "name": "Postpone arguments when necessary",
+   "strand": "act",
+   "problems": [
+    "anger"
+   ],
+   "what": "Most disagreements need not be resolved immediately. Pausing when conflict escalates prevents regrettable responses.",
+   "how": [
+    "Notice when the conflict is escalating or you are near your boiling point.",
+    "Plan to pause the discussion until you have calmed down.",
+    "Return to it once you are calmer.",
+    "Ask yourself whether you ever regretted handling something calmly."
+   ],
+   "page": 153,
+   "patient_en": "Most arguments do not have to be settled right now. If you feel yourself about to boil over, say you need a break and will talk later. We rarely regret dealing with something calmly.",
+   "patient_tl": "Karamihan ng away ay hindi kailangang tapusin ngayon din. Kung nararamdaman ninyong sasabog na kayo, sabihin po na kailangan ninyo ng pahinga at mag-uusap kayo mamaya. Bihira tayong magsisi kapag mahinahon nating hinarap ang isang bagay."
+  },
+  {
+   "id": "c9-assert-needs",
+   "name": "Assert your needs",
+   "strand": "act",
+   "problems": [
+    "anger"
+   ],
+   "what": "Swinging between passivity and aggression lets swallowed anger build until it bursts. Addressing violations of our needs as they happen works better.",
+   "how": [
+    "Notice when someone is interfering with your needs.",
+    "Address it as it happens rather than storing it up.",
+    "State what you need clearly and respectfully.",
+    "See the book's Resources section for more on assertiveness."
+   ],
+   "page": 153,
+   "patient_en": "If we keep swallowing our annoyance, it builds up until it explodes. It is better to deal with a problem as it happens, calmly, than to store it up. Say clearly what you need.",
+   "patient_tl": "Kapag lagi nating kinikimkim ang inis, naiipon ito hanggang sumabog. Mas mabuti pong harapin nang mahinahon ang problema habang nangyayari, kaysa ipunin ito. Sabihin nang malinaw kung ano ang kailangan ninyo."
+  },
+  {
+   "id": "c9-focus-present",
+   "name": "Focus on the present to disengage from anger rumination",
+   "strand": "be",
+   "problems": [
+    "anger"
+   ],
+   "what": "Rumination keeps anger alive. Anchoring attention in the present activity pulls us out of our heads.",
+   "how": [
+    "Notice you are replaying the upset.",
+    "Pick your current activity as an anchor.",
+    "Tune into its sensations: sights, sounds, smells, touch.",
+    "Return to those sensations whenever the mind drifts back."
+   ],
+   "page": 154,
+   "patient_en": "When your mind keeps replaying what made you angry, bring it back to what you are doing now. If you are cooking, notice the sound of the pan and the smell of the garlic. The present moment gives the mind a rest.",
+   "patient_tl": "Kapag paulit-ulit na binabalikan ng isip ang nakapagpagalit sa inyo, ibalik po ito sa ginagawa ninyo ngayon. Kung nagluluto kayo, pansinin ang tunog ng kawali at amoy ng bawang. Nagpapahinga ang isip sa kasalukuyan."
+  },
+  {
+   "id": "c9-acceptance",
+   "name": "Practise acceptance",
+   "strand": "be",
+   "problems": [
+    "anger"
+   ],
+   "what": "Much anger comes from believing things should be different. Mindful awareness releases these judgements and opens to what is happening.",
+   "how": [
+    "Notice the judgement that things should be different.",
+    "Acknowledge what is actually happening, without fighting it.",
+    "Use this especially when resentment keeps replaying."
+   ],
+   "page": 154,
+   "patient_en": "A lot of anger comes from wishing things were different. Acceptance means seeing things as they are, even if we do not like them. It helps let go of resentment we keep chewing on.",
+   "patient_tl": "Maraming galit ang nanggagaling sa paghahangad na sana iba ang nangyari. Ang pagtanggap ay pagtingin sa mga bagay kung ano talaga sila, kahit hindi natin gusto. Nakakatulong po ito para bitawan ang sama ng loob na paulit-ulit nating iniisip."
+  },
+  {
+   "id": "c9-recognise-anger",
+   "name": "Recognise your anger",
+   "strand": "be",
+   "problems": [
+    "anger"
+   ],
+   "what": "Mindfulness increases awareness of anger-related thoughts, feelings and behaviours, giving a chance to manage anger before regrettable actions.",
+   "how": [
+    "Check in with body and mind during tense moments.",
+    "Name what you notice, such as tension or readiness to fight.",
+    "Use that awareness to choose a strategy before acting."
+   ],
+   "page": 154,
+   "patient_en": "The earlier you notice your anger, the easier it is to handle. Pay attention to signs like tense shoulders or feeling ready to fight. Noticing gives you a chance to choose what to do.",
+   "patient_tl": "Habang mas maaga ninyong napapansin ang galit, mas madali itong hawakan. Pansinin po ang mga senyales tulad ng naninigas na balikat o pakiramdam na handang makipag-away. Ang pagpansin ay nagbibigay ng pagkakataong pumili ng gagawin."
+  },
+  {
+   "id": "c9-learn-patterns",
+   "name": "Learn your patterns",
+   "strand": "be",
+   "problems": [
+    "anger"
+   ],
+   "what": "Mindfulness raises awareness of the times and situations in which we tend toward anger, so we can prepare for them.",
+   "how": [
+    "Step out of autopilot and observe when irritability tends to appear.",
+    "Note the times and situations that recur.",
+    "Plan to use your strategies at those vulnerable times."
+   ],
+   "page": 154,
+   "patient_en": "Many of us get irritable at the same times, like after a long day or right after dinner. Notice when it tends to happen for you. Then you can be ready with your coping tools.",
+   "patient_tl": "Marami sa atin ang madaling mainis sa parehong oras, tulad ng pagkatapos ng mahabang araw o pagkatapos kumain ng hapunan. Pansinin po kung kailan ito madalas mangyari sa inyo. Para handa na kayo sa inyong mga paraan."
+  },
+  {
+   "id": "c9-primary-emotions",
+   "name": "Identify your primary emotions",
+   "strand": "be",
+   "problems": [
+    "anger"
+   ],
+   "what": "Anger often sits on top of other feelings such as hurt, rejection or fear. Naming the source lets us deal with it directly.",
+   "how": [
+    "When angry, ask what you might be feeling underneath.",
+    "Consider hurt, rejection or fear.",
+    "Address the underlying feeling instead of the anger layer."
+   ],
+   "page": 155,
+   "patient_en": "Sometimes anger is covering another feeling, like being hurt, rejected, or scared. Ask yourself what might be under the anger. Dealing with that feeling often works better than fighting the anger.",
+   "patient_tl": "Minsan, tinatakpan ng galit ang ibang damdamin, tulad ng pagkasaktan, pakiramdam na tinanggihan, o takot. Tanungin po ang sarili kung ano ang nasa ilalim ng galit. Madalas, mas epektibo ang pagharap sa damdaming iyon."
+  },
+  {
+   "id": "c9-relax",
+   "name": "Relax",
+   "strand": "be",
+   "problems": [
+    "anger",
+    "stress"
+   ],
+   "what": "Anger is a state of tension, and physical relaxation defuses it. Practising deep relaxation when calm makes release on command possible.",
+   "how": [
+    "When anger starts, tell yourself to relax and take a calming breath.",
+    "Practise deep relaxation, such as progressive muscle relaxation (pages 170-171), at calm times.",
+    "Use that trained release when tension rises."
+   ],
+   "page": 155,
+   "patient_en": "Anger makes the body tense. A simple reminder to relax with one slow breath can help. Practising relaxation when you are calm makes it easier to use when you are upset.",
+   "patient_tl": "Pinapaninigas ng galit ang katawan. Ang simpleng paalala sa sarili na mag-relax kasabay ng isang mabagal na hinga ay nakakatulong. Kapag pinapraktis ninyo ang relaxation habang kalmado, mas madali po itong gamitin kapag galit."
+  },
+  {
+   "id": "c9-breathe-with-anger",
+   "name": "Breathe with your anger",
+   "strand": "be",
+   "problems": [
+    "anger"
+   ],
+   "what": "Instead of reacting, we can tolerate anger and let it swell, peak and fade like a wave. Mindful breathing engages the parasympathetic nervous system and calms fight-or-flight.",
+   "how": [
+    "Notice the anger without acting on it.",
+    "Breathe slowly and mindfully, staying with the feeling.",
+    "Let it rise, peak and fall like a wave."
+   ],
+   "page": 155,
+   "patient_en": "You do not have to act on anger. Breathe slowly and let it pass like a wave that rises and falls. Slow breathing also calms the body's fight-or-flight reaction.",
+   "patient_tl": "Hindi po kailangang sundin ang galit. Huminga nang mabagal at hayaan itong lumipas na parang alon na tumataas at bumababa. Pinapakalma rin ng mabagal na paghinga ang fight-or-flight ng katawan."
+  },
+  {
+   "id": "c9-observe-anger",
+   "name": "Observe the anger",
+   "strand": "be",
+   "problems": [
+    "anger"
+   ],
+   "what": "Taking the observer role gives perspective; seeing anger as passing through us shows we need not act on it.",
+   "how": [
+    "Step back and watch your angry thoughts and feelings.",
+    "Describe them as passing experiences, not who you are.",
+    "Remind yourself you do not have to act on them."
+   ],
+   "page": 155,
+   "patient_en": "Try to watch your anger as if from a step away, instead of being completely swallowed by it. It is something passing through you, not all of you. When you watch it, you see you do not have to follow it.",
+   "patient_tl": "Subukan po ninyong panoorin ang galit na parang nakatayo kayo nang kaunting layo, sa halip na lubos kayong lamunin nito. Dumadaan lang ito sa inyo, hindi ito ang buong pagkatao ninyo. Kapag pinapanood ninyo ito, makikita ninyong hindi ninyo kailangang sundin."
+  },
+  {
+   "id": "c9-anger-meditation",
+   "name": "Meditation for managing anger",
+   "strand": "be",
+   "problems": [
+    "anger"
+   ],
+   "what": "A five-step practice using body and breath to work with unresolved anger, training a pause between feeling angry and reacting.",
+   "how": [
+    "Begin with basic breath meditation, scanning sensations from toes to head.",
+    "Vividly picture the situation that angered you and open to the feelings.",
+    "Find where anger lives in the body and breathe with it, with compassion and without self-criticism.",
+    "Observe the emotions; if overwhelmed, return to the breath.",
+    "Continue as long as you like, then return to the breath and notice how you feel."
+   ],
+   "page": 156,
+   "patient_en": "In this meditation you sit with the breath, bring to mind what made you angry, and notice where you feel it in your body. You breathe with that feeling kindly, without fighting it. Over time it trains a pause between feeling angry and reacting.",
+   "patient_tl": "Sa meditation na ito, uupo kayo kasama ang paghinga, aalalahanin ang nakapagpagalit sa inyo, at papansinin kung saan ito nararamdaman sa katawan. Hihinga kayo kasama ng pakiramdam na iyon nang may malasakit, nang hindi ito nilalabanan. Sa paglipas ng panahon, natututo po kayong huminto muna bago mag-react."
+  }
+ ],
+ "homework": [
+  {
+   "id": "c9h1",
+   "text": "Write down your common anger triggers.",
+   "page": 148
+  },
+  {
+   "id": "c9h2",
+   "text": "Write down the ways anger has interfered with your goals.",
+   "page": 151
+  },
+  {
+   "id": "c9h3",
+   "text": "Complete an anger diagram for a specific situation that made you angry.",
+   "page": 157
+  },
+  {
+   "id": "c9h4",
+   "text": "Use a thought record to capture and examine anger-related thoughts in a situation that comes up.",
+   "page": 157
+  },
+  {
+   "id": "c9h5",
+   "text": "Begin noting situations in which you would like to practise managing your anger.",
+   "page": 157
+  },
+  {
+   "id": "c9h6",
+   "text": "Pick one or two Think, Act and Be techniques and begin practising them.",
+   "page": 157
+  },
+  {
+   "id": "c9h7",
+   "text": "Note the results of each technique you try, and bring in others when you need them.",
+   "page": 157
+  },
+  {
+   "id": "c9h8",
+   "text": "Refer to your list of strategies often as a reminder of what works best for you.",
+   "page": 157
+  }
+ ],
+ "glossary": [
+  {
+   "term": "Anger",
+   "def": "An emotion, ranging from annoyance to rage, whose shared core is a sense of having been wronged.",
+   "page": 144
+  },
+  {
+   "term": "Triggering situation",
+   "def": "The first stage of the anger model: a violation of our expectation of how we should be treated.",
+   "page": 144
+  },
+  {
+   "term": "Experience of anger",
+   "def": "The combined thoughts, feelings and physical sensations of anger.",
+   "page": 144
+  },
+  {
+   "term": "Expression of anger",
+   "def": "What we do with anger, from letting it go to a measured response to verbal or physical attack.",
+   "page": 144
+  },
+  {
+   "term": "Permission-giving thoughts",
+   "def": "Thoughts such as 'they deserve it' that license acting on anger, arising from beliefs about punishing mistreatment.",
+   "page": 145
+  },
+  {
+   "term": "Sympathetic nervous system",
+   "def": "The system that drives the body's fight-or-flight arousal, raising heart rate, blood pressure and breathing.",
+   "page": 144
+  },
+  {
+   "term": "Parasympathetic nervous system",
+   "def": "The system engaged by mindful breathing that quiets the fight-or-flight response.",
+   "page": 155
+  },
+  {
+   "term": "Selective attention",
+   "def": "Tendency of anger-prone people to notice anger triggers, finding more reasons to be angry.",
+   "page": 147
+  },
+  {
+   "term": "Biased thinking",
+   "def": "Interpreting others' actions as hostile or inconsiderate, driven by core beliefs.",
+   "page": 147
+  },
+  {
+   "term": "Rumination",
+   "def": "Repeatedly going over upsetting events or imagined arguments, which worsens anger.",
+   "page": 147
+  },
+  {
+   "term": "'Should' thoughts",
+   "def": "Thoughts that treat a preference as a rule being violated, fuelling anger.",
+   "page": 150
+  },
+  {
+   "term": "'Have to' assumptions",
+   "def": "Anger-driven imperatives that are usually overstated preferences.",
+   "page": 151
+  },
+  {
+   "term": "Primary emotions",
+   "def": "Feelings such as hurt, rejection or fear that may lie beneath anger.",
+   "page": 155
+  },
+  {
+   "term": "Assertiveness",
+   "def": "Addressing violations of our needs as they happen, instead of swinging between passivity and aggression.",
+   "page": 153
+  }
+ ],
+ "cards": [
+  {
+   "q": "What do all forms of anger have in common?",
+   "a": "A sense of having been wronged: someone or something produced a worse outcome than we expected.",
+   "page": 144
+  },
+  {
+   "q": "Distinguish frustrated, exasperated and outraged.",
+   "a": "Frustrated: our aims are blocked. Exasperated: anger mixed with disbelief. Outraged: a gross violation of what is right.",
+   "page": 143
+  },
+  {
+   "q": "List the stages of the chapter's anger model.",
+   "a": "Triggering situation, thoughts, feelings, physical sensations, and expression of anger.",
+   "page": 144
+  },
+  {
+   "q": "What makes up the experience of anger?",
+   "a": "Thoughts, feelings and physical sensations together.",
+   "page": 144
+  },
+  {
+   "q": "Why separate the experience of anger from its expression?",
+   "a": "Experience influences expression, but we can still choose whether and how we act on anger.",
+   "page": 145
+  },
+  {
+   "q": "What interpretation pushed Alan into rage?",
+   "a": "The thought just below awareness that the company did not care it was wasting his time.",
+   "page": 144
+  },
+  {
+   "q": "What bodily changes did Alan have?",
+   "a": "Higher blood pressure and heart rate, narrowed attention and faster breathing from sympathetic activation, more fight than flight.",
+   "page": 144
+  },
+  {
+   "q": "Give two examples of permission-giving thoughts in anger.",
+   "a": "'I should teach them a lesson' and 'They deserve it', from beliefs that mistreatment must be punished.",
+   "page": 145
+  },
+  {
+   "q": "Name three ways anger can be useful.",
+   "a": "It energises us to stand up for what is right, signals boundary violations to others, and aids clear communication.",
+   "page": 146
+  },
+  {
+   "q": "When does anger become a problem?",
+   "a": "When its costs outweigh its benefits, for example constant anger, faulty interpretations, trouble calming down or unhealthy expression.",
+   "page": 146
+  },
+  {
+   "q": "Which conditions can contribute to anger?",
+   "a": "Depression (irritability), PTSD (hyperarousal), GAD (worry-driven irritability) and OCD (anger when others trigger obsessions or block compulsions).",
+   "page": 146
+  },
+  {
+   "q": "Name the three mental processes linked to high anger.",
+   "a": "Selective attention, biased thinking and rumination.",
+   "page": 147
+  },
+  {
+   "q": "Why should you know your triggers?",
+   "a": "Many anger strategies require knowing in advance what is likely to irritate you.",
+   "page": 148
+  },
+  {
+   "q": "What should you do if you are too angry to reason?",
+   "a": "Simply note your thoughts and evaluate them later when calmer.",
+   "page": 149
+  },
+  {
+   "q": "What did Rick's example show?",
+   "a": "Checking his thinking (it was only the second time that week) eased his annoyance while he kept a reasonable wish for consistency.",
+   "page": 149
+  },
+  {
+   "q": "Why do 'should' thoughts fuel anger?",
+   "a": "They treat a preference as if a real rule were being broken.",
+   "page": 150
+  },
+  {
+   "q": "What attribution bias does the chapter describe?",
+   "a": "We blame our own mistakes on outside causes but others' on their character.",
+   "page": 151
+  },
+  {
+   "q": "How does the chapter challenge the idea that angry retaliation teaches drivers a lesson?",
+   "a": "By asking whether you ever became a better driver because an angry motorist confronted you.",
+   "page": 152
+  },
+  {
+   "q": "How does sleep loss affect anger?",
+   "a": "It lowers tolerance for minor frustrations and lowers inhibitions, increasing the risk of aggression and violence.",
+   "page": 152
+  },
+  {
+   "q": "What does the planning-in-advance box compare angry setups to?",
+   "a": "Dry wood waiting for a spark; we can spot warning signs and prevent perfect setups.",
+   "page": 149
+  },
+  {
+   "q": "What went wrong in Martin's case?",
+   "a": "He swallowed his frustration over loud music for nights, then exploded at the neighbour instead of asserting his needs early.",
+   "page": 153
+  },
+  {
+   "q": "What did Aaron T. Beck suggest about anger?",
+   "a": "Reframe anger as a signal not to act, since we usually regret actions taken in anger.",
+   "page": 153
+  },
+  {
+   "q": "What primary emotions might lie beneath anger?",
+   "a": "Hurt, rejection or fear, for example fear after a near-accident turning into rage.",
+   "page": 155
+  },
+  {
+   "q": "Why does breathing with anger help?",
+   "a": "It lets anger swell and fade on its own, like a wave, and engages the parasympathetic nervous system, quieting fight-or-flight.",
+   "page": 155
+  },
+  {
+   "q": "What does observing the anger achieve?",
+   "a": "It gives perspective so we see reactions passing through us and realise we need not act on them.",
+   "page": 155
+  },
+  {
+   "q": "What should you do if overwhelmed during the meditation for managing anger?",
+   "a": "Gently direct attention to the breath until anger's grip loosens.",
+   "page": 156
+  },
+  {
+   "q": "What is the goal of anger management according to the summary?",
+   "a": "Not to banish anger, but to keep it in check.",
+   "page": 157
+  }
+ ],
+ "quiz": [
+  {
+   "q": "In the chapter's model, which components together make up the experience of anger?",
+   "options": [
+    "Trigger, thoughts and expression",
+    "Thoughts, feelings and physical sensations",
+    "Feelings and expression only",
+    "Trigger and physical sensations"
+   ],
+   "answer": 1,
+   "why": "Thoughts, feelings and physical sensations comprise the experience; expression is separate.",
+   "page": 144
+  },
+  {
+   "q": "A man yells at a waiter, thinking 'People who disrespect me deserve to be put in their place.' This thought is best described as:",
+   "options": [
+    "A primary emotion",
+    "Selective attention",
+    "A permission-giving thought",
+    "Acceptance"
+   ],
+   "answer": 2,
+   "why": "Beliefs about punishing mistreatment produce permission-giving thoughts that facilitate expressing anger.",
+   "page": 145
+  },
+  {
+   "q": "A patient with PTSD reports frequent irritability. According to the chapter, what is important?",
+   "options": [
+    "Only teach anger strategies",
+    "Ignore the irritability",
+    "Encourage venting",
+    "Treat the underlying condition, since anger should lessen as it improves"
+   ],
+   "answer": 3,
+   "why": "Irritability can be part of PTSD hyperarousal; treating the underlying condition is important.",
+   "page": 146
+  },
+  {
+   "q": "A woman constantly notices her husband's possibly critical comments and misses his kind ones. Which process is at work?",
+   "options": [
+    "Selective attention",
+    "Rumination",
+    "Assertiveness",
+    "Primary emotion"
+   ],
+   "answer": 0,
+   "why": "Anger-prone people tend to attend to things that trigger anger.",
+   "page": 147
+  },
+  {
+   "q": "A patient lies awake replaying an argument and scripting what he will say next time. This is:",
+   "options": [
+    "Biased thinking",
+    "Rumination",
+    "Selective attention",
+    "Planning in advance"
+   ],
+   "answer": 1,
+   "why": "Rumination includes replaying interactions and creating scripts for arguments that may never happen.",
+   "page": 147
+  },
+  {
+   "q": "'Other drivers should go faster.' The chapter says such thoughts usually reflect:",
+   "options": [
+    "An accurate rule",
+    "A primary emotion",
+    "A preference treated as a rule",
+    "Physical discomfort"
+   ],
+   "answer": 2,
+   "why": "'Shoulds' generally reflect a thinking error: we prefer an outcome but no actual rule is broken.",
+   "page": 150
+  },
+  {
+   "q": "The author stopped being annoyed by drivers without headlights after he did it himself. Which strategy does this illustrate?",
+   "options": [
+    "Question your explanations of others' behaviour",
+    "Talk yourself down",
+    "Postpone arguments",
+    "Get enough sleep"
+   ],
+   "answer": 0,
+   "why": "It shows attributing others' mistakes to character, and finding a more accurate explanation.",
+   "page": 151
+  },
+  {
+   "q": "Which strategy belongs to the Act (behavioural) category?",
+   "options": [
+    "Question your 'shoulds'",
+    "Observe the anger",
+    "Practise acceptance",
+    "Provide yourself with adequate time"
+   ],
+   "answer": 3,
+   "why": "Act strategies are sleep, physical discomfort, adequate time, postponing arguments and asserting needs.",
+   "page": 152
+  },
+  {
+   "q": "A resident becomes snappy every night while cooking in a hot kitchen. Which Act strategy is most relevant?",
+   "options": [
+    "Assert your needs",
+    "Notice other states of physical discomfort",
+    "Know your triggers",
+    "Learn your patterns"
+   ],
+   "answer": 1,
+   "why": "Heat, hunger and pain make anger harder to control; the author found removing a sweater helped.",
+   "page": 152
+  },
+  {
+   "q": "During a heated discussion with his wife, a man feels close to his boiling point. The chapter recommends:",
+   "options": [
+    "Resolving it immediately",
+    "Postponing the discussion until he is calm",
+    "Raising his voice to be heard",
+    "Never discussing it again"
+   ],
+   "answer": 1,
+   "why": "Most disagreements need not be resolved immediately; pause when reaching the boiling point.",
+   "page": 153
+  },
+  {
+   "q": "Martin's outburst at his neighbour is best explained by:",
+   "options": [
+    "Swallowed anger building up instead of being asserted early",
+    "Too much sleep",
+    "Practising acceptance",
+    "Selective attention to music"
+   ],
+   "answer": 0,
+   "why": "Storing up violations of our needs creates pressure that comes out all at once.",
+   "page": 153
+  },
+  {
+   "q": "According to Dr. Aaron T. Beck, anger can be reframed as a signal to:",
+   "options": [
+    "Act quickly",
+    "Express it fully",
+    "Not act",
+    "Confront the target"
+   ],
+   "answer": 2,
+   "why": "We will probably regret actions taken in anger, so often the best thing to do is nothing.",
+   "page": 153
+  },
+  {
+   "q": "A man nearly crashes because another driver swerves, and his fear instantly turns to rage. Which Be strategy targets this?",
+   "options": [
+    "Relax",
+    "Learn your patterns",
+    "Focus on the present",
+    "Identify your primary emotions"
+   ],
+   "answer": 3,
+   "why": "Anger often comes from other emotions such as fear; noticing the underlying feeling lets us address the source.",
+   "page": 155
+  },
+  {
+   "q": "Mindful breathing during anger helps because it:",
+   "options": [
+    "Activates the sympathetic nervous system",
+    "Engages the parasympathetic nervous system",
+    "Suppresses all emotion",
+    "Replaces the need for sleep"
+   ],
+   "answer": 1,
+   "why": "Mindful breathing engages the parasympathetic system, which quiets fight-or-flight.",
+   "page": 155
+  },
+  {
+   "q": "In the meditation for managing anger, what should you do if you feel overwhelmed?",
+   "options": [
+    "Gently return attention to the breath",
+    "Stop and vent",
+    "Picture the situation more vividly",
+    "Criticise yourself for reacting"
+   ],
+   "answer": 0,
+   "why": "If overwhelmed, gently direct attention to the breath until the grip of anger loosens.",
+   "page": 156
+  },
+  {
+   "q": "What is the stated goal of the chapter's anger work?",
+   "options": [
+    "Eliminate anger completely",
+    "Express all anger immediately",
+    "Keep anger in check",
+    "Avoid all triggers forever"
+   ],
+   "answer": 2,
+   "why": "The summary says the goal is not to banish anger but to keep it in check.",
+   "page": 157
+  },
+  {
+   "q": "Gene notices he is irritable most nights after dinner. Which Be strategy did he use?",
+   "options": [
+    "Breathe with your anger",
+    "Relax",
+    "Practise acceptance",
+    "Learn your patterns"
+   ],
+   "answer": 3,
+   "why": "Stepping out of autopilot to see when he tends toward anger is learning your patterns.",
+   "page": 154
+  }
+ ],
+ "tagalog": {
+  "title": "Manatiling Kalmado: Pamahalaan ang Sobrang Galit",
+  "points": [
+   "Ang lahat ng uri ng galit, mula inis hanggang poot, ay may iisang ugat: pakiramdam na tayo ay nadehado o hindi tinrato nang tama.",
+   "Sa modelo ng galit: may pangyayaring nag-trigger, sumusunod ang iniisip, ang damdamin, at ang reaksyon ng katawan. Hiwalay dito ang pagpapahayag ng galit, at may pagpipilian tayo roon.",
+   "May silbi ang galit: binibigyan tayo nito ng lakas na ipaglaban ang tama at ipinapaalam sa iba na lumampas na sila sa hangganan. Problema ito kapag mas malaki na ang kapalit kaysa pakinabang.",
+   "Ang depression, PTSD, GAD at OCD ay puwedeng magdulot ng iritabilidad o galit, kaya dapat ding gamutin ang mga ito.",
+   "Tatlong bagay ang nagpapalala ng galit: ang pagpansin lang sa nakakainis, ang pag-iisip na masama ang intensyon ng iba, at ang paulit-ulit na pagbabalik sa nangyari.",
+   "Sa Think: alamin ang triggers, alalahanin ang kapalit ng galit, suriin ang mga 'dapat' at 'kailangan', kausapin nang mahinahon ang sarili, at maghanap ng mas mabait na paliwanag sa ginawa ng iba.",
+   "Sa Act: matulog nang sapat, pansinin ang gutom, sakit o init, maglaan ng sapat na oras, ipagpaliban ang away kapag mainit pa ang ulo, at sabihin agad nang maayos ang pangangailangan.",
+   "Sa Be: bumalik sa kasalukuyan, tanggapin ang nangyayari, kilalanin ang galit at ang mga pattern nito, hanapin ang damdaming nasa ilalim, mag-relax, huminga kasama ng galit, at panoorin ito mula sa kaunting layo.",
+   "Ayon kay Dr. Aaron Beck, ang galit ay puwedeng ituring na senyales na huwag munang kumilos. Madalas, ang pinakamabuting gawin kapag galit ay wala muna.",
+   "Ang layunin ay hindi tanggalin ang galit, kundi panatilihin itong kontrolado."
+  ],
+  "phrases": [
+   {
+    "en": "What happened right before you started feeling angry?",
+    "tl": "Ano po ang nangyari bago kayo nagsimulang magalit?"
+   },
+   {
+    "en": "What was going through your mind at that moment?",
+    "tl": "Ano po ang tumatakbo sa isip ninyo noong sandaling iyon?"
+   },
+   {
+    "en": "Where did you feel the anger in your body?",
+    "tl": "Saan po ninyo naramdaman ang galit sa katawan ninyo?"
+   },
+   {
+    "en": "Feeling angry is okay. What we can work on is what you do with it.",
+    "tl": "Okay lang pong magalit. Ang puwede nating pagtrabahuhan ay kung ano ang ginagawa ninyo dito."
+   },
+   {
+    "en": "Is that a real rule, or something you would prefer?",
+    "tl": "Tunay na patakaran po ba iyan, o bagay na mas gusto lang ninyo?"
+   },
+   {
+    "en": "Could there be another reason they acted that way?",
+    "tl": "Puwede po bang may ibang dahilan kung bakit nila ginawa iyon?"
+   },
+   {
+    "en": "Were you hungry, tired or rushing at the time?",
+    "tl": "Gutom po ba kayo, pagod, o nagmamadali noong oras na iyon?"
+   },
+   {
+    "en": "If you feel close to exploding, it's okay to say 'Let's talk later.'",
+    "tl": "Kung pakiramdam ninyo ay sasabog na kayo, okay lang pong sabihin na 'Mamaya na lang natin pag-usapan.'"
+   },
+   {
+    "en": "Is there another feeling under the anger, like hurt or fear?",
+    "tl": "May iba pa po bang damdamin sa ilalim ng galit, tulad ng sakit ng loob o takot?"
+   },
+   {
+    "en": "Let's breathe slowly together and let the anger rise and fall like a wave.",
+    "tl": "Sabay po tayong huminga nang dahan-dahan, at hayaan nating tumaas at bumaba ang galit na parang alon."
+   },
+   {
+    "en": "It's better to speak up calmly early than to keep it in until it bursts.",
+    "tl": "Mas mabuti pong magsalita nang mahinahon nang maaga kaysa kimkimin hanggang sumabog."
+   },
+   {
+    "en": "The goal is not to never feel angry, but to stay in control.",
+    "tl": "Ang goal po ay hindi ang hindi na magalit kailanman, kundi ang manatiling may kontrol."
+   }
+  ]
+ },
+ "extras": {
+  "angerModel": [
+   "Triggering situation",
+   "Thoughts (shaped by core beliefs)",
+   "Feelings",
+   "Physical sensations",
+   "Expression of anger"
+  ],
+  "shoulds": [
+   {
+    "should": "My officemates should always reply to my messages right away.",
+    "rewrite": "I would like quick replies, but people have their own work. I can follow up later if it is urgent."
+   },
+   {
+    "should": "The jeepney driver shouldn't stop for so long to wait for passengers.",
+    "rewrite": "I wish he would go sooner, but this is how he earns. Next time I can leave a bit earlier."
+   },
+   {
+    "should": "My kids should know by now to put their things away.",
+    "rewrite": "I'd prefer they remembered, and I can keep reminding and teaching them calmly."
+   },
+   {
+    "should": "This form shouldn't be this complicated.",
+    "rewrite": "It is more complicated than I'd like. I can take it one section at a time or ask for help."
+   },
+   {
+    "should": "My partner should know what I need without my saying it.",
+    "rewrite": "It would be nice, but no one reads minds. I can tell my partner clearly what I need."
+   },
+   {
+    "should": "The pharmacy line shouldn't move this slowly.",
+    "rewrite": "I'd prefer a faster line, but waiting is annoying, not a violation. I can use the time to breathe."
+   },
+   {
+    "should": "People should agree with me when I'm clearly right.",
+    "rewrite": "I'd like agreement, but others can see things differently and life still goes on."
+   },
+   {
+    "should": "My boss shouldn't give feedback in front of others.",
+    "rewrite": "I'd prefer private feedback. I can calmly ask for that next time instead of fuming."
+   }
+  ],
+  "selfTalk": [
+   "Slow down. This can wait a few minutes.",
+   "Breathe in, breathe out. I don't have to react right now.",
+   "This is annoying, not a catastrophe.",
+   "I can handle this calmly.",
+   "What matters more here: winning or the relationship?",
+   "Let the wave pass before I say anything."
+  ],
+  "triggers": [
+   "Driving and other drivers' behaviour",
+   "Being pressed for time or running late",
+   "Certain topics of disagreement with a loved one",
+   "Sleep deprivation",
+   "Hunger",
+   "Pain",
+   "Other physical discomfort, such as overheating",
+   "Swallowed frustration that has built up over time",
+   "Underlying conditions: depression, PTSD, GAD, OCD",
+   "Habits of selective attention, biased thinking and rumination"
+  ]
+ }
+}

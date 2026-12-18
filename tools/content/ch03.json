@@ -1,0 +1,1582 @@
+{
+ "n": 3,
+ "title": "Activate Behavior",
+ "short": "Activate behaviour",
+ "pages": "32-51",
+ "strapline": "Behavioural activation lifts mood by planning and doing rewarding, value-based activities step by step, before motivation returns.",
+ "objectives": [
+  "After this chapter you can explain why depression shrinks a person's world and why avoiding activities feels good now but worsens mood later.",
+  "After this chapter you can describe the two forces that keep avoidance going and why acting first lets motivation follow.",
+  "After this chapter you can guide a patient through the six steps of behavioural activation, from clarifying values to completing scheduled activities.",
+  "After this chapter you can tell values, goals and activities apart and show how they connect.",
+  "After this chapter you can use difficulty ratings, graded steps and the Daily Activities form with enjoyment, importance and mood ratings.",
+  "After this chapter you can troubleshoot common roadblocks to follow-through with compassion and practical fixes."
+ ],
+ "sections": [
+  {
+   "id": "depression-shrinks-world",
+   "title": "When depression shrinks your world",
+   "pages": "32-33",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Depression often leads people to pull back from activities because energy and interest are low. This pulling back is understandable, but it often makes the depression worse."
+    },
+    {
+     "t": "callout",
+     "kind": "example",
+     "title": "Case: Beth",
+     "text": "Beth was stretched thin by new duties at work, her children's return to school and her mother's illness. Feeling drained, she dropped exercise, bedtime reading, time with friends and lunches with coworkers. What remained was her obligations at work, at home and for her mother, plus a few quiet moments on the deck or in front of the TV with her husband. Her world shrank, her mood sank, and she began to see herself as someone who could not cope with exercise or socialising. She could still handle work but found little joy, felt she had aged a decade in a year, and hoped to feel better so she could be active again."
+    },
+    {
+     "t": "p",
+     "text": "Beth's circumstances were a classic recipe for depression: she was worn out emotionally and had very few enjoyable activities. To feel well we need both enjoyable and important things to do. Aaron T. Beck called these experiences of **pleasure and mastery**."
+    },
+    {
+     "t": "list",
+     "items": [
+      "All fun and no duties: we starve ourselves of a sense of accomplishment.",
+      "All duties and no play: work needs to be balanced with enjoyment.",
+      "Some activities give both. Cooking, for example, can be a pleasant creative experience and also a necessary task that feeds the family."
+     ]
+    },
+    {
+     "t": "callout",
+     "kind": "key",
+     "title": "Key idea",
+     "text": "Mood depends on a balance of pleasure (enjoyment) and mastery (accomplishment). Depression tips the balance by removing rewarding activities."
+    }
+   ]
+  },
+  {
+   "id": "why-we-avoid",
+   "title": "Why do we avoid activities?",
+   "pages": "33-34",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Avoidance makes sense once we weigh its short-term and long-term consequences. When coworkers invite Beth to lunch, she thinks of the energy needed for conversation and the questions about how she is doing. It all feels too much. Staying at her desk feels safe and predictable, and each time she shuts her door and eats alone she feels relief, which **reinforces** the habit of avoiding."
+    },
+    {
+     "t": "p",
+     "text": "At the same time she forgets the benefits. Though the start might feel awkward, she used to enjoy these lunches, often came back energised for the afternoon, and got support from her friends."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Response to a lunch invitation",
+      "Short-term effects",
+      "Long-term effects"
+     ],
+     "rows": [
+      [
+       "Decline",
+       "Relief, low effort",
+       "Isolation, depression"
+      ],
+      [
+       "Accept",
+       "Anxiety, high effort",
+       "Enjoyment, support"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "text": "Two strong forces keep avoidance going:"
+    },
+    {
+     "t": "steps",
+     "items": [
+      "The quick relief we get from sidestepping something we expect to be hard.",
+      "Missing the reward the activity would have given us, which weakens our motivation for it even further."
+     ]
+    },
+    {
+     "t": "callout",
+     "kind": "key",
+     "title": "Key idea",
+     "text": "**Behavioral activation** is built to interrupt both patterns: the relief that rewards avoiding, and the lost reward that drains motivation."
+    }
+   ]
+  },
+  {
+   "id": "lead-with-action",
+   "title": "Lead with action",
+   "pages": "34-35",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Many people, like Beth, wait until they feel better before returning to what they used to enjoy. A far more efficient route is to begin rewarding activities in small steps even when you do not feel like it, because interest follows. This is the basis of behavioural activation for depression."
+    },
+    {
+     "t": "callout",
+     "kind": "example",
+     "title": "The exercise analogy",
+     "text": "Think of starting an exercise programme. At first motivation is low, the body is unused to activity and the workout may hurt more than it rewards. If you persist, the balance shifts: you enjoy the endorphin lift, notice more energy that keeps you going, and may look forward to meeting new friends at the gym. Waiting until you felt like exercising might mean never starting. Behavioural activation works in the same way."
+    },
+    {
+     "t": "callout",
+     "kind": "box",
+     "title": "William James (1911)",
+     "text": "The book quotes the philosopher William James. In summary: action and feeling move together. Action is more directly under our will than feeling is, so by steering our actions we can indirectly steer our feelings."
+    },
+    {
+     "t": "callout",
+     "kind": "key",
+     "title": "Key idea",
+     "text": "Do not wait for motivation. Action comes first and motivation and enjoyment follow."
+    }
+   ]
+  },
+  {
+   "id": "step1-clarify-values",
+   "title": "Step 1: Clarify values for each life domain",
+   "pages": "35-39",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Behavioural activation gives a systematic plan that can be central to reaching the goals set in chapter 2."
+    },
+    {
+     "t": "callout",
+     "kind": "example",
+     "title": "Case: Steve",
+     "text": "Steve had recovered from severe depression through CBT five years earlier. Facing many challenges at once, he felt himself slipping again and decided to use the skills he had learned in therapy."
+    },
+    {
+     "t": "p",
+     "text": "The first step is to find out what matters to us in the life domain we want to change. Clear values make it easier to come up with rewarding activities that grow out of them. In his relationships, Steve valued showing love to his partner, making his children feel important, and having adventures with friends."
+    },
+    {
+     "t": "steps",
+     "items": [
+      "Look at your goals and note which life domains they belong to.",
+      "Ask what you value in each of those domains.",
+      "Write your values on the Values & Activities form. Leave the activity lines blank for now."
+     ]
+    },
+    {
+     "t": "p",
+     "text": "If values are hard to name, do not get stuck. Move on to step 2 and list activities first. What we like doing can reveal what we value. For example, a list of activities might show that meeting new people matters to you, and that value can then suggest more ways to meet people."
+    },
+    {
+     "t": "callout",
+     "kind": "key",
+     "title": "Values and activities feed each other",
+     "text": "Values help us think of activities that support them, and rewarding activities hint at what we value. The book draws this as a two-way cycle."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Values & Activities form: life area",
+      "What to write"
+     ],
+     "rows": [
+      [
+       "Relationships",
+       "Two values, each with up to three activities"
+      ],
+      [
+       "Faith/Meaning",
+       "Two values, each with up to three activities"
+      ],
+      [
+       "Education and Work",
+       "Two values, each with up to three activities"
+      ],
+      [
+       "Physical Health",
+       "Two values, each with up to three activities"
+      ],
+      [
+       "Responsibilities at Home",
+       "Two values, each with up to three activities"
+      ],
+      [
+       "Recreation/Leisure",
+       "Two values, each with up to three activities"
+      ]
+     ]
+    },
+    {
+     "t": "callout",
+     "kind": "box",
+     "title": "What are values in behavioural activation?",
+     "text": "Here a **value** simply means whatever matters to you. Sorting values by life area makes them easier to spot. Unlike goals and activities, values never reach a finish line and carry on indefinitely. They often end in -ing, such as being a supportive sibling or caring for my garden, while joining a cooking class is an activity that finishes. Values are closely linked to our self-image because they express the kind of person we want to be. They can be big or small, and they are personal, so they differ greatly from one person to another."
+    }
+   ]
+  },
+  {
+   "id": "steps-2-to-4",
+   "title": "Steps 2 to 4: Activities, difficulty and order",
+   "pages": "39-41",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "**Step 2: Identify life-giving activities.** Steve remembered how he used to show love to his partner, such as rubbing her shoulders in the evening and making weekend breakfast, and began listing activities to do more often."
+    },
+    {
+     "t": "list",
+     "items": [
+      "List activities under each value on the same form.",
+      "Pick activities with a good chance of giving either enjoyment or a feeling of accomplishment; otherwise there is no reward.",
+      "Include activities you cannot manage yet. A spread of difficulty, with some to grow toward, is helpful.",
+      "Do not worry if some activities seem trivial. Every bit of progress counts in recovery.",
+      "If step 1 was hard, look at your activity list for clues to your values, then use those values to generate more activities."
+     ]
+    },
+    {
+     "t": "callout",
+     "kind": "caution",
+     "title": "Do not downplay fun",
+     "text": "People sometimes treat enjoyment as frivolous next to serious duties. In truth, finding joy is a serious matter and among the best ways to relieve depression."
+    },
+    {
+     "t": "p",
+     "text": "**Step 3: Rate the difficulty of each activity.** Some activities will feel easy, some out of reach, and others in between. The author suggests a simple **three-point scale**: 1 = easy, 2 = moderate, 3 = hard. Any scale is fine as long as items are rated relative to each other. If you cannot tell how hard something will be, make your best guess."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Steve's activity",
+      "Difficulty"
+     ],
+     "rows": [
+      [
+       "Playing with kids",
+       "1"
+      ],
+      [
+       "Date night",
+       "2"
+      ],
+      [
+       "Weekend family getaway",
+       "3"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "text": "Steve found playing with his children easy, a date night took more effort, and planning a family weekend away felt so complicated he would need to work up to it."
+    },
+    {
+     "t": "p",
+     "text": "**Step 4: Plan the order of completion.** Using the ratings, decide where to begin. You need not rank the whole list, but pick at least **5 to 10** activities to start with. This gives you a plan for the next few days, so you keep your momentum and do not stall over what to do next. Change it as you go, and draw from different life areas so the rewards vary."
+    }
+   ]
+  },
+  {
+   "id": "steps-5-6",
+   "title": "Steps 5 and 6: Schedule and complete",
+   "pages": "41-42",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "**Step 5: Schedule activities into a calendar.** The more precisely we plan when and how we will do something, the better the chance we will do it."
+    },
+    {
+     "t": "list",
+     "items": [
+      "Give each activity a time in your calendar, matched to the time of day that suits you. Early-morning exercise may suit a morning person but not a night owl.",
+      "Plan at least a day ahead so you wake up knowing the day's agenda.",
+      "Schedule further ahead for things that need advance planning, such as a trip.",
+      "Break bigger tasks into smaller steps and schedule each one (see Break down big tasks)."
+     ]
+    },
+    {
+     "t": "p",
+     "text": "If you are reluctant to use a calendar, give it a try and see how it goes. We usually follow through more when a time has been set aside; without one, it is easy to keep putting it off."
+    },
+    {
+     "t": "p",
+     "text": "**Step 6: Complete the activities.** When the time arrives, do your best to follow through. This is hardest at the start, while motivation is still low. Each valued activity you finish brings you nearer to your goals."
+    },
+    {
+     "t": "callout",
+     "kind": "key",
+     "title": "Be fully present",
+     "text": "Before each activity, set an intention to be as present as you can. If you are at the gym, truly be there: take in your surroundings, notice your body, listen to the sounds. Presence helps you get the most from the activity and makes it harder to fall into unhelpful mind-sets such as obsessive worry. Chapter 6 covers this in more depth."
+    }
+   ]
+  },
+  {
+   "id": "applying-to-goals",
+   "title": "Applying behavioural activation to your goals",
+   "pages": "43-44",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Behavioural activation is closely linked to reaching the goals set in chapter 2. Steve's top goal was improving his closest relationships. He began with moderately easy activities with family and close friends, and realised he also had to look after himself to be the husband, father and friend he wanted to be. He was easier to be around when he exercised regularly and ate well, so both went on his list."
+    },
+    {
+     "t": "callout",
+     "kind": "key",
+     "title": "Values, goals and activities",
+     "text": "**Values** give rise to **goals**, and we reach goals by planning and completing specific **activities**. Ask: how do my goals relate to my values and activities, and how will doing these activities help me reach my goals?"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Level",
+      "Features",
+      "Example (original)"
+     ],
+     "rows": [
+      [
+       "Value",
+       "What matters to you; ongoing, no endpoint; often ends in -ing",
+       "Being a caring parent"
+      ],
+      [
+       "Goal",
+       "A target that grows out of a value",
+       "Help my child with homework three evenings a week"
+      ],
+      [
+       "Activity",
+       "A specific, schedulable action that moves you toward the goal",
+       "Sit with my child at 7 p.m. on Monday to review spelling"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "text": "**Build a game plan around your goals.** Think of a team aiming for a championship: it needs a plan for every match. In the same way, your goals guide which activities you choose, and your activities carry you toward the goals. For Steve, the value of being an involved parent led to the goal of reading a book daily to his two-year-old, and to the specific activity of reading to the child every night before bed."
+    },
+    {
+     "t": "p",
+     "text": "**Work progressively toward goals.** Behavioural activation can set up a series of steps that become more challenging. If the goal is to exercise 45 minutes a day, five days a week, that may be a difficulty 3 activity, so a light 15-minute workout could be an intermediate step. Early success with easier steps prepares the ground for harder, more rewarding ones."
+    },
+    {
+     "t": "p",
+     "text": "**Think holistically.** Life areas are connected, just as thoughts, feelings and behaviours are. The book's examples:"
+    },
+    {
+     "t": "list",
+     "items": [
+      "Stress from work or relationships can interfere with sleep.",
+      "A friend's steady support and concern can deepen your sense of meaning and your faith in people.",
+      "Addiction touches nearly every part of a person's life.",
+      "A restful weekend can make you more productive at work on Monday."
+     ]
+    },
+    {
+     "t": "p",
+     "text": "Think three-dimensionally when choosing activities. Could household tasks affect your relationships? Could eating better make you more productive at work? Progress in one area tends to strengthen others."
+    }
+   ]
+  },
+  {
+   "id": "roadblocks",
+   "title": "Work through roadblocks",
+   "pages": "45-48",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Behavioural activation is among the best-supported treatments for depression, partly because it is so simple. But simple does not mean easy, and there will be times when plans are not completed. The most important response is **self-compassion**: remember you are human and this work is hard."
+    },
+    {
+     "t": "p",
+     "text": "Compassion includes understanding how our minds work and setting up conditions for success, rather than relying on self-criticism and sheer willpower. The book's strategies:"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Strategy",
+      "What to do"
+     ],
+     "rows": [
+      [
+       "Make sure tasks are rewarding",
+       "Some tasks give no satisfaction, such as running when you have always disliked it, or old hobbies when your interests have changed. Ask yourself whether the activity is worth doing and you just lack motivation, or whether it does not suit you. If it is not rewarding, swap in a substitute, for example fiction in place of biographies, and let your interests guide you."
+      ],
+      [
+       "Break down big tasks",
+       "Daunting tasks get avoided even when they would be rewarding. If picturing a task brings resistance or dread, split it into pieces, as small as it takes to begin, for example a tiny first preparation step. Momentum is very valuable."
+      ],
+      [
+       "Plan activities for specific times",
+       "Leaving the timing open, because of an uncertain schedule, a wish for flexibility or mixed feelings, offers an easy way out. Put it in the calendar, set an alert, avoid booking anything over it, and treat getting back to life as a real priority."
+      ],
+      [
+       "Make yourself accountable",
+       "Writing plans down and calendaring them makes you accountable to yourself. Telling someone else adds leverage. Choose a partner who is encouraging rather than faultfinding or punishing. Someone who joins you, for example walking together after work, helps you both stay consistent."
+      ],
+      [
+       "Focus on completing one task at a time",
+       "A long list can overwhelm: the first task feels small beside the nine still ahead. Remind yourself that right now your only job is the task in front of you. Giving it your full attention also raises its reward."
+      ],
+      [
+       "Address problematic thoughts",
+       "Thoughts can stop us starting a task or shrink the sense of accomplishment after it. Test unhelpful predictions and count every small step as an achievement. Chapter 4 covers this in depth."
+      ]
+     ]
+    },
+    {
+     "t": "callout",
+     "kind": "example",
+     "title": "Case: Steve and the garden",
+     "text": "Steve kept putting off his autumn garden cleanup, which had grown to raking, mowing, clearing vegetable beds and more. He listed the separate jobs and picked just one. After clearing the beds he kept going and finished several other items."
+    },
+    {
+     "t": "callout",
+     "kind": "example",
+     "title": "Case: Steve and the gym",
+     "text": "Steve noticed the thought that skipping the gym would not matter because it would probably not help. Remembering many times when the gym had lifted his mood, he went anyway and treated the workout as an experiment to see whether it helped."
+    },
+    {
+     "t": "p",
+     "text": "Other thoughts reduce the reward after finishing, for instance dismissing an easy task as nothing compared with the hard ones ahead. Treat even the smallest step in the right direction as an achievement."
+    },
+    {
+     "t": "p",
+     "text": "The author notes that people he treats often say having to report back to him makes them more likely to do their homework, which is a form of accountability."
+    }
+   ]
+  },
+  {
+   "id": "tracking-activities",
+   "title": "Tracking your activities",
+   "pages": "48-51",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Keeping a record of how you spend your time supports behavioural activation. The book provides a **Daily Activities form** (and notes that printable copies of its forms are available online from the publisher). Benefits of tracking:"
+    },
+    {
+     "t": "list",
+     "items": [
+      "Just watching your schedule can nudge you to do more.",
+      "You may spot time slots where rewarding activities could fit.",
+      "You can follow your progress over the coming weeks.",
+      "One form serves both for planning valued activities and for recording them."
+     ]
+    },
+    {
+     "t": "table",
+     "head": [
+      "Daily Activities form field",
+      "How it is used"
+     ],
+     "rows": [
+      [
+       "Today's Date",
+       "Date of the record"
+      ],
+      [
+       "Time",
+       "Hour-by-hour slots covering all 24 hours, from 5:00-6:00 a.m. through to 4:00-5:00 a.m."
+      ],
+      [
+       "Activity",
+       "What you did, or planned to do, in that hour"
+      ],
+      [
+       "Enjoyment (0-10)",
+       "How much pleasure the activity gave"
+      ],
+      [
+       "Importance (0-10)",
+       "How important or meaningful the activity was"
+      ],
+      [
+       "My Mood Rating for Today (0-10)",
+       "One overall mood score for the day"
+      ]
+     ]
+    },
+    {
+     "t": "callout",
+     "kind": "example",
+     "title": "Sample entry (original)",
+     "text": "7:00-8:00 p.m. | Walked to the plaza with my sister | Enjoyment 6 | Importance 7. Mood rating for the day: 5. Over several weeks, rows like this help show which activities lift mood."
+    }
+   ]
+  },
+  {
+   "id": "summary-homework",
+   "title": "Chapter summary and homework",
+   "pages": "49",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Behavioural activation is a simple and very effective way to return to life and improve mood. A systematic plan helps you weave rewarding activities into your days so they become more satisfying and enjoyable. The chapter also offered strategies for the obstacles that everyone meets."
+    },
+    {
+     "t": "p",
+     "text": "Later chapters fit well with behavioural activation, including breaking negative thought patterns, pushing through procrastination and practising self-care."
+    },
+    {
+     "t": "steps",
+     "items": [
+      "Track your activities on the Daily Activities form.",
+      "Follow the six-step plan. This week it may be enough to complete steps 1 to 4 and schedule activities for the next week.",
+      "Choose one or two activities per day, starting with easier ones.",
+      "Use the roadblock strategies to improve follow-through.",
+      "Keep picking activities from your list and scheduling them, and check from time to time that they match your values.",
+      "Add new activities and values to your list as they come to mind.",
+      "Enjoy it. This work is for your own benefit."
+     ]
+    }
+   ]
+  }
+ ],
+ "highYield": [
+  {
+   "text": "Depression leads to withdrawal from activities, which usually deepens the depression; the person's world shrinks.",
+   "page": 32
+  },
+  {
+   "text": "Wellbeing needs a balance of pleasure and mastery (Beck): enjoyable activities and those that give accomplishment.",
+   "page": 33
+  },
+  {
+   "text": "Avoidance gives short-term relief and low effort but long-term isolation and depression; engaging brings short-term anxiety and effort but long-term enjoyment and support.",
+   "page": 34
+  },
+  {
+   "text": "Two drivers of avoidance: immediate relief from dodging difficulty, and missing the activity's reward, which lowers motivation further.",
+   "page": 34
+  },
+  {
+   "text": "Lead with action: start rewarding activities before you feel like it; interest follows.",
+   "page": 34
+  },
+  {
+   "text": "The six steps: clarify values, identify activities, rate difficulty, plan order, schedule in a calendar, complete the activities.",
+   "page": 35
+  },
+  {
+   "text": "Values have no endpoint, often end in -ing, reflect self-concept, can be grand or modest, and are personal; goals and activities have an end.",
+   "page": 39
+  },
+  {
+   "text": "Choose activities likely to give enjoyment or accomplishment, include a range of difficulty, and never dismiss fun as frivolous.",
+   "page": 40
+  },
+  {
+   "text": "Rate difficulty relative to other activities, for example 1 easy, 2 moderate, 3 hard.",
+   "page": 40
+  },
+  {
+   "text": "Pick at least 5 to 10 activities to start, from varied life areas, to keep momentum.",
+   "page": 41
+  },
+  {
+   "text": "Schedule at a specific, well-suited time, plan at least a day ahead, and break big tasks into steps.",
+   "page": 41
+  },
+  {
+   "text": "Be fully present during activities to maximise reward and reduce worry.",
+   "page": 42
+  },
+  {
+   "text": "Values give rise to goals, which are reached through specific activities; work up through graded steps.",
+   "page": 43
+  },
+  {
+   "text": "When plans are missed, respond with self-compassion first, then use roadblock strategies.",
+   "page": 45
+  },
+  {
+   "text": "The Daily Activities form records each hour's activity with enjoyment and importance ratings (0-10) plus a daily mood rating (0-10).",
+   "page": 50
+  }
+ ],
+ "cases": [
+  {
+   "name": "Beth",
+   "page": 32,
+   "summary": "Overloaded by work, family and her mother's illness, Beth cut out exercise, reading, friends and lunches with coworkers to save energy. Her mood fell, she began to see herself as unable to cope with such activities, and she waited to feel better before becoming active again. Declining lunch brought relief each time, reinforcing her avoidance.",
+   "lesson": "Withdrawal and overextension with few enjoyable activities is a recipe for depression; avoidance is maintained by short-term relief and loss of reward."
+  },
+  {
+   "name": "Steve",
+   "page": 35,
+   "summary": "Steve, who recovered from depression through CBT, felt a relapse coming and used behavioural activation. He clarified relationship values, listed and rated activities, added self-care like gym and healthy eating, broke a daunting garden cleanup into single jobs, and tested his thought that the gym would not help.",
+   "lesson": "The six steps, graded activities, holistic thinking and roadblock strategies work together to turn values into action and prevent relapse."
+  }
+ ],
+ "techniques": [
+  {
+   "id": "c3-behavioural-activation",
+   "name": "Behavioural activation (six-step plan)",
+   "strand": "act",
+   "problems": [
+    "depression"
+   ],
+   "what": "A systematic plan to build rewarding, value-based activities into daily life. Acting first breaks avoidance and lets interest and mood follow.",
+   "how": [
+    "Clarify values for each life domain.",
+    "Identify life-giving activities for each value.",
+    "Rate each activity's difficulty.",
+    "Plan the order, picking at least 5 to 10 to start.",
+    "Schedule activities into a calendar.",
+    "Complete them, staying fully present."
+   ],
+   "page": 35,
+   "patient_en": "When we feel low, we tend to stop doing things, and that makes us feel even lower. In this approach we plan small, meaningful activities and do them even before we feel like it. Usually the good feelings come after the action, not before.",
+   "patient_tl": "Kapag malungkot po tayo, madalas tumitigil tayo sa mga gawain, at lalong bumibigat ang pakiramdam. Dito po, magpaplano tayo ng maliliit pero makabuluhang gawain at gagawin natin kahit hindi pa kayo ganado. Kadalasan po, sumusunod ang gaan ng loob pagkatapos kumilos, hindi bago."
+  },
+  {
+   "id": "c3-lead-with-action",
+   "name": "Lead with action",
+   "strand": "act",
+   "problems": [
+    "depression",
+    "procrastination"
+   ],
+   "what": "Start rewarding activities gradually without waiting for motivation, because action is more under our control than feeling and interest follows action.",
+   "how": [
+    "Notice when you are waiting to feel better before acting.",
+    "Pick one small rewarding activity anyway.",
+    "Do it and observe how your energy and interest change over time."
+   ],
+   "page": 34,
+   "patient_en": "It is natural to wait until we feel like doing something. But with low mood, that feeling may not come on its own. If we start small, like someone new to exercise, the motivation builds as we go.",
+   "patient_tl": "Natural lang po na hintayin nating ganahan bago kumilos. Pero kapag mababa ang mood, baka hindi po kusang dumating ang gana. Kung magsisimula tayo nang paunti-unti, parang nagsisimula sa exercise, unti-unting darating ang motivation."
+  },
+  {
+   "id": "c3-clarify-values",
+   "name": "Clarify values by life area",
+   "strand": "act",
+   "problems": [
+    "depression",
+    "general"
+   ],
+   "what": "Identify what matters to you in each life domain, because clear values make it easier to find rewarding activities.",
+   "how": [
+    "Look at your goals and the life domains they fall under.",
+    "Write what you value in each area on the Values & Activities form.",
+    "If stuck, list activities first and look for the values behind them."
+   ],
+   "page": 35,
+   "patient_en": "Let us think about what really matters to you in different parts of life, such as family, faith, work, health, home and leisure. These are your values. They help us choose activities that will feel worthwhile.",
+   "patient_tl": "Pag-isipan po natin kung ano talaga ang mahalaga sa inyo sa iba't ibang bahagi ng buhay, tulad ng pamilya, pananampalataya, trabaho, kalusugan, bahay at libangan. Ito po ang inyong mga values. Tutulungan tayo nitong pumili ng mga gawaing may saysay para sa inyo."
+  },
+  {
+   "id": "c3-life-giving-activities",
+   "name": "Identify life-giving activities",
+   "strand": "act",
+   "problems": [
+    "depression"
+   ],
+   "what": "List activities under each value that are likely to give enjoyment or accomplishment, across a range of difficulty, so there is real reward.",
+   "how": [
+    "Under each value, list activities you could do more often.",
+    "Check that each is likely to bring enjoyment or a sense of accomplishment.",
+    "Include easy ones and harder ones to grow toward.",
+    "Keep small or fun activities on the list; they count."
+   ],
+   "page": 39,
+   "patient_en": "Now we list activities that fit your values and that tend to make you feel good or proud of yourself. Include easy ones and harder ones for later. Fun activities matter too; enjoying life is part of getting better.",
+   "patient_tl": "Ngayon po, ililista natin ang mga gawaing tugma sa inyong values at nagbibigay ng saya o pakiramdam na may natapos kayo. Isama po natin ang madadali at ang mas mahirap para sa susunod. Mahalaga rin po ang mga masasayang gawain, bahagi iyan ng paggaling."
+  },
+  {
+   "id": "c3-rate-difficulty",
+   "name": "Rate difficulty and plan the order",
+   "strand": "act",
+   "problems": [
+    "depression",
+    "procrastination"
+   ],
+   "what": "Rate each activity relative to the others (1 easy, 2 moderate, 3 hard) and choose 5 to 10 to start, so you have a road map and keep momentum.",
+   "how": [
+    "Give each activity a 1, 2 or 3; guess if unsure.",
+    "Pick at least 5 to 10 activities to begin with, starting with easier ones.",
+    "Mix activities from different life areas.",
+    "Adjust the plan as you go."
+   ],
+   "page": 40,
+   "patient_en": "We will rate each activity as easy, medium or hard compared with the others. Then we pick a handful to start with, beginning with the easier ones. That way you always know what comes next.",
+   "patient_tl": "Bibigyan po natin ng marka ang bawat gawain: madali, katamtaman o mahirap, kumpara sa iba. Tapos pipili tayo ng ilan para simulan, uunahin ang madadali. Sa ganitong paraan, alam po ninyo palagi kung ano ang susunod."
+  },
+  {
+   "id": "c3-schedule-calendar",
+   "name": "Schedule activities into a calendar",
+   "strand": "act",
+   "problems": [
+    "depression",
+    "procrastination"
+   ],
+   "what": "Assign each activity a specific time that suits you, because specific plans are more likely to be completed than open-ended ones.",
+   "how": [
+    "Pick a time of day that fits you for each activity.",
+    "Plan at least a day ahead.",
+    "Schedule further ahead for things that need preparation.",
+    "Set an alert and avoid booking over the activity."
+   ],
+   "page": 41,
+   "patient_en": "We are more likely to do something if it has a set time. Let us put each activity in your calendar at a time that suits you, and set a reminder on your phone.",
+   "patient_tl": "Mas malamang po nating magawa ang isang bagay kung may takdang oras ito. Ilagay po natin ang bawat gawain sa kalendaryo sa oras na komportable kayo, at maglagay ng reminder sa cellphone."
+  },
+  {
+   "id": "c3-be-present",
+   "name": "Be fully present during activities",
+   "strand": "be",
+   "problems": [
+    "depression",
+    "worry"
+   ],
+   "what": "Set an intention to be fully in each activity, noticing sights, sounds and sensations, to gain the most reward and make worry less likely to take hold.",
+   "how": [
+    "Before starting, set the intention to be present.",
+    "Notice what you see, hear and feel.",
+    "When the mind drifts to other tasks, gently return to what you are doing."
+   ],
+   "page": 42,
+   "patient_en": "When you do your activity, try to really be there. Notice what you see, hear and feel. This helps you enjoy it more and gives worries less room.",
+   "patient_tl": "Habang ginagawa po ninyo ang gawain, subukan ninyong buong-buo kayong naroon. Pansinin ang nakikita, naririnig at nararamdaman. Mas mae-enjoy ninyo ito at mababawasan ang puwang ng pag-aalala."
+  },
+  {
+   "id": "c3-graded-steps",
+   "name": "Work progressively toward goals",
+   "strand": "act",
+   "problems": [
+    "depression",
+    "general"
+   ],
+   "what": "Turn a hard goal into a series of increasingly challenging activities, so early success builds the base for harder, more rewarding steps.",
+   "how": [
+    "Name the goal and its difficulty level.",
+    "Create an easier intermediate activity, such as a 15-minute workout before a 45-minute one.",
+    "Move up a level once the easier step feels manageable."
+   ],
+   "page": 44,
+   "patient_en": "If your goal feels too big, we can climb toward it in steps. We start with an easier version, and each success makes the next step more possible.",
+   "patient_tl": "Kung masyadong malaki po ang goal, aakyatin natin ito nang paisa-isang baitang. Uunahin natin ang mas madaling bersyon, at bawat tagumpay ay nagpapadali sa susunod na hakbang."
+  },
+  {
+   "id": "c3-values-goals-activities",
+   "name": "Link values, goals and activities",
+   "strand": "act",
+   "problems": [
+    "depression",
+    "general"
+   ],
+   "what": "Values give rise to goals, and goals are reached through specific, scheduled activities, so each activity can be traced back to what matters to the person.",
+   "how": [
+    "Name the value behind the goal you set in chapter 2.",
+    "Pick specific activities that move you toward that goal.",
+    "Ask how completing these activities will help you reach the goal.",
+    "Review from time to time that your activities still match your values."
+   ],
+   "page": 43,
+   "patient_en": "What matters to you gives rise to your goals, and your goals are reached through small, specific things you do. So each activity on your list is a step toward something you care about.",
+   "patient_tl": "Ang mahalaga po sa inyo ang pinagmumulan ng mga goal ninyo, at naaabot ang mga goal sa pamamagitan ng maliliit at tiyak na gawain. Kaya bawat gawain sa listahan ay hakbang papunta sa bagay na mahalaga sa inyo."
+  },
+  {
+   "id": "c3-think-holistically",
+   "name": "Think holistically across life areas",
+   "strand": "act",
+   "problems": [
+    "depression",
+    "general",
+    "stress"
+   ],
+   "what": "Life areas affect one another, so activities in one area can support progress in others.",
+   "how": [
+    "Look at your list across all life areas.",
+    "Ask how an activity in one area could help another, for example whether better eating could improve work.",
+    "Add activities that serve several areas at once.",
+    "Expect progress in different areas to reinforce each other."
+   ],
+   "page": 44,
+   "patient_en": "The parts of your life are connected. Sleeping better can help your relationships, and caring for your health can help your work. So we look for activities that help in more than one area.",
+   "patient_tl": "Magkakaugnay po ang mga bahagi ng buhay natin. Ang mas maayos na tulog ay makakatulong sa relasyon, at ang pag-aalaga sa kalusugan ay makakatulong sa trabaho. Kaya naghahanap tayo ng mga gawaing nakakatulong sa higit sa isang bahagi ng buhay."
+  },
+  {
+   "id": "c3-make-rewarding",
+   "name": "Make sure tasks are rewarding",
+   "strand": "act",
+   "problems": [
+    "depression"
+   ],
+   "what": "When tasks are not done, check whether they actually give satisfaction; replace activities that are not rewarding for you.",
+   "how": [
+    "Ask what incentive you have to do the task.",
+    "Decide whether motivation is low or the activity is simply not right for you.",
+    "Substitute an activity that suits your current interests."
+   ],
+   "page": 45,
+   "patient_en": "If an activity keeps getting skipped, maybe it is not really enjoyable for you anymore. That is fine. We can swap it for something that suits who you are now.",
+   "patient_tl": "Kung palaging nalalaktawan po ang isang gawain, baka hindi na talaga ito nakakatuwa para sa inyo. Okay lang po iyon. Puwede natin itong palitan ng mas bagay sa inyo ngayon."
+  },
+  {
+   "id": "c3-break-down-tasks",
+   "name": "Break down big tasks",
+   "strand": "act",
+   "problems": [
+    "procrastination",
+    "depression"
+   ],
+   "what": "Split daunting tasks into pieces small enough to start, since momentum from a first step often carries you further.",
+   "how": [
+    "Notice dread or resistance when imagining the task.",
+    "List the separate parts of the task.",
+    "Choose one piece, as small as needed, and start.",
+    "Continue if momentum builds."
+   ],
+   "page": 46,
+   "patient_en": "When a job feels too big, we cut it into tiny pieces. The first piece can be very small, like just getting your tools ready. Once you start, it often becomes easier to keep going.",
+   "patient_tl": "Kapag parang napakalaki po ng gawain, hahatiin natin ito sa maliliit na bahagi. Puwedeng napakaliit ng unang hakbang, tulad ng paghahanda lang ng gagamitin ninyo. Kapag nakapagsimula na, kadalasan mas madali nang ituloy."
+  },
+  {
+   "id": "c3-accountability",
+   "name": "Make yourself accountable",
+   "strand": "act",
+   "problems": [
+    "depression",
+    "procrastination"
+   ],
+   "what": "Increase follow-through by writing plans down and by telling, or doing activities with, a supportive person.",
+   "how": [
+    "Write plans down and put them in your calendar.",
+    "Choose an encouraging, non-critical accountability partner.",
+    "Tell them about an activity you have struggled with.",
+    "Where possible, do the activity together."
+   ],
+   "page": 47,
+   "patient_en": "It helps to tell someone kind about your plan, or to do it together. Choose someone who will cheer you on and not scold you if things do not go as planned.",
+   "patient_tl": "Nakakatulong po na sabihin ang plano sa isang mabait na tao, o gawin ito nang magkasama. Pumili po ng taong susuporta sa inyo at hindi kayo pagagalitan kung hindi matuloy."
+  },
+  {
+   "id": "c3-one-task",
+   "name": "Focus on one task at a time",
+   "strand": "act",
+   "problems": [
+    "depression",
+    "stress"
+   ],
+   "what": "When a list feels overwhelming, focus only on the current activity, which also increases its reward.",
+   "how": [
+    "Notice worry about the tasks still ahead.",
+    "Remind yourself that right now you only need to do this one thing.",
+    "Give full attention to the present task."
+   ],
+   "page": 47,
+   "patient_en": "If your list feels heavy, remember you only need to do the one thing in front of you right now. Giving it your full attention also makes it more satisfying.",
+   "patient_tl": "Kung mabigat po ang pakiramdam sa haba ng listahan, tandaan na isang bagay lang ang kailangan ninyong gawin ngayon. Kapag buo ang atensyon ninyo rito, mas nakakagaan din ito ng loob."
+  },
+  {
+   "id": "c3-test-thoughts",
+   "name": "Address problematic thoughts",
+   "strand": "think",
+   "problems": [
+    "depression",
+    "self-criticism"
+   ],
+   "what": "Catch thoughts that block action or shrink accomplishment, test them by doing the activity as an experiment, and count every small step.",
+   "how": [
+    "Notice thoughts like 'this won't help anyway'.",
+    "Recall past evidence, such as times the activity helped.",
+    "Do the activity as an experiment and observe the result.",
+    "Credit yourself for even the smallest step."
+   ],
+   "page": 48,
+   "patient_en": "Sometimes our mind says, it won't help anyway. Instead of believing it right away, let us treat the activity as an experiment and see what really happens. And every small step counts as a win.",
+   "patient_tl": "Minsan po sinasabi ng isip natin, wala rin namang mangyayari. Sa halip na paniwalaan agad, gawin po natin itong parang eksperimento at tingnan kung ano talaga ang mangyayari. At bawat maliit na hakbang ay panalo na po."
+  },
+  {
+   "id": "c3-activity-tracking",
+   "name": "Activity tracking with the Daily Activities form",
+   "strand": "act",
+   "problems": [
+    "depression"
+   ],
+   "what": "Record each hour's activity with enjoyment and importance ratings and a daily mood rating, to raise awareness, find open time and track progress.",
+   "how": [
+    "Write what you did in each hourly slot.",
+    "Rate enjoyment and importance from 0 to 10.",
+    "Give the whole day a mood rating from 0 to 10.",
+    "Use the same form to schedule upcoming valued activities and review progress over weeks."
+   ],
+   "page": 48,
+   "patient_en": "This sheet helps us see how you spend your day. For each hour, write what you did and score how enjoyable and how important it was. At the end of the day, rate your mood. Over time we will see what helps.",
+   "patient_tl": "Makikita po natin sa form na ito kung paano ninyo ginugugol ang araw. Sa bawat oras, isulat kung ano ang ginawa at bigyan ng marka kung gaano ito kasaya at kahalaga, mula 0 hanggang 10. Sa dulo ng araw, i-rate ang inyong mood. Sa paglipas ng panahon, makikita natin kung ano ang nakakatulong."
+  }
+ ],
+ "homework": [
+  {
+   "id": "c3h1",
+   "text": "Track your activities on the Daily Activities form, rating enjoyment, importance and daily mood.",
+   "page": 49
+  },
+  {
+   "id": "c3h2",
+   "text": "Work through the six-step plan; this week, completing steps 1 to 4 and scheduling activities for next week may be enough.",
+   "page": 49
+  },
+  {
+   "id": "c3h3",
+   "text": "Do one or two planned activities per day, starting with the easier ones.",
+   "page": 49
+  },
+  {
+   "id": "c3h4",
+   "text": "Use the roadblock strategies to improve your follow-through.",
+   "page": 49
+  },
+  {
+   "id": "c3h5",
+   "text": "Keep choosing and scheduling activities from your list, and check periodically that they fit your values.",
+   "page": 49
+  },
+  {
+   "id": "c3h6",
+   "text": "Add new activities and values to your list as they occur to you.",
+   "page": 49
+  },
+  {
+   "id": "c3h7",
+   "text": "Enjoy the process; this work is for you.",
+   "page": 49
+  }
+ ],
+ "glossary": [
+  {
+   "term": "Behavioural activation",
+   "def": "A systematic plan to build rewarding, value-based activities into life, breaking the avoidance that maintains depression.",
+   "page": 34
+  },
+  {
+   "term": "Pleasure and mastery",
+   "def": "Beck's terms for the two kinds of reward we need in balance: enjoyment and a sense of accomplishment.",
+   "page": 33
+  },
+  {
+   "term": "Avoidance",
+   "def": "Withdrawing from activities expected to be hard; it brings short-term relief but long-term isolation and worse mood.",
+   "page": 33
+  },
+  {
+   "term": "Lead with action",
+   "def": "Starting rewarding activities before motivation returns, trusting that interest will follow.",
+   "page": 34
+  },
+  {
+   "term": "Value",
+   "def": "Whatever matters to you; it is ongoing with no finish line, often phrased with -ing, and linked to who you want to be.",
+   "page": 39
+  },
+  {
+   "term": "Goal",
+   "def": "A target that arises from a value and is reached by completing specific activities; unlike a value, it has an end.",
+   "page": 43
+  },
+  {
+   "term": "Activity",
+   "def": "A specific action with an end, chosen to give enjoyment or accomplishment and to move you toward a goal.",
+   "page": 39
+  },
+  {
+   "term": "Life domain (life area)",
+   "def": "An area of life used to sort values: relationships, faith/meaning, education and work, physical health, responsibilities at home, recreation/leisure.",
+   "page": 37
+  },
+  {
+   "term": "Values & Activities form",
+   "def": "A worksheet listing two values per life area, each with up to three supporting activities.",
+   "page": 37
+  },
+  {
+   "term": "Difficulty rating",
+   "def": "A relative rating of how hard each activity feels, for example 1 easy, 2 moderate, 3 hard.",
+   "page": 40
+  },
+  {
+   "term": "Order of completion",
+   "def": "The sequence of at least 5 to 10 chosen activities that serves as a road map and protects momentum.",
+   "page": 41
+  },
+  {
+   "term": "Accountability partner",
+   "def": "An encouraging, non-critical person you tell about your plans or do activities with to boost follow-through.",
+   "page": 47
+  },
+  {
+   "term": "Daily Activities form",
+   "def": "An hour-by-hour log of activities rated for enjoyment and importance (0-10), with a daily mood rating (0-10).",
+   "page": 50
+  },
+  {
+   "term": "Thinking holistically",
+   "def": "Recognising that life areas affect one another, so progress in one tends to strengthen others.",
+   "page": 44
+  }
+ ],
+ "cards": [
+  {
+   "q": "Why does withdrawing from activities often worsen depression?",
+   "a": "It removes sources of pleasure and accomplishment, so mood drops further and the person's world shrinks.",
+   "page": 32
+  },
+  {
+   "q": "What two kinds of experience did Aaron T. Beck say we need?",
+   "a": "Pleasure and mastery: enjoyment and a sense of accomplishment, in balance.",
+   "page": 33
+  },
+  {
+   "q": "Give an example of an activity that provides both pleasure and mastery.",
+   "a": "Cooking can be both a pleasant creative experience and a necessary task that feeds the family.",
+   "page": 33
+  },
+  {
+   "q": "What are the short-term and long-term effects of declining an invitation?",
+   "a": "Short-term relief and low effort, but long-term isolation and depression.",
+   "page": 34
+  },
+  {
+   "q": "What are the short-term and long-term effects of accepting an invitation?",
+   "a": "Short-term anxiety and high effort, but long-term enjoyment and support.",
+   "page": 34
+  },
+  {
+   "q": "Name the two factors that drive avoidance.",
+   "a": "Immediate relief from dodging something difficult, and not experiencing the activity's reward, which lowers motivation further.",
+   "page": 34
+  },
+  {
+   "q": "Why is waiting to feel better before acting inefficient?",
+   "a": "Interest tends to follow action. Starting rewarding activities gradually, even without motivation, is the quicker path to feeling better.",
+   "page": 34
+  },
+  {
+   "q": "What point does the William James quote make?",
+   "a": "Action is more under our direct control than feeling, so by regulating action we can indirectly regulate feeling.",
+   "page": 35
+  },
+  {
+   "q": "List the six steps of behavioural activation.",
+   "a": "Clarify values, identify life-giving activities, rate difficulty, plan the order, schedule into a calendar, complete the activities.",
+   "page": 35
+  },
+  {
+   "q": "What should a patient do if they cannot identify their values?",
+   "a": "Skip ahead to listing activities; enjoyable activities can reveal values, which then suggest more activities.",
+   "page": 36
+  },
+  {
+   "q": "How do values differ from goals and activities?",
+   "a": "Values have no endpoint and continue indefinitely; goals and activities have an end.",
+   "page": 39
+  },
+  {
+   "q": "Is 'sign up for a pottery class' a value or an activity? Why?",
+   "a": "An activity, because it has an end. A value would be ongoing, often phrased with -ing, like 'being creative'.",
+   "page": 39
+  },
+  {
+   "q": "What are the six life areas on the Values & Activities form?",
+   "a": "Relationships, faith/meaning, education and work, physical health, responsibilities at home, and recreation/leisure.",
+   "page": 37
+  },
+  {
+   "q": "What makes an activity worth listing in step 2?",
+   "a": "A high chance of bringing enjoyment or a sense of accomplishment; otherwise there is no reward.",
+   "page": 39
+  },
+  {
+   "q": "Why include activities you cannot do yet?",
+   "a": "A range of difficulty, including activities to grow toward, gives room for progress.",
+   "page": 40
+  },
+  {
+   "q": "Why should fun not be dismissed in behavioural activation?",
+   "a": "Finding joy is a serious matter and one of the best ways to relieve depression.",
+   "page": 40
+  },
+  {
+   "q": "What scale does the author suggest for difficulty, and what matters most?",
+   "a": "1 easy, 2 moderate, 3 hard; the key is that activities are rated relative to each other.",
+   "page": 40
+  },
+  {
+   "q": "How many activities should be put in order to start, and why?",
+   "a": "At least 5 to 10, giving a road map so momentum is not lost deciding what to do next.",
+   "page": 41
+  },
+  {
+   "q": "Give two scheduling tips from step 5.",
+   "a": "Match the activity to your best time of day, and plan at least a day ahead. Also schedule far ahead for trips and break big tasks into steps.",
+   "page": 41
+  },
+  {
+   "q": "Why set an intention to be fully present during activities?",
+   "a": "It maximises the reward of the activity and makes it harder to get stuck in mind-sets like obsessive worry.",
+   "page": 42
+  },
+  {
+   "q": "How do values, goals and activities relate?",
+   "a": "Values give rise to goals, and goals are reached by planning and completing specific activities.",
+   "page": 43
+  },
+  {
+   "q": "A patient's goal is 45 minutes of exercise five times a week, rated difficulty 3. What would you suggest first?",
+   "a": "An intermediate step, such as a light 15-minute workout, so early success builds toward the harder goal.",
+   "page": 44
+  },
+  {
+   "q": "What is the first thing to remember when planned activities are not completed?",
+   "a": "Be compassionate with yourself; you are human and the work is hard.",
+   "page": 45
+  },
+  {
+   "q": "How can a patient tell a task needs breaking down?",
+   "a": "If imagining it brings resistance and dread, break it into smaller pieces, as small as needed to start.",
+   "page": 46
+  },
+  {
+   "q": "Why might leaving an activity's timing open-ended be a problem?",
+   "a": "It can give us an easy way out if we have mixed feelings; a calendar slot and alert increase commitment.",
+   "page": 46
+  },
+  {
+   "q": "What makes a good accountability partner?",
+   "a": "Someone encouraging who is not critical or punitive if a task is not done; ideally someone who might join the activity.",
+   "page": 47
+  },
+  {
+   "q": "How did Steve handle the thought that the gym would not help?",
+   "a": "He recalled times it had lifted his mood and treated the workout as an experiment.",
+   "page": 48
+  },
+  {
+   "q": "Name four advantages of tracking activities.",
+   "a": "It increases activity through awareness, reveals time for rewarding activities, tracks progress over weeks, and works for both scheduling and recording.",
+   "page": 48
+  },
+  {
+   "q": "What does the Daily Activities form ask you to rate?",
+   "a": "Enjoyment (0-10) and importance (0-10) for each hour's activity, plus an overall mood rating for the day (0-10).",
+   "page": 50
+  }
+ ],
+ "quiz": [
+  {
+   "q": "According to the chapter, what combination made Beth vulnerable to depression?",
+   "options": [
+    "Lack of sleep and poor diet",
+    "Being emotionally overextended with very few enjoyable activities",
+    "Conflict with her husband",
+    "Too many leisure activities and too few responsibilities"
+   ],
+   "answer": 1,
+   "why": "The book describes Beth's situation as overextension plus few enjoyable activities.",
+   "page": 33
+  },
+  {
+   "q": "Which pair did Beck describe as the experiences we need for wellbeing?",
+   "options": [
+    "Rest and relaxation",
+    "Insight and acceptance",
+    "Pleasure and mastery",
+    "Safety and control"
+   ],
+   "answer": 2,
+   "why": "The book cites Beck's phrase pleasure and mastery: enjoyment and accomplishment.",
+   "page": 33
+  },
+  {
+   "q": "A patient says eating lunch alone at her desk feels much better than joining colleagues. In the chapter's model, what is the likely long-term effect of continuing this?",
+   "options": [
+    "Isolation and depression",
+    "Enjoyment and support",
+    "Greater energy for the afternoon",
+    "Reduced anxiety in social situations over time"
+   ],
+   "answer": 0,
+   "why": "Declining gives short-term relief and low effort but long-term isolation and depression.",
+   "page": 34
+  },
+  {
+   "q": "Which is one of the two factors the book says drives avoidance?",
+   "options": [
+    "Lack of intelligence",
+    "Poor time management",
+    "Fear of failure inherited from parents",
+    "Not experiencing the reward of the activity, which lowers motivation further"
+   ],
+   "answer": 3,
+   "why": "The two drivers are immediate relief from avoiding and missing the activity's reward.",
+   "page": 34
+  },
+  {
+   "q": "A depressed patient says, 'I'll go back to my hobbies once I feel more motivated.' What is the best response based on the chapter?",
+   "options": [
+    "Agree and wait until mood improves",
+    "Suggest starting rewarding activities gradually now, since interest tends to follow action",
+    "Advise taking on all old hobbies at once",
+    "Recommend avoiding hobbies until therapy ends"
+   ],
+   "answer": 1,
+   "why": "Leading with action is the foundation of behavioural activation; motivation follows doing.",
+   "page": 34
+  },
+  {
+   "q": "What is the first step of behavioural activation?",
+   "options": [
+    "Schedule activities in a calendar",
+    "Rate the difficulty of activities",
+    "Clarify values for each life domain",
+    "Track activities hour by hour"
+   ],
+   "answer": 2,
+   "why": "Step 1 is clarifying values in the domain you want to change.",
+   "page": 35
+  },
+  {
+   "q": "Which statement about values in behavioural activation is correct?",
+   "options": [
+    "Values are the same for everyone",
+    "Values have an endpoint once achieved",
+    "Values must be grand to count",
+    "Values continue indefinitely and often end in -ing"
+   ],
+   "answer": 3,
+   "why": "The box says values have no endpoint, tend to end in -ing, and can be grand or modest and personal.",
+   "page": 39
+  },
+  {
+   "q": "Which of these is an activity rather than a value?",
+   "options": [
+    "Enroll in a weekend baking workshop",
+    "Being a loyal friend",
+    "Learning about the world",
+    "Enjoying nature"
+   ],
+   "answer": 0,
+   "why": "An activity has an end; the others are ongoing values phrased with -ing.",
+   "page": 39
+  },
+  {
+   "q": "A patient lists only activities they can already do easily. What does the chapter advise?",
+   "options": [
+    "That is ideal; avoid harder activities",
+    "Include a range of difficulty, including activities to grow toward",
+    "Remove the easy ones as trivial",
+    "Only list hard activities to challenge yourself"
+   ],
+   "answer": 1,
+   "why": "The book recommends a range of difficulty and says no progress is too trivial.",
+   "page": 40
+  },
+  {
+   "q": "On the author's suggested difficulty scale, what does a rating of 2 mean?",
+   "options": [
+    "Easy",
+    "Impossible",
+    "Moderate",
+    "Hard"
+   ],
+   "answer": 2,
+   "why": "The scale is 1 easy, 2 moderate, 3 hard, rated relative to each other.",
+   "page": 40
+  },
+  {
+   "q": "In step 4, how many activities should the patient at least place in order to get started?",
+   "options": [
+    "5 to 10",
+    "1 to 2",
+    "The entire list",
+    "20 or more"
+   ],
+   "answer": 0,
+   "why": "Pick at least 5 to 10 to create a road map and maintain momentum.",
+   "page": 41
+  },
+  {
+   "q": "A night-owl patient plans to exercise at 5 a.m. daily and keeps missing it. Which step-5 principle applies?",
+   "options": [
+    "Plan at least a week in advance",
+    "Only schedule activities on weekends",
+    "Never schedule exercise",
+    "Match the activity to the best time of day for you"
+   ],
+   "answer": 3,
+   "why": "Step 5 advises matching activities to the time of day that sets you up for success.",
+   "page": 41
+  },
+  {
+   "q": "A patient keeps postponing cleaning out a cluttered garage and feels dread when picturing it. What does the chapter suggest?",
+   "options": [
+    "Replace it with an unrelated task",
+    "Break it into very small pieces and start with one",
+    "Wait for a free weekend to do it all at once",
+    "Ask someone else to do it"
+   ],
+   "answer": 1,
+   "why": "Dread and resistance signal a task should be broken down, as small as needed to start.",
+   "page": 46
+  },
+  {
+   "q": "When choosing an accountability partner, what quality matters most according to the book?",
+   "options": [
+    "They are an expert in CBT",
+    "They live nearby",
+    "They are encouraging and not critical or punitive",
+    "They will strictly penalise missed tasks"
+   ],
+   "answer": 2,
+   "why": "The book advises choosing someone supportive, not critical or punitive.",
+   "page": 47
+  },
+  {
+   "q": "Halfway through a list of ten planned activities, a patient feels overwhelmed by the rest. What does the chapter recommend?",
+   "options": [
+    "Focus only on the task at hand",
+    "Cancel the remaining activities",
+    "Do all remaining tasks quickly",
+    "Add more tasks to build tolerance"
+   ],
+   "answer": 0,
+   "why": "Remind yourself the only thing to do now is the current task; this also increases its reward.",
+   "page": 47
+  },
+  {
+   "q": "After finishing a short walk, a patient says, 'That was nothing, wait until the hard stuff.' What is the chapter's guidance?",
+   "options": [
+    "Agree that easy tasks do not count",
+    "Skip easy tasks in future",
+    "Move straight to difficulty 3 activities",
+    "Treat even the smallest step as an achievement"
+   ],
+   "answer": 3,
+   "why": "Thoughts that minimise accomplishment reduce reward; every step counts.",
+   "page": 48
+  },
+  {
+   "q": "Which fields appear on the Daily Activities form?",
+   "options": [
+    "Situation, thought, emotion, alternative thought",
+    "Time, activity, enjoyment (0-10), importance (0-10), plus a daily mood rating",
+    "Goal, value, deadline, outcome",
+    "Trigger, urge, behaviour, consequence"
+   ],
+   "answer": 1,
+   "why": "The form lists hourly time slots, activity, enjoyment and importance ratings, and a mood rating for the day.",
+   "page": 50
+  },
+  {
+   "q": "Steve wanted to improve relationships but realised he was more agreeable after going to the gym and eating well. This illustrates which principle?",
+   "options": [
+    "Focus on one task at a time",
+    "Lead with action",
+    "Think holistically: life areas affect one another",
+    "Make tasks rewarding"
+   ],
+   "answer": 2,
+   "why": "Life domains intersect; progress in one area, like physical health, supports others.",
+   "page": 44
+  }
+ ],
+ "tagalog": {
+  "title": "Pagkilos para Gumaan ang Loob (Behavioral Activation)",
+  "points": [
+   "Kapag may depression, madalas tayong umiiwas sa mga gawain dahil pagod at walang gana, pero lalo nitong pinabibigat ang pakiramdam.",
+   "Kailangan natin ng balanse ng saya at pakiramdam na may natapos, ang tinatawag na pleasure and mastery.",
+   "Ang pag-iwas ay nagbibigay ng ginhawa ngayon, pero sa katagalan ay humahantong sa pag-iisa at mas malalim na kalungkutan.",
+   "Hindi kailangang hintayin ang gana; kumilos muna nang paunti-unti at susunod ang interes at sigla.",
+   "Anim na hakbang: alamin ang values, maglista ng gawain, i-rate ang hirap, ayusin ang pagkakasunod, ilagay sa kalendaryo, at gawin nang nakatutok sa kasalukuyan.",
+   "Ang values ay walang katapusan at sumasalamin sa kung anong klaseng tao ang gusto nating maging; ang goals at gawain ay may katapusan.",
+   "Magsimula sa madadali at umakyat nang paunti-unti patungo sa mas mahihirap na goal.",
+   "Kapag hindi natuloy ang plano, maging mabait sa sarili, saka gamitin ang mga paraan tulad ng paghahati ng malaking gawain at paghanap ng kasama.",
+   "Itala ang mga gawain bawat oras, bigyan ng marka ang saya at halaga mula 0 hanggang 10, at i-rate ang mood sa araw-araw."
+  ],
+  "phrases": [
+   {
+    "en": "When we feel low, we often stop doing things. Let us gently start again, one small step at a time.",
+    "tl": "Kapag mabigat po ang pakiramdam, madalas tumitigil tayo sa mga gawain. Dahan-dahan po tayong magsimula ulit, paisa-isang maliit na hakbang."
+   },
+   {
+    "en": "You do not need to wait until you feel like it. Often the good feeling comes after we act.",
+    "tl": "Hindi po kailangang hintayin na ganahan kayo. Kadalasan, dumarating ang gaan ng loob pagkatapos kumilos."
+   },
+   {
+    "en": "What matters most to you in your family life?",
+    "tl": "Ano po ang pinakamahalaga sa inyo pagdating sa pamilya?"
+   },
+   {
+    "en": "Let us think of activities that make you happy or make you feel you accomplished something.",
+    "tl": "Mag-isip po tayo ng mga gawaing nagpapasaya sa inyo o nagbibigay ng pakiramdam na may natapos kayo."
+   },
+   {
+    "en": "On a scale of 1 to 3, how hard does this activity feel for you right now?",
+    "tl": "Mula 1 hanggang 3 po, gaano kahirap ang gawaing ito para sa inyo ngayon?"
+   },
+   {
+    "en": "What day and time would work best for you to do this?",
+    "tl": "Anong araw at oras po ang pinakamainam para gawin ninyo ito?"
+   },
+   {
+    "en": "This task looks big. What is the smallest first step you could take?",
+    "tl": "Mukhang malaki po ang gawaing ito. Ano po ang pinakamaliit na unang hakbang na kaya ninyong gawin?"
+   },
+   {
+    "en": "It is okay if you missed some plans. This work is hard, so please be kind to yourself.",
+    "tl": "Okay lang po kung may hindi natuloy. Mahirap po talaga ito, kaya maging mabait kayo sa sarili ninyo."
+   },
+   {
+    "en": "Is there someone supportive you could tell about your plan, or who could join you?",
+    "tl": "May kakilala po ba kayong supportive na puwede ninyong sabihan ng plano, o puwedeng sumama sa inyo?"
+   },
+   {
+    "en": "Each hour, write what you did and rate how enjoyable and how important it was from 0 to 10.",
+    "tl": "Sa bawat oras po, isulat kung ano ang ginawa ninyo at bigyan ng marka mula 0 hanggang 10 kung gaano ito kasaya at kahalaga."
+   },
+   {
+    "en": "At the end of the day, please rate your overall mood from 0 to 10.",
+    "tl": "Sa dulo po ng araw, i-rate ninyo ang inyong mood mula 0 hanggang 10."
+   },
+   {
+    "en": "Every small step counts. Finishing that was already a win.",
+    "tl": "Mahalaga po ang bawat maliit na hakbang. Panalo na po ang natapos ninyo."
+   }
+  ]
+ },
+ "extras": {
+  "lifeAreas": [
+   {
+    "id": "relationships",
+    "name": "Relationships",
+    "exampleValues": [
+     "Being a supportive sibling",
+     "Staying close to old friends",
+     "Showing affection to my spouse"
+    ],
+    "exampleActivities": [
+     "Call my sister on Sunday evening",
+     "Message a college friend to set up merienda",
+     "Cook my spouse's favourite ulam on Friday",
+     "Join my family for Sunday mass and lunch"
+    ]
+   },
+   {
+    "id": "faith-meaning",
+    "name": "Faith/Meaning",
+    "exampleValues": [
+     "Growing in my faith",
+     "Helping people in need"
+    ],
+    "exampleActivities": [
+     "Attend a weekly prayer meeting",
+     "Spend ten minutes in quiet reflection each morning",
+     "Volunteer at a parish feeding programme"
+    ]
+   },
+   {
+    "id": "education-work",
+    "name": "Education and Work",
+    "exampleValues": [
+     "Learning new skills",
+     "Doing careful, useful work",
+     "Supporting my coworkers"
+    ],
+    "exampleActivities": [
+     "Read one article in my field each week",
+     "Finish one overdue report section",
+     "Have lunch with a colleague",
+     "Sign up for an online short course"
+    ]
+   },
+   {
+    "id": "physical-health",
+    "name": "Physical Health",
+    "exampleValues": [
+     "Keeping my body strong",
+     "Eating nourishing food"
+    ],
+    "exampleActivities": [
+     "Take a 15-minute walk after dinner",
+     "Prepare a home-cooked lunch to bring to work",
+     "Go to bed by 10:30 p.m.",
+     "Join a Zumba class on Saturday"
+    ]
+   },
+   {
+    "id": "home-responsibilities",
+    "name": "Responsibilities at Home",
+    "exampleValues": [
+     "Keeping a calm, orderly home",
+     "Managing family finances responsibly"
+    ],
+    "exampleActivities": [
+     "Sort the laundry for 20 minutes",
+     "Pay the electric bill online",
+     "Clear one kitchen drawer"
+    ]
+   },
+   {
+    "id": "recreation-leisure",
+    "name": "Recreation/Leisure",
+    "exampleValues": [
+     "Enjoying music",
+     "Exploring new places",
+     "Being creative"
+    ],
+    "exampleActivities": [
+     "Play guitar for 15 minutes",
+     "Visit a nearby beach with family",
+     "Try a new recipe for fun",
+     "Watch a favourite film with a friend"
+    ]
+   }
+  ],
+  "roadblocks": [
+   {
+    "problem": "Planned activities did not get done at all",
+    "fix": "First be compassionate with yourself; you are human and the work is hard. Then set up conditions for success rather than relying on willpower and self-criticism."
+   },
+   {
+    "problem": "Struggling to pinpoint values in step 1",
+    "fix": "Do not get stuck; move to listing activities, then look at what they reveal about your values."
+   },
+   {
+    "problem": "Reluctance to put activities in a calendar",
+    "fix": "Try it and see; people usually complete tasks more when a specific time is set aside."
+   },
+   {
+    "problem": "The task gives no satisfaction or interests have changed",
+    "fix": "Check your incentive; if the activity is not right for you, substitute one that is rewarding and follow your heart."
+   },
+   {
+    "problem": "The task feels daunting or brings dread",
+    "fix": "Break it into pieces small enough to start, even a tiny first step, and let momentum build."
+   },
+   {
+    "problem": "No set time, leaving an easy way out",
+    "fix": "Schedule a specific time, set an alert, avoid scheduling over it, and make getting back to life a priority."
+   },
+   {
+    "problem": "Struggling to follow through alone",
+    "fix": "Write plans down and tell an encouraging, non-critical accountability partner, or do the activity with someone."
+   },
+   {
+    "problem": "Feeling overwhelmed by the many tasks still ahead",
+    "fix": "Focus only on the task you are doing now; this also increases its reward."
+   },
+   {
+    "problem": "Thoughts that block action or minimise accomplishment",
+    "fix": "Recall contrary evidence, treat the activity as an experiment, count every small step as an achievement, and see chapter 4."
+   }
+  ],
+  "activationSteps": [
+   "Clarify values for each life domain.",
+   "Identify life-giving activities for each value.",
+   "Rate the difficulty of each activity.",
+   "Plan the order of completion.",
+   "Schedule activities into a calendar.",
+   "Complete the activities, being fully present."
+  ],
+  "logFields": [
+   "Today's Date",
+   "Time",
+   "Activity",
+   "Enjoyment (0-10)",
+   "Importance (0-10)",
+   "My Mood Rating for Today (0-10)"
+  ]
+ }
+}

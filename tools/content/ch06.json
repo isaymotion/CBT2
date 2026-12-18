@@ -1,0 +1,1443 @@
+{
+ "n": 6,
+ "title": "Maintain Mindfulness",
+ "short": "Mindfulness",
+ "pages": "86-103",
+ "strapline": "Bring open, accepting attention to the present moment, through formal meditation and everyday activities, to ease worry, rumination and needless struggle.",
+ "objectives": [
+  "After this chapter you can define mindfulness by its two core features, presence and acceptance, and explain the two mental habits it counters.",
+  "After this chapter you can distinguish acceptance from apathy or giving up, using Matt's bedtime example.",
+  "After this chapter you can name mindfulness-based treatments (MBCT, ACT, Acceptance-Based Behavioral Therapy, MBSR) and the four ways mindfulness helps.",
+  "After this chapter you can guide a patient through a first five-minute sitting meditation and normalise common early reactions.",
+  "After this chapter you can coach mindful awareness in daily activities using the six principles, including mindful walking.",
+  "After this chapter you can answer the seven common myths about mindfulness."
+ ],
+ "sections": [
+  {
+   "id": "introduction",
+   "title": "The third wave of CBT",
+   "pages": "86",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Mindfulness is described as the **third wave** of CBT, alongside the cognitive and behavioural practices. Over recent decades it has become a powerful way to stay balanced while handling difficult emotions."
+    },
+    {
+     "t": "callout",
+     "kind": "example",
+     "title": "Case: Matt (part 1)",
+     "text": "Matt has spent several nights teaching his baby daughter to fall asleep in her crib instead of being rocked. She keeps babbling and then crying after he settles her. Each time he goes back in he is irritated, showing his annoyance with an eye-roll and a clenched jaw in the dark, impatient to get back to his TV show. Teaching point: his struggle with how the night 'should' go adds frustration on top of a hard situation."
+    }
+   ]
+  },
+  {
+   "id": "what-is-mindfulness",
+   "title": "What is mindfulness?",
+   "pages": "87",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Watching the mind reveals two strong tendencies:"
+    },
+    {
+     "t": "steps",
+     "items": [
+      "**Being elsewhere.** The mind mostly dwells on what has already happened or what might happen, so our well-being is shaped by things that have little to do with the present moment.",
+      "**Constant judging.** The mind keeps rating reality as good or bad depending on whether things go our way, clinging to what we like and pushing away what we dislike."
+     ]
+    },
+    {
+     "t": "p",
+     "text": "Both are part of being human, but both can cause needless suffering:"
+    },
+    {
+     "t": "list",
+     "items": [
+      "Focusing on the future breeds worry and anxiety, usually about things that never happen.",
+      "Ruminating on the past brings distress and regret about things we can no longer control.",
+      "We miss the unrepeatable experience of each moment: the people with us, natural beauty, and the sights and sounds that are here now.",
+      "Sorting everything into helpful or hostile leads us to resist things we dislike even when resistance is useless. Shouting at a downpour will not end it and only leaves us more worked up."
+     ]
+    },
+    {
+     "t": "callout",
+     "kind": "key",
+     "title": "The antidote",
+     "text": "Mindfulness counters both habits. Its two core features are **presence** and **acceptance**."
+    }
+   ]
+  },
+  {
+   "id": "presence",
+   "title": "Presence",
+   "pages": "88-89",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Mindfulness simply means bringing awareness to the present. Washing dishes? Be with the dishes. On the commute? Be on the commute. In a quarrel with your partner, or making up afterwards? Stay fully inside that moment."
+    },
+    {
+     "t": "p",
+     "text": "A common objection is 'I already know I am walking the dog.' But mindfulness goes beyond knowing what we are doing. It is a deliberate, deeper connection with the experience: the colour of the sky, the ground underfoot, the dog's sounds, the tugs on the leash. It opens awareness to parts of experience we usually miss."
+    },
+    {
+     "t": "p",
+     "text": "Mindfulness does not add an extra task: whatever you are doing is already enough to be present with. Some worry that being mindful while driving would be distracting or unsafe. The reverse is true: attention anchored in the task makes us safer and less easily distracted."
+    },
+    {
+     "t": "list",
+     "items": [
+      "**Benefit 1:** we get more out of life instead of going through life on autopilot, finding richness even in routine activities.",
+      "**Benefit 2:** while present, we are not ruminating on the past or fearing the future, a major reason mindfulness reduces anxiety and depression."
+     ]
+    },
+    {
+     "t": "callout",
+     "kind": "example",
+     "title": "The author's walk home",
+     "text": "Walking home from the train, the author began imagining one of his children becoming gravely ill and felt anxious and low as if it were already true. When he noticed and returned to the present, he saw what was actually there: the evening light, birds in flight, grass and sky, and children who as far as he knew were healthy. He did not have to live in the tragic fantasy. Much unhappiness comes from things that are not real in this moment."
+    },
+    {
+     "t": "callout",
+     "kind": "box",
+     "title": "Quotation: Chögyam Trungpa",
+     "text": "The chapter quotes Chögyam Trungpa (Shambhala: The Sacred Path of the Warrior), whose point is that the present moment of your life is always the right occasion to be fully here."
+    }
+   ]
+  },
+  {
+   "id": "acceptance",
+   "title": "Acceptance",
+   "pages": "89-90",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "The second core feature is **acceptance**: welcoming our experience as it happens, without pushing it away."
+    },
+    {
+     "t": "callout",
+     "kind": "example",
+     "title": "Case: Matt (part 2)",
+     "text": "After a few miserable nights, Matt tried letting the night unfold however it would, doing his best to help his daughter sleep while releasing his grip on exactly when that happened. When she cried, he took a calming breath and, instead of 'I hate this', told himself 'Right now, this is how things are.' He then noticed what that meant: standing by his beloved daughter, a tiny back under his palm, hearing her breathing slow. He was not cold, hungry, thirsty or in danger, and she was healthy, just not asleep yet."
+    },
+    {
+     "t": "p",
+     "text": "Matt's story shows key corollaries of acceptance:"
+    },
+    {
+     "t": "list",
+     "items": [
+      "**We still have preferences.** Matt still wanted her to sleep quickly and wanted his evening. Acceptance meant holding these preferences lightly and not treating her wakefulness as wrongdoing.",
+      "**We keep doing what is sensible.** He did not abandon the bedtime routine he and his wife agreed on. He kept it, offering predictability and consistency, while recognising he could not control her sleep.",
+      "**Stopping the fight relieves stress.** When we stop battling how things are, a large share of our stress falls away.",
+      "**Acceptance is not apathy.** It lets us respond appropriately to the facts."
+     ]
+    },
+    {
+     "t": "callout",
+     "kind": "example",
+     "title": "The author's difficult supervisor",
+     "text": "Early in his career the author spent a lot of mental energy trying to make sense of an unreasonable supervisor. Once he accepted that she could simply be difficult, her behaviour did not change, but he stopped being surprised by it. That acceptance also made it clear he needed to find a job elsewhere, which shows the difference between acceptance and apathy."
+    }
+   ]
+  },
+  {
+   "id": "benefits",
+   "title": "Benefits of mindfulness and treatments that use it",
+   "pages": "91-92",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Mindfulness training helps a wide range of conditions. A partial list:"
+    },
+    {
+     "t": "list",
+     "items": [
+      "Anxiety",
+      "Attention deficit/hyperactivity disorder (ADHD)",
+      "Chronic pain",
+      "Depression",
+      "Eating disorders",
+      "Excessive anger",
+      "Insomnia",
+      "Obsessive-compulsive disorder (OCD)",
+      "Relationship difficulties",
+      "Smoking cessation",
+      "Stress"
+     ]
+    },
+    {
+     "t": "table",
+     "head": [
+      "Treatment",
+      "Developers",
+      "Key points from the chapter"
+     ],
+     "rows": [
+      [
+       "Mindfulness-based cognitive therapy (MBCT)",
+       "Zindel Segal, John Teasdale, Mark Williams",
+       "One of the first to combine mindfulness with CBT, for depression. Attending to inner experience helps detect early warning signs such as unrealistic negative automatic thoughts. Combines traditional CBT for depression with mindfulness to prevent relapse; teaches noticing problem thoughts and relating to them as just thoughts, not things we must react to. In a study by Teasdale, Segal, Williams and colleagues of people with recurrent depression, MBCT cut relapse risk by nearly half compared with other treatments (for example antidepressants or other therapies)."
+      ],
+      [
+       "Acceptance and Commitment Therapy (ACT)",
+       "Steven Hayes",
+       "Strong research support for depression, anxiety and chronic pain, among others. Accepting experience in the service of committing to action that fits our values."
+      ],
+      [
+       "Acceptance-Based Behavioral Therapy",
+       "Susan Orsillo and Lizabeth Roemer",
+       "Closely related to ACT; designed for generalized anxiety disorder."
+      ],
+      [
+       "Best-tested treatment for borderline personality disorder",
+       "Not named in the chapter",
+       "Includes a strong mindfulness component to help with handling the intense emotion that is part of this hard-to-treat condition."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "how-mindfulness-helps",
+   "title": "How mindfulness helps",
+   "pages": "92",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Mechanism",
+      "What happens"
+     ],
+     "rows": [
+      [
+       "Greater awareness of thoughts and emotions",
+       "Paying attention and opening to reality helps us know ourselves, gives space to see how we think and feel, and because we accept reality we do not deny our own experience."
+      ],
+      [
+       "Better control of emotions",
+       "Awareness lets us interrupt unhelpful trains of thought such as rumination and resentment; a present focus is calming and loosens runaway emotion."
+      ],
+      [
+       "A different relationship with thoughts",
+       "Letting thoughts come and go during practice teaches us to give them less weight: they are ideas the mind makes, not necessarily meaningful."
+      ],
+      [
+       "Decreased reactivity",
+       "We become less driven by habitual reactions and gain a pause before acting on impulse, time to choose a response that fits our goals and values."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "formal-practice",
+   "title": "Formal mindfulness practices",
+   "pages": "93-94",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Mindfulness is a habit built by practice. There are two categories: **formal practices** designed specifically to train mindful awareness, and **mindfulness in everyday activities**."
+    },
+    {
+     "t": "p",
+     "text": "The most common formal technique is **sitting meditation**: choose a focus for a set time and open to the experience moment by moment. The breath is the usual focus because it is always with us and always in the present. Attention will inevitably drift to other times and places, or into rating our performance or deciding if meditation suits us. All we do then is come back to the chosen focus as soon as we see we have wandered, without criticising the mind for wandering. That return is the essence of meditation."
+    },
+    {
+     "t": "list",
+     "items": [
+      "**Body scan meditation:** focus on bodily sensations.",
+      "**Sounds:** focus on ambient sounds.",
+      "**Loving-kindness meditation:** wishes of health and contentment for ourselves and others.",
+      "**Yoga and tai chi:** more active formal practices."
+     ]
+    },
+    {
+     "t": "p",
+     "text": "In yoga we can notice the physical sensations of each pose and the breath timed with movement. We can also practise accepting discomfort in hard poses, then choose to stay and breathe with it or change position if needed. Awareness and acceptance make choice possible."
+    },
+    {
+     "t": "callout",
+     "kind": "box",
+     "title": "Quotation: Pema Chödrön",
+     "text": "The chapter quotes the meditation teacher Pema Chödrön. Her point: meditation shows how often we run from the present moment and avoid being here as we are, and the aim is simply to see this, not to treat it as a problem."
+    }
+   ]
+  },
+  {
+   "id": "start-meditating",
+   "title": "How to start meditating",
+   "pages": "94-96",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Meditation is simple in idea but usually not easy in practice. When we sit down, the mind often finds other things to do. Common early reactions:"
+    },
+    {
+     "t": "list",
+     "items": [
+      "Mild boredom",
+      "Frustration",
+      "Wanting to stop",
+      "Suddenly remembering tasks you meant to do",
+      "A flood of thoughts competing for attention"
+     ]
+    },
+    {
+     "t": "callout",
+     "kind": "key",
+     "title": "These reactions are normal",
+     "text": "Keep going, and hold three ideas in mind. **You are not failing at it:** drifting off again and again is normal; meditation is simply finding your focus again each time, and self-critical thoughts need not be believed. **Do not aim to get good at it:** judging your performance makes the practice punishing and disappointing; the point is to stay with the present and release judgements. **Do not cling to an expected result:** you may hope for a clear, settled mind, but you never know what a session will bring; practise welcoming whatever happens."
+    },
+    {
+     "t": "steps",
+     "items": [
+      "Choose a time of day when you are awake and alert.",
+      "Pick a quiet spot free of interruptions, with your phone and other distractions out of reach.",
+      "Sit wherever is comfortable: floor, chair or elsewhere. On the floor, a blanket or yoga block under the hips can make it easier.",
+      "Keep your eyes closed, or open with a lowered gaze on the floor a few feet ahead.",
+      "You can follow a recording; without one, set a timer and keep it where you cannot see it. Five minutes is a good starting length.",
+      "Feel the sensations of breathing, staying with each full inhale and exhale.",
+      "Whenever you catch your mind drifting, guide it back to the breath.",
+      "If you prefer guided practice, many apps and free online meditations exist; the book names Aura and Insight Timer as free apps for iOS and Android."
+     ]
+    },
+    {
+     "t": "callout",
+     "kind": "caution",
+     "title": "Keep a light touch",
+     "text": "Meditation is for your benefit. Do not let it become one more item on a to-do list."
+    }
+   ]
+  },
+  {
+   "id": "mindfulness-in-action",
+   "title": "Mindfulness in action",
+   "pages": "96-102",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "The second category happens during everyday activities, which is exactly how Matt changed his relationship with bedtime. We bring attention to whatever we are doing and open to the experience as fully as we can."
+    },
+    {
+     "t": "callout",
+     "kind": "example",
+     "title": "Case: Ben",
+     "text": "Ben cycles in a very hilly area and realised he spent about half of each ride hating the climbs and worrying he would not reach the top, though in 10 years that had never happened. This spoiled even the easy stretches. He began attending to each part of the ride with interest rather than resistance. He enjoyed the easy parts more, let the climbs be hard without fighting them, and when anxious thoughts came he took them less seriously, as thoughts rather than accurate predictions."
+    },
+    {
+     "t": "p",
+     "text": "Six principles for mindful awareness in daily activities:"
+    },
+    {
+     "t": "steps",
+     "items": [
+      "Focus on what the senses pick up, such as sights and sounds, and also on thoughts, feelings and bodily sensations.",
+      "Open up to the present, allowing experience to be as it is instead of resisting it.",
+      "Bring a **beginner's mind**, as if doing or seeing this for the first time, and drop expectations of how it will be.",
+      "Do not hurry on to the next thing; give the activity its natural pace.",
+      "Watch for the pull to keep what is pleasant and be rid of what is not.",
+      "Let thoughts drift in and out as only thoughts, without being swept away by them or battling them."
+     ]
+    },
+    {
+     "t": "callout",
+     "kind": "box",
+     "title": "Bringing mindful awareness to your daily routines",
+     "text": "Any activity can be a focus. **Showering:** water on the skin and its sound, the warm damp air, feet on the floor, the scent of soap. **Grooming** (shaving, combing, brushing teeth): these feel like chores, but anyone who could not do them for a while, for example after oral surgery, knows the pleasure of doing them again; take your time as if for the first time. **Being outdoors:** picture yourself as a newcomer to this planet and take in the sky, air, birds and trees as something strange and wonderful. **Eating:** colour, aroma, taste, texture, chewing and swallowing, savoured as though it were all new to you. **Reading:** the feel, smell and weight of the book, the pages turning, the sense of settling in. **Listening to someone:** their eyes, tone of voice and shifts of emotion, as if meeting them for the first time. **Going to bed:** let go of past nights' sleep and open to this one; feel the body sink into the mattress and the mattress support you, the pillow and blanket, sounds inside and outside, and the breath."
+    },
+    {
+     "t": "callout",
+     "kind": "box",
+     "title": "Mindful walking",
+     "text": "A simple way to begin practising in action is a walk taken with extra attention and curiosity. You might tune in to: the firmness of the ground; the mechanics of balance and stepping (swinging arms, each foot pushing off, working leg and back muscles); the sounds you make, such as breath and footfalls; sounds around you, like birds, traffic and wind in the trees; sights, including familiar places you never really looked at; scents in the air; breeze and sunshine on the skin; the angle, strength and colours of the light; and the character of the sky. The same approach suits any experience, from the plain to the sublime."
+    }
+   ]
+  },
+  {
+   "id": "myths",
+   "title": "Mindfulness myths",
+   "pages": "97-101",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Many people object to mindfulness at first, and these objections can stop them from practising. Most come from misunderstanding what being mindful means."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Myth",
+      "What the chapter says"
+     ],
+     "rows": [
+      [
+       "It is religious or cultish.",
+       "It features in some religious traditions, but simply being present in our lives belongs to no faith and can be practised without any religious, mystical or New Age commitment. It does not conflict with religion either; it can help us live out our own beliefs and values more fully."
+      ],
+      [
+       "It is unscientific.",
+       "Many careful studies, with more every year, show benefits for conditions such as anxiety and depression, and it has even been linked to changes in the brain."
+      ],
+      [
+       "It means living in our heads.",
+       "The word misleads. Mindfulness is connecting with basic experience and letting go of the stories we wrap around it, being aware and open."
+      ],
+      [
+       "It means giving up trying to improve the world.",
+       "Acceptance here means not denying reality and seeing a situation as it is. That can spark change, for example accepting that poverty exists in our community and acting to reduce it."
+      ],
+      [
+       "It is weakness.",
+       "Letting go is difficult. Giving up habits of brooding over the past and dreading the future takes effort and determination; mindfulness steers our strength where it helps."
+      ],
+      [
+       "It means never having goals.",
+       "Planning and goal-setting fit with mindfulness. Accepting reality can prompt action (accepting the house is too hot and buying an air conditioner), and we can be fully present while planning."
+      ],
+      [
+       "Mindfulness equals meditation.",
+       "Meditation is common but not the only way. Countless activities, from relaxing with friends to an ultra-marathon, offer chances to practise. Formal practice gives a concentrated dose of training that we then carry into daily life, and regular meditation leads to more spontaneous mindful moments."
+      ]
+     ]
+    },
+    {
+     "t": "callout",
+     "kind": "box",
+     "title": "Mindfulness-Based Stress Reduction (MBSR)",
+     "text": "You do not need a psychological disorder to benefit; most people can use tools for ordinary life stress. Jon Kabat-Zinn developed MBSR, a well-known **eight-week** programme completed by thousands. It includes education on mindfulness principles, meditation training, mindful awareness of the body, gentle yoga, and mindfulness in activities. It reliably reduces anxiety and improves ability to manage stress. Kabat-Zinn describes it in his book Full Catastrophe Living, and local MBSR or mindfulness courses can be found online."
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "title": "Chapter summary and homework",
+   "pages": "103",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Being fully present with an open attitude has wide and powerful effects. Formal practices such as yoga and meditation go hand in hand with mindful moments in daily life. These practices have been built into CBT and shown to treat many conditions, and they fit naturally with behavioural activation and thought work. Later chapters use all three pillars of CBT. Having doubts about mindfulness is normal; they often come from a mistaken idea of what it is."
+    },
+    {
+     "t": "steps",
+     "items": [
+      "Observe your mind during the day: is it in the past, present or future, and is it welcoming or resisting what is here? Only observe, judging as little as you can.",
+      "Select a handful of everyday activities to practise mindfully, applying the six principles.",
+      "Begin meditating; if it is new to you, a few minutes a day is enough. The book's Resources section links to free guided meditations.",
+      "Reading about mindfulness can strengthen your grasp of the ideas; the Resources section has suggestions.",
+      "Weave mindfulness into behavioural activation and thought work, for instance by giving planned activities fuller attention to boost enjoyment and a sense of accomplishment."
+     ]
+    }
+   ]
+  }
+ ],
+ "highYield": [
+  {
+   "text": "Mindfulness is the 'third wave' of CBT, alongside cognitive and behavioural practices.",
+   "page": 86
+  },
+  {
+   "text": "Two mental tendencies cause needless suffering: dwelling on past or future, and constantly judging experience as good or bad.",
+   "page": 87
+  },
+  {
+   "text": "Future focus feeds worry and anxiety (mostly about things that never happen); past focus feeds rumination and regret.",
+   "page": 87
+  },
+  {
+   "text": "Mindfulness has two core features: presence (awareness of now) and acceptance (welcoming experience as it happens, without pushing it away).",
+   "page": 88
+  },
+  {
+   "text": "Presence adds no extra task and makes us safer and less distracted, not the reverse.",
+   "page": 88
+  },
+  {
+   "text": "Acceptance keeps preferences but holds them lightly, keeps sensible plans, reduces stress, and is not apathy.",
+   "page": 90
+  },
+  {
+   "text": "Mindfulness helps anxiety, ADHD, chronic pain, depression, eating disorders, excess anger, insomnia, OCD, relationship difficulties, smoking cessation and stress.",
+   "page": 91
+  },
+  {
+   "text": "MBCT (Segal, Teasdale, Williams) cut relapse risk in recurrent depression by nearly half versus other treatments.",
+   "page": 91
+  },
+  {
+   "text": "ACT (Hayes): acceptance in the service of value-based action; Acceptance-Based Behavioral Therapy (Orsillo, Roemer) targets GAD; the best-tested BPD treatment includes mindfulness.",
+   "page": 92
+  },
+  {
+   "text": "Four mechanisms: greater awareness, better emotion control, a different relationship with thoughts, decreased reactivity.",
+   "page": 92
+  },
+  {
+   "text": "In meditation, the essence is returning to the focus each time the mind wanders, without criticising it.",
+   "page": 93
+  },
+  {
+   "text": "Boredom, frustration, wanting to stop and racing thoughts are normal and do not mean you cannot meditate.",
+   "page": 94
+  },
+  {
+   "text": "Start with about five minutes, sitting comfortably, timer out of sight, attending to full in- and out-breaths.",
+   "page": 95
+  },
+  {
+   "text": "Six principles for daily mindfulness include beginner's mind, no rushing, noticing clinging and pushing away, and letting thoughts flow.",
+   "page": 97
+  },
+  {
+   "text": "Seven myths: religious, unscientific, living in your head, giving up on change, weakness, no goals, equals meditation.",
+   "page": 97
+  },
+  {
+   "text": "MBSR (Jon Kabat-Zinn) is an eight-week programme that reliably reduces anxiety and improves stress management.",
+   "page": 101
+  }
+ ],
+ "cases": [
+  {
+   "name": "Matt",
+   "page": 86,
+   "summary": "Matt is sleep-training his baby daughter and grows irritated each time she wakes and cries. He shifts to accepting the night as it comes, telling himself 'right now, this is how things are' and noticing the tender reality of the moment, while still following the agreed bedtime routine.",
+   "lesson": "Acceptance reduces stress without giving up preferences or sensible plans; it means not fighting what we cannot control."
+  },
+  {
+   "name": "The author (walk home)",
+   "page": 88,
+   "summary": "Walking home, the author slipped into imagining his child gravely ill and felt anxious and low. Returning to the present, he noticed the evening light, birds and sky, and that his children were healthy.",
+   "lesson": "Much unhappiness comes from imagined futures; presence reconnects us with what is actually real."
+  },
+  {
+   "name": "The author (difficult supervisor)",
+   "page": 90,
+   "summary": "The author struggled to make sense of an unreasonable supervisor until he accepted she was simply difficult. This freed him from surprise and made clear he should find another job.",
+   "lesson": "Acceptance is not apathy; seeing reality clearly lets us respond appropriately."
+  },
+  {
+   "name": "Ben",
+   "page": 96,
+   "summary": "Ben spent half of every hilly bike ride dreading climbs he had never failed in 10 years. By attending to each part of the ride with interest, he enjoyed the easy parts more and treated anxious predictions as just thoughts.",
+   "lesson": "Mindfulness in everyday activity reduces anticipatory worry and lets us take thoughts less seriously."
+  }
+ ],
+ "techniques": [
+  {
+   "id": "c6-sitting-meditation",
+   "name": "Sitting meditation on the breath",
+   "strand": "be",
+   "problems": [
+    "anxiety",
+    "depression",
+    "stress",
+    "worry"
+   ],
+   "what": "Rest attention on the breath for a set time and gently return each time the mind wanders, without self-criticism. Repeatedly returning to the present is the core skill of meditation.",
+   "how": [
+    "Choose an alert time and a quiet, phone-free place.",
+    "Sit comfortably; eyes closed or resting on the floor ahead.",
+    "Set a hidden timer for about five minutes, or use a recording.",
+    "Follow each full in-breath and out-breath.",
+    "When you notice wandering, return to the breath without judging yourself."
+   ],
+   "page": 95,
+   "patient_en": "Sit comfortably for about five minutes and just feel your breathing go in and out. Your mind will wander many times; that is normal. Each time you notice, gently bring it back to the breath. That bringing back is the exercise.",
+   "patient_tl": "Umupo po kayo nang komportable nang mga limang minuto at damhin lang ang paghinga ninyo, papasok at palabas. Siguradong lilipad ang isip ninyo nang maraming beses, normal po 'yan. Tuwing mapapansin ninyo, dahan-dahan lang itong ibalik sa paghinga. Ang pagbabalik na 'yon mismo ang ehersisyo."
+  },
+  {
+   "id": "c6-other-meditations",
+   "name": "Other meditations: body scan, sounds, loving-kindness",
+   "strand": "be",
+   "problems": [
+    "stress",
+    "anxiety",
+    "general"
+   ],
+   "what": "Variations of sitting practice that use bodily sensations, surrounding sounds, or wishes of health and contentment for self and others as the focus.",
+   "how": [
+    "Choose a focus: body sensations, ambient sounds, or kind wishes for yourself and others.",
+    "Rest attention on it for a set time.",
+    "When the mind drifts, return to the chosen focus without criticism."
+   ],
+   "page": 93,
+   "patient_en": "Besides the breath, you can focus on the feelings in your body, the sounds around you, or quietly wishing yourself and others good health and peace. The method is the same: rest your attention there and come back when it drifts.",
+   "patient_tl": "Bukod po sa paghinga, puwede rin ninyong pagtuunan ang mga nararamdaman sa katawan, ang mga tunog sa paligid, o ang tahimik na pagbati ng kalusugan at kapayapaan sa sarili at sa ibang tao. Pareho lang po ang paraan: doon ilagay ang pansin, at ibalik kapag lumihis."
+  },
+  {
+   "id": "c6-mindful-movement",
+   "name": "Mindful yoga or tai chi",
+   "strand": "be",
+   "problems": [
+    "stress",
+    "general"
+   ],
+   "what": "Active formal practice in which we attend to sensations of each pose and the breath synchronised with movement, and practise accepting discomfort. Awareness and acceptance make room for choice.",
+   "how": [
+    "Notice physical sensations in each pose.",
+    "Follow the breath as it moves with the body.",
+    "When a pose is uncomfortable, notice and accept the discomfort.",
+    "Choose to stay and breathe with it, or change position if needed."
+   ],
+   "page": 93,
+   "patient_en": "When you stretch or do yoga, pay attention to how each position feels and to your breathing as you move. If something is uncomfortable, notice it first, then decide calmly whether to stay or adjust.",
+   "patient_tl": "Kapag nag-i-stretch o nagyo-yoga po kayo, pansinin kung ano ang pakiramdam ng bawat posisyon at ang paghinga habang gumagalaw. Kung may hindi komportable, pansinin muna ito, saka mahinahong magpasya kung mananatili o mag-aadjust."
+  },
+  {
+   "id": "c6-this-is-happening",
+   "name": "Accept the moment",
+   "strand": "be",
+   "problems": [
+    "anger",
+    "stress",
+    "sleep"
+   ],
+   "what": "In a frustrating situation, replace resisting thoughts with a plain acknowledgment of what is happening, then notice what the moment actually contains. Stopping the fight against reality relieves much of our stress while we keep doing what is sensible.",
+   "how": [
+    "Take a calming breath.",
+    "Swap thoughts like 'I hate this' for 'Right now, this is how things are.'",
+    "Notice what that moment really holds, including what is fine or even good.",
+    "Keep your preferences but hold them lightly.",
+    "Continue the sensible plan without trying to control what you cannot."
+   ],
+   "page": 89,
+   "patient_en": "When something is not going the way you want, take a breath and say to yourself, 'Right now, this is how things are.' Then look at what is actually here. You can still want things to change and keep doing your best, without fighting what you cannot control.",
+   "patient_tl": "Kapag hindi po nangyayari ang gusto ninyo, huminga muna nang malalim at sabihin sa sarili, 'Sa ngayon, ganito ang takbo ng mga bagay.' Tapos tingnan kung ano talaga ang nandiyan. Puwede pa rin kayong umasa na magbabago ito at gawin ang makakaya ninyo, nang hindi nilalabanan ang hindi ninyo kontrolado."
+  },
+  {
+   "id": "c6-mindful-daily-activity",
+   "name": "Mindful daily activity (six principles)",
+   "strand": "be",
+   "problems": [
+    "depression",
+    "anxiety",
+    "worry",
+    "stress"
+   ],
+   "what": "Bring full, open attention to an ordinary activity such as showering, eating, reading or listening. It trains presence in real life and reduces dread and rumination.",
+   "how": [
+    "Pick one routine activity.",
+    "Attend to the senses plus thoughts, feelings and body sensations.",
+    "Let the experience be as it is, with a beginner's mind.",
+    "Take as long as it takes without rushing.",
+    "Notice urges to cling or push away, and let thoughts come and go."
+   ],
+   "page": 97,
+   "patient_en": "Pick one everyday activity, like eating or bathing, and do it with full attention, as if for the first time. Notice the smells, sounds and feelings. When your thoughts drift, let them pass and come back to what you are doing.",
+   "patient_tl": "Pumili po kayo ng isang pang-araw-araw na gawain, tulad ng pagkain o paliligo, at gawin ito nang buong pansin, na parang unang beses ninyo itong ginagawa. Pansinin ang amoy, tunog at pakiramdam. Kapag naglakbay ang isip, hayaan lang itong lumipas at bumalik sa ginagawa ninyo."
+  },
+  {
+   "id": "c6-mindful-walking",
+   "name": "Mindful walking",
+   "strand": "be",
+   "problems": [
+    "stress",
+    "anxiety",
+    "depression"
+   ],
+   "what": "Walk with more attention and curiosity than usual, noticing the body, sounds, sights, smells, air and light. It is an easy first step in bringing mindfulness into action.",
+   "how": [
+    "Feel the ground under your feet and the movements of walking.",
+    "Listen to your own breath and footsteps, then to surrounding sounds.",
+    "Look at your surroundings as if seeing them for the first time.",
+    "Notice smells, the air on your skin, the sun's warmth, the light and the sky."
+   ],
+   "page": 102,
+   "patient_en": "Try a short walk where you really pay attention: your feet on the ground, your arms swinging, the sounds, smells and colours around you. You may see things you have passed many times but never noticed.",
+   "patient_tl": "Subukan po ninyong maglakad nang sandali na talagang nakatuon ang pansin: ang paa sa lupa, ang pag-ugoy ng braso, ang mga tunog, amoy at kulay sa paligid. Baka may makita kayong ilang beses na ninyong dinaanan pero ngayon lang talaga napansin."
+  },
+  {
+   "id": "c6-notice-the-mind",
+   "name": "Notice where the mind is",
+   "strand": "be",
+   "problems": [
+    "worry",
+    "depression",
+    "general"
+   ],
+   "what": "Check in during the day on whether the mind is in the past, present or future and whether it is opening or resisting. Awareness without judgement is the first step to choosing where attention goes.",
+   "how": [
+    "During the day, check in on your mind.",
+    "Ask: is my mind in the past, present or future?",
+    "Ask: am I opening to this experience or resisting it?",
+    "Just notice, letting go of judging what the mind is doing."
+   ],
+   "page": 103,
+   "patient_en": "During the day, check: is my mind stuck in the past, worrying about the future, or here now? Is it accepting or fighting? Just notice, without scolding yourself.",
+   "patient_tl": "Sa buong araw po, silipin ninyo: nasa nakaraan ba ang isip ko, nag-aalala sa hinaharap, o nandito ngayon? Tinatanggap ba nito o nilalabanan? Pansinin lang po, nang hindi pinapagalitan ang sarili."
+  },
+  {
+   "id": "c6-mindful-activation",
+   "name": "Mindfulness in behavioural activation and thought work",
+   "strand": "be",
+   "problems": [
+    "depression",
+    "general"
+   ],
+   "what": "Bring fuller awareness to planned activities and thought practice. Paying attention increases the enjoyment and sense of accomplishment that activities provide.",
+   "how": [
+    "Choose a planned activity from your behavioural activation schedule.",
+    "Do it with the six principles of mindful awareness.",
+    "Notice moments of enjoyment and accomplishment.",
+    "Bring the same open awareness to your thought work."
+   ],
+   "page": 103,
+   "patient_en": "When you do the activities we planned, try to be fully present while doing them. You will usually get more enjoyment and a stronger sense of having done something worthwhile.",
+   "patient_tl": "Kapag ginagawa po ninyo ang mga aktibidad na pinlano natin, subukang buong-buo ang presensya ninyo habang ginagawa ito. Kadalasan, mas mag-e-enjoy kayo at mas mararamdaman ninyong may nagawa kayong mahalaga."
+  }
+ ],
+ "homework": [
+  {
+   "id": "c6h1",
+   "text": "During the day, notice whether your mind is in the past, present or future, and whether it is opening or resisting, without judging it.",
+   "page": 103
+  },
+  {
+   "id": "c6h2",
+   "text": "Choose a few daily activities and practise mindful awareness in them using the six principles.",
+   "page": 103
+  },
+  {
+   "id": "c6h3",
+   "text": "Start a meditation practice, beginning with a few minutes a day if you are new to it.",
+   "page": 103
+  },
+  {
+   "id": "c6h4",
+   "text": "Read books on mindfulness to reinforce the concepts (see the book's Resources section).",
+   "page": 103
+  },
+  {
+   "id": "c6h5",
+   "text": "Bring mindfulness into behavioural activation and thought work, for example by fully attending to planned activities.",
+   "page": 103
+  }
+ ],
+ "glossary": [
+  {
+   "term": "Mindfulness",
+   "def": "Bringing awareness to the present moment with openness and acceptance; the third wave of CBT.",
+   "page": 88
+  },
+  {
+   "term": "Third wave",
+   "def": "Mindfulness as the third pillar of CBT, alongside cognitive and behavioural practices.",
+   "page": 86
+  },
+  {
+   "term": "Presence",
+   "def": "The first core feature of mindfulness: deliberately connecting with what is happening now, not just knowing what we are doing.",
+   "page": 88
+  },
+  {
+   "term": "Acceptance",
+   "def": "The second core feature: welcoming experience as it happens, without pushing it away and not denying reality, while still holding preferences and acting sensibly.",
+   "page": 89
+  },
+  {
+   "term": "Rumination",
+   "def": "Dwelling on past events, which brings distress and regret about things no longer in our control.",
+   "page": 87
+  },
+  {
+   "term": "MBCT",
+   "def": "Mindfulness-based cognitive therapy for depression (Segal, Teasdale, Williams), combining CBT with mindfulness to prevent relapse.",
+   "page": 91
+  },
+  {
+   "term": "ACT",
+   "def": "Acceptance and Commitment Therapy (Steven Hayes): accepting experience in the service of action that supports our values.",
+   "page": 91
+  },
+  {
+   "term": "Acceptance-Based Behavioral Therapy",
+   "def": "A treatment for generalized anxiety disorder by Susan Orsillo and Lizabeth Roemer, closely related to ACT.",
+   "page": 92
+  },
+  {
+   "term": "Decreased reactivity",
+   "def": "Being less driven by habitual reactions, with a pause before acting on impulse.",
+   "page": 92
+  },
+  {
+   "term": "Sitting meditation",
+   "def": "The most common formal practice: focusing on a chosen target, usually the breath, for a set time and returning when the mind wanders.",
+   "page": 93
+  },
+  {
+   "term": "Body scan meditation",
+   "def": "Meditation focused on bodily sensations.",
+   "page": 93
+  },
+  {
+   "term": "Loving-kindness meditation",
+   "def": "Meditation directing wishes of health and contentment to ourselves and others.",
+   "page": 93
+  },
+  {
+   "term": "Beginner's mind",
+   "def": "Approaching an activity as if it were new, with no fixed expectations.",
+   "page": 97
+  },
+  {
+   "term": "MBSR",
+   "def": "Mindfulness-Based Stress Reduction, Jon Kabat-Zinn's eight-week programme for everyday stress.",
+   "page": 101
+  }
+ ],
+ "cards": [
+  {
+   "q": "Why is mindfulness called the 'third wave' of CBT?",
+   "a": "It joins cognitive and behavioural practices as a third pillar, a powerful way to stay balanced with difficult emotions.",
+   "page": 86
+  },
+  {
+   "q": "What are the two mental tendencies mindfulness counters?",
+   "a": "Focusing on past or future instead of now, and constantly judging reality as good or bad.",
+   "page": 87
+  },
+  {
+   "q": "What problems come from focusing on the future and on the past?",
+   "a": "Future focus brings worry and anxiety, mostly about things that never happen; past focus brings distress and regret about what we cannot control.",
+   "page": 87
+  },
+  {
+   "q": "What example does the book use for futile resistance?",
+   "a": "Getting furious at the rain: it will not stop because we curse it, and we only get more frustrated.",
+   "page": 87
+  },
+  {
+   "q": "Name the two core features of mindfulness.",
+   "a": "Presence and acceptance.",
+   "page": 88
+  },
+  {
+   "q": "A patient says 'I already know I'm eating lunch.' How is mindfulness different from that?",
+   "a": "It is a deliberate, deeper connection with the experience, noticing details usually missed, not just knowing what you are doing.",
+   "page": 88
+  },
+  {
+   "q": "Is being mindful while driving dangerous?",
+   "a": "No. Attention fixed on the task makes us safer and less distracted.",
+   "page": 88
+  },
+  {
+   "q": "What two things does presence accomplish?",
+   "a": "We get more out of life instead of living on autopilot, and we are not ruminating or fearing the future, which reduces anxiety and depression.",
+   "page": 88
+  },
+  {
+   "q": "What phrase did Matt use instead of 'I hate this'?",
+   "a": "'Right now, this is how things are.'",
+   "page": 89
+  },
+  {
+   "q": "Does acceptance mean giving up preferences or plans?",
+   "a": "No. Matt still wanted his daughter to sleep and kept the agreed routine, but held his preferences lightly.",
+   "page": 90
+  },
+  {
+   "q": "How does the difficult supervisor story show acceptance is not apathy?",
+   "a": "Accepting she was simply difficult freed the author from surprise and made clear he needed to find work elsewhere.",
+   "page": 90
+  },
+  {
+   "q": "Name at least six conditions mindfulness training helps.",
+   "a": "Anxiety, ADHD, chronic pain, depression, eating disorders, excessive anger, insomnia, OCD, relationship difficulties, smoking cessation, stress.",
+   "page": 91
+  },
+  {
+   "q": "Who developed MBCT and for what?",
+   "a": "Zindel Segal, John Teasdale and Mark Williams, for depression.",
+   "page": 91
+  },
+  {
+   "q": "What did the MBCT study in recurrent depression find?",
+   "a": "MBCT reduced relapse risk by nearly half compared with other treatments such as antidepressants or other therapies.",
+   "page": 91
+  },
+  {
+   "q": "Why was mindfulness thought to suit depression treatment?",
+   "a": "Attending to inner experience can help detect early warning signs, like unrealistic negative automatic thoughts, and teaches seeing thoughts as just thoughts.",
+   "page": 91
+  },
+  {
+   "q": "What is the core idea of ACT?",
+   "a": "Accepting our experience in the service of committing to action that supports our values.",
+   "page": 91
+  },
+  {
+   "q": "Which condition is Acceptance-Based Behavioral Therapy designed for?",
+   "a": "Generalized anxiety disorder.",
+   "page": 92
+  },
+  {
+   "q": "List the four ways mindfulness helps.",
+   "a": "Greater awareness of thoughts and emotions, better emotion control, a different relationship with thoughts, decreased reactivity.",
+   "page": 92
+  },
+  {
+   "q": "What is the essence of meditation?",
+   "a": "Returning to the present focus each time we notice the mind has wandered, without criticising it.",
+   "page": 93
+  },
+  {
+   "q": "Why is the breath the most common meditation focus?",
+   "a": "It is always with us and always happening in the present.",
+   "page": 93
+  },
+  {
+   "q": "How do awareness and acceptance promote choice in yoga?",
+   "a": "Noticing and accepting discomfort in a pose lets us choose to stay and breathe with it or change position.",
+   "page": 93
+  },
+  {
+   "q": "A new meditator feels bored and keeps remembering chores. What do you tell them?",
+   "a": "These are common reactions and do not mean they are doing it wrong or cannot meditate; keep practising.",
+   "page": 94
+  },
+  {
+   "q": "What three things should beginners keep in mind?",
+   "a": "You are not bad at meditating; the goal is not to become good at it; let go of attachment to a specific outcome.",
+   "page": 94
+  },
+  {
+   "q": "What length and timer advice does the book give beginners?",
+   "a": "Start with five minutes and keep the timer out of sight if not using a recording.",
+   "page": 95
+  },
+  {
+   "q": "What does 'keep a light touch' mean for meditation?",
+   "a": "Practice is for you; do not make it another chore on your list.",
+   "page": 96
+  },
+  {
+   "q": "What changed when Ben rode mindfully?",
+   "a": "He enjoyed easy stretches more, let climbs be hard without resisting, and treated anxious thoughts as thoughts, not predictions.",
+   "page": 96
+  },
+  {
+   "q": "What is a beginner's mind?",
+   "a": "Approaching an activity as if it were new, with no fixed expectations.",
+   "page": 97
+  },
+  {
+   "q": "How does the chapter answer the myth that mindfulness means never having goals?",
+   "a": "Accepting reality can prompt action, like buying an air conditioner for a hot house, and we can be present while planning.",
+   "page": 100
+  },
+  {
+   "q": "Why is mindfulness not weakness?",
+   "a": "Letting go of dwelling on the past and fearing the future takes hard work and determination; it directs strength usefully.",
+   "page": 100
+  },
+  {
+   "q": "What does MBSR include?",
+   "a": "Education on mindfulness principles, meditation training, mindful body awareness, gentle yoga, and mindfulness in activities, over eight weeks.",
+   "page": 101
+  },
+  {
+   "q": "What is the advantage of formal practice if mindfulness is not only meditation?",
+   "a": "It gives a concentrated dose of training in focusing on now, which carries into daily life and leads to more spontaneous mindful moments.",
+   "page": 101
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Which pair names the two core features of mindfulness in this chapter?",
+   "options": [
+    "Presence and acceptance",
+    "Relaxation and positive thinking",
+    "Concentration and control",
+    "Insight and forgiveness"
+   ],
+   "answer": 0,
+   "why": "Mindfulness brings awareness to the present (presence) and welcomes experience as it happens (acceptance).",
+   "page": 88
+  },
+  {
+   "q": "According to the chapter, worry about the future is mostly about:",
+   "options": [
+    "Things we can fully control",
+    "Things that will never happen",
+    "Events from childhood",
+    "Physical illness only"
+   ],
+   "answer": 1,
+   "why": "Focusing on the future leads to worry, most often about things that never happen.",
+   "page": 87
+  },
+  {
+   "q": "A patient worries that being mindful while driving will make him crash. What is the best response from the chapter?",
+   "options": [
+    "He should only meditate at home",
+    "He is right; mindfulness is distracting",
+    "Attention fixed on the task makes us safer and less distracted",
+    "He should add a breathing exercise while driving"
+   ],
+   "answer": 2,
+   "why": "Mindfulness adds no extra task; attending to driving makes us safer.",
+   "page": 88
+  },
+  {
+   "q": "A mother says, 'If I accept that my toddler won't nap, I'm just giving up.' Which point from Matt's story best addresses this?",
+   "options": [
+    "Acceptance means abandoning the routine",
+    "Acceptance only applies to meditation",
+    "Acceptance means pretending to be happy",
+    "Acceptance keeps preferences and sensible plans while letting go of control over what you cannot control"
+   ],
+   "answer": 3,
+   "why": "Matt kept the bedtime routine and still had preferences, but held them lightly.",
+   "page": 90
+  },
+  {
+   "q": "Who developed MBCT?",
+   "options": [
+    "Zindel Segal, John Teasdale and Mark Williams",
+    "Jon Kabat-Zinn",
+    "Susan Orsillo and Lizabeth Roemer",
+    "Steven Hayes"
+   ],
+   "answer": 0,
+   "why": "MBCT for depression was developed by Segal, Teasdale and Williams.",
+   "page": 91
+  },
+  {
+   "q": "In people with recurrent depression, MBCT was found to:",
+   "options": [
+    "Replace the need for any other therapy",
+    "Reduce relapse risk by nearly half versus other treatments",
+    "Work only with medication",
+    "Increase relapse in the first year"
+   ],
+   "answer": 1,
+   "why": "The study found MBCT cut relapse risk by nearly half compared with other treatments.",
+   "page": 91
+  },
+  {
+   "q": "Acceptance-Based Behavioral Therapy was designed to treat:",
+   "options": [
+    "Borderline personality disorder",
+    "Chronic pain",
+    "Generalized anxiety disorder",
+    "Insomnia"
+   ],
+   "answer": 2,
+   "why": "Orsillo and Roemer designed it for generalized anxiety disorder.",
+   "page": 92
+  },
+  {
+   "q": "A patient notices an angry urge and pauses before replying to a text, choosing a calmer answer. Which mechanism of mindfulness is this?",
+   "options": [
+    "Greater awareness of emotions only",
+    "Beginner's mind",
+    "Loving-kindness",
+    "Decreased reactivity"
+   ],
+   "answer": 3,
+   "why": "Decreased reactivity gives a pause before acting on impulse, allowing a response that fits our goals and values.",
+   "page": 92
+  },
+  {
+   "q": "What is described as the essence of meditation?",
+   "options": [
+    "Returning to the present focus without criticising the mind for wandering",
+    "Achieving a calm state every session",
+    "Emptying the mind of all thoughts",
+    "Sitting cross-legged for at least 30 minutes"
+   ],
+   "answer": 0,
+   "why": "The practice is to return to the focus once we notice we have lost it, without self-criticism.",
+   "page": 93
+  },
+  {
+   "q": "A resident's patient says after his first meditation, 'I'm hopeless at this; my mind kept wandering.' What is the best reply?",
+   "options": [
+    "Try harder to stop the thoughts",
+    "Meditation is refinding focus each time you lose it, so wandering is part of the practice",
+    "Meditation is not for everyone; stop",
+    "Switch to medication"
+   ],
+   "answer": 1,
+   "why": "Losing focus repeatedly is normal; meditation is simply returning to it.",
+   "page": 94
+  },
+  {
+   "q": "What starting length does the book suggest for a beginner's meditation?",
+   "options": [
+    "One minute",
+    "Twenty minutes",
+    "Five minutes",
+    "One hour"
+   ],
+   "answer": 2,
+   "why": "Five minutes is described as a good starting point.",
+   "page": 95
+  },
+  {
+   "q": "Ben spent half of each bike ride dreading hills. What did mindfulness change?",
+   "options": [
+    "He stopped having anxious thoughts entirely",
+    "He avoided hilly routes",
+    "He rode faster to finish sooner",
+    "He enjoyed easy parts more and took anxious thoughts less seriously"
+   ],
+   "answer": 3,
+   "why": "He still had anxious thoughts but saw them as thoughts, not predictions, and stopped resisting the climbs.",
+   "page": 96
+  },
+  {
+   "q": "Which is one of the six principles of mindful awareness in daily activities?",
+   "options": [
+    "Bring a beginner's mind, as if for the first time",
+    "Finish the activity as quickly as possible",
+    "Push away unpleasant sensations",
+    "Analyse each thought in detail"
+   ],
+   "answer": 0,
+   "why": "Principle 3 is bringing a beginner's mind and letting go of expectations.",
+   "page": 97
+  },
+  {
+   "q": "A devout patient worries mindfulness conflicts with her faith. Which response fits the chapter?",
+   "options": [
+    "Mindfulness is a religion and she should avoid it",
+    "Mindfulness belongs to no religion, does not contradict religion, and can help her live her own values more fully",
+    "She must give up her religion to practise",
+    "Only New Age followers benefit"
+   ],
+   "answer": 1,
+   "why": "Being present belongs to no particular tradition and can deepen whatever beliefs we hold.",
+   "page": 97
+  },
+  {
+   "q": "Which statement correctly answers the myth that mindfulness means giving up on improving the world?",
+   "options": [
+    "Acceptance means never trying to change things",
+    "Acceptance only applies to unchangeable things",
+    "Acceptance means seeing reality as it is, which can spark action to change it",
+    "Mindful people avoid social issues"
+   ],
+   "answer": 2,
+   "why": "Accepting, for example, that poverty exists can be the catalyst to act on it.",
+   "page": 100
+  },
+  {
+   "q": "MBSR, developed by Jon Kabat-Zinn, lasts:",
+   "options": [
+    "Two weeks",
+    "Four weeks",
+    "Twelve weeks",
+    "Eight weeks"
+   ],
+   "answer": 3,
+   "why": "MBSR is an eight-week programme.",
+   "page": 101
+  },
+  {
+   "q": "A patient doing behavioural activation finds her walks unrewarding. Which homework from this chapter fits best?",
+   "options": [
+    "Bring enhanced awareness to the planned activity to increase enjoyment and accomplishment",
+    "Stop walking",
+    "Walk faster",
+    "Only walk when in a good mood"
+   ],
+   "answer": 0,
+   "why": "The chapter suggests bringing mindfulness to planned activities to maximise enjoyment and sense of accomplishment.",
+   "page": 103
+  }
+ ],
+ "tagalog": {
+  "title": "Panatilihin ang Mindfulness (Buong Pansin sa Kasalukuyan)",
+  "points": [
+   "Ang mindfulness ay ang ikatlong haligi ng CBT, kasama ng pagbabago ng iniisip at ng kilos.",
+   "Madalas nasa nakaraan o hinaharap ang isip natin, at palagi nitong hinuhusgahan kung maganda o pangit ang nangyayari. Dito nanggagaling ang maraming hindi kailangang pag-aalala at sama ng loob.",
+   "Dalawa ang puso ng mindfulness: ang presensya, o buong pansin sa ngayon, at ang pagtanggap, o pagbukas sa karanasan habang nangyayari ito.",
+   "Ang pagtanggap ay hindi pagsuko. Puwede pa rin tayong may gusto at may plano, pero hindi na natin nilalabanan ang hindi natin kontrolado.",
+   "Napatunayang nakakatulong ang mindfulness sa anxiety, depression, insomnia, chronic pain, sobrang galit, at stress. Sa paulit-ulit na depression, halos nahati ang tsansang bumalik ito sa tulong ng MBCT.",
+   "Tumutulong ang mindfulness dahil mas nakikilala natin ang sariling iniisip at damdamin, mas nakokontrol ang emosyon, hindi na masyadong pinaniniwalaan ang bawat iniisip, at may sandaling paghinto bago kumilos.",
+   "Sa meditation, normal lang na lumipad ang isip. Ang ehersisyo ay ang dahan-dahang pagbabalik sa paghinga, nang hindi pinapagalitan ang sarili. Limang minuto ay sapat na para magsimula.",
+   "Puwedeng gawin ang mindfulness sa araw-araw na gawain: paliligo, pagkain, paglalakad, pakikinig sa kapwa, at pagtulog, na parang unang beses itong ginagawa.",
+   "Hindi relihiyon, hindi kahinaan, at hindi pagtalikod sa mga pangarap ang mindfulness. Hindi rin ito puro meditation lang."
+  ],
+  "phrases": [
+   {
+    "en": "Where is your mind right now: in the past, the future, or here?",
+    "tl": "Nasaan po ang isip ninyo ngayon: nasa nakaraan, sa hinaharap, o nandito?"
+   },
+   {
+    "en": "Let's just notice your breathing for a few minutes.",
+    "tl": "Pansinin lang po natin ang paghinga ninyo nang ilang minuto."
+   },
+   {
+    "en": "It's normal for your mind to wander. Just gently bring it back.",
+    "tl": "Normal lang po na lumipad ang isip. Dahan-dahan lang ninyong ibalik."
+   },
+   {
+    "en": "You're not bad at this. Coming back is the practice.",
+    "tl": "Hindi po kayo pumapalpak dito. Ang pagbabalik mismo ang ehersisyo."
+   },
+   {
+    "en": "Try saying to yourself, 'Right now, this is how things are.'",
+    "tl": "Subukan po ninyong sabihin sa sarili, 'Sa ngayon, ganito ang takbo ng mga bagay.'"
+   },
+   {
+    "en": "Accepting doesn't mean giving up. You can still do your best.",
+    "tl": "Ang pagtanggap po ay hindi pagsuko. Puwede pa rin ninyong gawin ang makakaya ninyo."
+   },
+   {
+    "en": "When you eat, try to really taste and smell the food, as if it were your first time.",
+    "tl": "Kapag kumakain po kayo, subukang talagang lasapin at amuyin ang pagkain, na parang unang beses ninyo."
+   },
+   {
+    "en": "On your walk, notice the ground, the sounds, and the sky.",
+    "tl": "Habang naglalakad po kayo, pansinin ang lupa, ang mga tunog, at ang langit."
+   },
+   {
+    "en": "Thoughts are just thoughts. You can let them come and go.",
+    "tl": "Mga kaisipan lang po ang mga iniisip natin. Puwede ninyo silang hayaang dumating at umalis."
+   },
+   {
+    "en": "Mindfulness doesn't go against your faith; it can help you live it more fully.",
+    "tl": "Hindi po salungat sa pananampalataya ninyo ang mindfulness; makakatulong pa ito para mas maisabuhay ninyo ito."
+   },
+   {
+    "en": "Start with just five minutes a day, at a time when you're awake and alert.",
+    "tl": "Magsimula po tayo sa limang minuto lang kada araw, sa oras na gising at alerto kayo."
+   }
+  ]
+ },
+ "extras": {
+  "myths": [
+   {
+    "myth": "Mindfulness is a religious or cultish practice.",
+    "truth": "It features in some religious traditions, but simply being present in our lives belongs to no faith and can be practised without any religious, mystical or New Age commitment. It does not conflict with religion either, and can help us live out our own beliefs and values more fully."
+   },
+   {
+    "myth": "Mindfulness is unscientific.",
+    "truth": "Many careful studies, with more every year, show benefits for conditions such as anxiety and depression, and it has even been linked to changes in the brain."
+   },
+   {
+    "myth": "Mindfulness means spending a lot of time in our heads.",
+    "truth": "It means connecting with basic experience and letting go of the stories we wrap around it, staying aware and open to whatever we find."
+   },
+   {
+    "myth": "Mindfulness means giving up efforts to make the world better.",
+    "truth": "Acceptance means not denying reality and seeing things as they are, which can be the catalyst for change, such as acting against poverty in our community."
+   },
+   {
+    "myth": "Mindfulness is weakness.",
+    "truth": "Letting go is difficult. Giving up habits of brooding over the past and dreading the future takes effort and determination; mindfulness steers our strength where it helps."
+   },
+   {
+    "myth": "Mindfulness means never having goals.",
+    "truth": "Planning and goal-setting are compatible with mindfulness; accepting reality can prompt action, and we can be present while planning."
+   },
+   {
+    "myth": "Mindfulness equals meditation.",
+    "truth": "Meditation is one common way, but countless activities offer practice. Formal practice gives concentrated training that carries into daily life and leads to more spontaneous mindful moments."
+   }
+  ],
+  "practices": [
+   {
+    "id": "sitting-meditation",
+    "name": "Sitting meditation on the breath",
+    "steps": [
+     "Choose a time of day when you are awake and alert.",
+     "Pick a quiet spot free of interruptions, with your phone and other distractions out of reach.",
+     "Sit wherever is comfortable: floor, chair or elsewhere. On the floor, a blanket or yoga block under the hips can make it easier.",
+     "Keep your eyes closed, or open with a lowered gaze on the floor a few feet ahead.",
+     "You can follow a recording; without one, set a timer and keep it where you cannot see it. Five minutes is a good starting length.",
+     "Feel the sensations of breathing, staying with each full inhale and exhale.",
+     "Whenever you catch your mind drifting, guide it back to the breath, without criticising yourself.",
+     "If you prefer guidance, free apps such as Aura and Insight Timer offer guided meditations.",
+     "Keep a light touch: do not let it become one more chore."
+    ],
+    "page": 95,
+    "minutes": 5
+   },
+   {
+    "id": "body-scan",
+    "name": "Body scan meditation",
+    "steps": [],
+    "page": 93,
+    "note": "The book names this practice (focus on bodily sensations) but gives no instructions for it."
+   },
+   {
+    "id": "sounds-meditation",
+    "name": "Meditation on sounds",
+    "steps": [],
+    "page": 93,
+    "note": "The book names this practice (focus on ambient sounds) but gives no instructions for it."
+   },
+   {
+    "id": "loving-kindness",
+    "name": "Loving-kindness meditation",
+    "steps": [],
+    "page": 93,
+    "note": "The book names this practice (wishes of health and contentment toward ourselves and others) but gives no instructions for it."
+   },
+   {
+    "id": "mindful-yoga",
+    "name": "Mindful yoga",
+    "steps": [
+     "Notice the physical sensations of each pose.",
+     "Follow the breath as it moves in time with your movement.",
+     "If a pose is uncomfortable, practise accepting the discomfort.",
+     "Choose either to stay and breathe with the discomfort or to change position if necessary."
+    ],
+    "page": 93,
+    "note": "Tai chi is named as a formal practice, but the book gives no instructions for it."
+   },
+   {
+    "id": "accept-the-moment",
+    "name": "Accepting a difficult moment",
+    "steps": [
+     "Take a calming breath before facing the difficult moment.",
+     "In place of thoughts like 'I hate this', say plainly that right now this is how things are.",
+     "Take stock of what that statement actually means: what is in front of you and what is fine.",
+     "Keep your preferences, but hold them more lightly, without assuming anyone is doing something wrong.",
+     "Keep following your sensible plan, accepting that you cannot control the outcome."
+    ],
+    "page": 89,
+    "note": "Based on the worked example of Matt, not a formal exercise in the book."
+   },
+   {
+    "id": "mindful-daily-activity",
+    "name": "Mindful daily activity (six principles)",
+    "steps": [
+     "Focus on what the senses pick up, and also on thoughts, feelings and bodily sensations.",
+     "Open up to the present, allowing experience to be as it is instead of resisting it.",
+     "Bring a beginner's mind, as if it were the first time you had done or seen this, letting go of fixed expectations.",
+     "Do not hurry on to the next thing; give the activity its natural pace.",
+     "Watch for the pull to keep what is pleasant and be rid of what is not.",
+     "Let thoughts drift in and out as only thoughts, without being swept away by them or battling them."
+    ],
+    "page": 97
+   },
+   {
+    "id": "mindful-shower",
+    "name": "Mindful shower",
+    "steps": [
+     "Feel the water on your body.",
+     "Listen to the sound of the water.",
+     "Notice the warmth and dampness of the air.",
+     "Feel your feet on the floor of the stall or tub.",
+     "Notice the smell of the soap or shampoo."
+    ],
+    "page": 98
+   },
+   {
+    "id": "mindful-grooming",
+    "name": "Mindful grooming",
+    "steps": [
+     "Choose a routine task such as shaving, combing your hair or brushing your teeth.",
+     "Remember how welcome these tasks feel after a time when you could not do them, for example after oral surgery.",
+     "Take your time and do the task as if for the very first time."
+    ],
+    "page": 98
+   },
+   {
+    "id": "mindful-outdoors",
+    "name": "Being outdoors",
+    "steps": [
+     "Pretend, or realise, that you are a visitor on planet Earth.",
+     "See the sky, feel the air, hear the birds and look at the trees as if you had never encountered this strange, awe-inspiring place."
+    ],
+    "page": 98
+   },
+   {
+    "id": "mindful-eating",
+    "name": "Mindful eating",
+    "steps": [
+     "Notice the colour and aroma of your food.",
+     "Notice its taste and texture in your mouth.",
+     "Notice the sensations of chewing and swallowing.",
+     "Savour it as though you had never eaten before."
+    ],
+    "page": 98
+   },
+   {
+    "id": "mindful-reading",
+    "name": "Mindful reading",
+    "steps": [
+     "Notice the feel and smell of the book, and its weight.",
+     "Notice the texture of the pages and the sound they make when turned.",
+     "Be aware of the feeling of settling into a book."
+    ],
+    "page": 98
+   },
+   {
+    "id": "mindful-listening",
+    "name": "Mindful listening",
+    "steps": [
+     "Notice the person's eyes as they speak.",
+     "Notice the tone of their voice.",
+     "Notice the changes in their emotion.",
+     "Practise hearing and seeing them as if for the first time."
+    ],
+    "page": 99
+   },
+   {
+    "id": "mindful-bedtime",
+    "name": "Mindful going to bed",
+    "steps": [
+     "Let go of your past experiences with sleep and open to whatever this night brings.",
+     "Feel your body pressing into the mattress and the mattress supporting you.",
+     "Notice your head on the pillow and the blanket or sheet on top of you.",
+     "Listen to sounds in the room and outside it.",
+     "Feel the breath moving in and out of your body."
+    ],
+    "page": 99
+   },
+   {
+    "id": "mindful-walking",
+    "name": "Mindful walking",
+    "steps": [
+     "Bring more attention and curiosity to your walk than usual.",
+     "Notice the firmness of the ground under your feet.",
+     "Notice the movements and muscle work of balancing and walking, such as arm swing, push-off of each foot, and leg and lower back muscles.",
+     "Notice the sounds you make, like your breath and footfalls, and the sounds around you, like birds, cars and wind in the trees.",
+     "Look at sights around you, including things you have passed many times without noticing.",
+     "Notice smells in the air, air on your skin and the warmth of the sun.",
+     "Notice the light, with its angle, strength and colours, and the details of the sky."
+    ],
+    "page": 102
+   },
+   {
+    "id": "notice-the-mind",
+    "name": "Noticing what the mind is up to",
+    "steps": [
+     "During the day, observe whether your mind is on the past, the present or the future.",
+     "Observe whether your mind is opening to your experience or resisting it.",
+     "Only observe, letting go as far as you can of judging what your mind is doing."
+    ],
+    "page": 103,
+    "note": "Based on the chapter's first homework item, not a formal exercise."
+   }
+  ],
+  "benefits": [
+   "Helps with anxiety",
+   "Helps with ADHD",
+   "Helps with chronic pain",
+   "Helps with depression and, in MBCT, nearly halves relapse risk in recurrent depression",
+   "Helps with eating disorders",
+   "Helps with excessive anger",
+   "Helps with insomnia",
+   "Helps with OCD",
+   "Helps with relationship difficulties",
+   "Helps with smoking cessation",
+   "Helps with stress; MBSR reliably reduces anxiety and improves stress management",
+   "Lets us get more out of life instead of going through life on autopilot",
+   "Keeps us from ruminating on the past or fearing the future",
+   "Relieves stress when we stop fighting how things are",
+   "Greater awareness of our thoughts and emotions",
+   "Better control of our emotions",
+   "A different relationship with our thoughts",
+   "Decreased reactivity, with a pause to choose a response that fits our goals and values",
+   "Makes us safer and less distracted in activities like driving",
+   "Has been found to change the brain"
+  ]
+ }
+}

@@ -1,0 +1,1718 @@
+{
+ "n": 10,
+ "title": "Be Kind to Yourself",
+ "short": "Be kind to yourself",
+ "pages": "158-180",
+ "strapline": "How to look after your body, mind and spirit through sleep, food, movement, stress management, real-world connection, nature, service and gratitude, planning your life as you would for someone you love.",
+ "objectives": [
+  "After this chapter you can explain how habits, mood and energy keep one another going, using the John vignette.",
+  "After this chapter you can work out a person's sleep need and coach the main CBT for insomnia (CBT-I) sleep guidelines.",
+  "After this chapter you can describe the eating pattern linked with better mental health and the barriers to eating well.",
+  "After this chapter you can list how exercise helps mood and use behavioural activation steps to start moving.",
+  "After this chapter you can teach stress awareness, a menu of stress-management options and progressive muscle relaxation with a cue word.",
+  "After this chapter you can coach patients on limiting technology, spending time in nature, serving others and practising gratitude."
+ ],
+ "sections": [
+  {
+   "id": "johns-cycle",
+   "title": "John's day and the habits cycle",
+   "pages": "158-160",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Chapters 3 to 9 taught the behavioural, cognitive and mindfulness tools and how they help with strong emotions. This chapter turns to practical **self-care** for mind, body and spirit."
+    },
+    {
+     "t": "callout",
+     "kind": "example",
+     "title": "Case: John",
+     "text": "John wakes tired, rushes a sugary breakfast while worrying about work, skips lunch with colleagues to eat vending-machine snacks and soda at his desk, and goes back for more snacks and caffeine through the afternoon. At night he skips the gym, eats pizza, beer and ice cream in front of the TV, lies awake in bed, and falls asleep with the TV on. He scolds himself the next morning."
+    },
+    {
+     "t": "p",
+     "text": "John's **habits** drain his **energy** and lower his **mood**, and low energy and low mood in turn keep the habits going. The book draws this as a loop of three parts: habits, energy and mood."
+    },
+    {
+     "t": "list",
+     "items": [
+      "Caffeine disturbs his sleep, so he is tired and does not feel like exercising.",
+      "No exercise means no lift in mood or energy, so he leans on caffeine by day and alcohol to unwind and sleep at night.",
+      "On top of this, he keeps doubting and criticising himself."
+     ]
+    },
+    {
+     "t": "callout",
+     "kind": "key",
+     "title": "You are your own coach",
+     "text": "If a coach told John to live this way, we would call it bad coaching and doubt that the coach cared about him. In practice John is his own coach, giving himself the instructions he follows. The chapter asks us to coach ourselves with care instead."
+    }
+   ]
+  },
+  {
+   "id": "sleep",
+   "title": "Sleep tight",
+   "pages": "160-164",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Good functioning needs enough sleep. Millions of US adults are short of sleep, either because they do not allow enough time in bed or because they have **insomnia**."
+    },
+    {
+     "t": "p",
+     "text": "**How much sleep you need.** The idea of a fixed eight hours is too simple. National Sleep Foundation guidance is seven to nine hours for most adults and seven to eight for older adults. A small minority need only six."
+    },
+    {
+     "t": "steps",
+     "items": [
+      "Track your sleep for two weeks: the time you got into bed and the time you got up.",
+      "For each night, subtract roughly how long you lay awake at the start, middle and end of the night.",
+      "Average the nightly totals to estimate how much you actually sleep."
+     ]
+    },
+    {
+     "t": "callout",
+     "kind": "example",
+     "title": "Worked example (new)",
+     "text": "In bed from 11:00 p.m. to 6:00 a.m. is seven hours. Taking 15 minutes to fall asleep and lying awake 15 minutes at 3 a.m. leaves about six and a half hours of sleep."
+    },
+    {
+     "t": "p",
+     "text": "If you are often sleepy in the day and no medical problem explains it (sleep apnoea is the book's example), you probably need more sleep. If you usually wake fairly refreshed, are not very sleepy in the day, and do not rely on caffeine or other stimulants, you are probably sleeping enough."
+    },
+    {
+     "t": "p",
+     "text": "**Problems from too little sleep.** Lack of sleep harms mood, energy, concentration, relationships, work, driving and more. Many people push through with stimulants because sleep feels like wasted, idle time and other activities compete with it. Yet the brain is busy during sleep: enough sleep improves learning and memory, sleep helps the body heal, and sleep loss raises inflammatory markers."
+    },
+    {
+     "t": "p",
+     "text": "**Making sleep a priority.** Ask what you would advise a good friend, then use CBT tools: plan a set bedtime based on your wake time and sleep goal, and set an alarm to start your bedtime routine. Chapter 7's anti-procrastination tools also help with putting off bedtime. As the rewards of more sleep show up, motivation grows, and being sharper by day can make up for fewer waking hours."
+    },
+    {
+     "t": "p",
+     "text": "**Fixing a broken sleep cycle.** Insomnia means trouble falling asleep, staying asleep, or waking much earlier than planned despite enough time in bed. It often starts with a clear trigger such as a medication or work stress. We then try to make up sleep by going to bed early, sleeping in or napping, which tends to backfire: sleeping in makes it hard to fall asleep that night, and lying awake breeds anxiety about sleep. So poor sleep can continue after the trigger has gone."
+    },
+    {
+     "t": "p",
+     "text": "The leading treatment for chronic sleep difficulty is **cognitive behavioral therapy for insomnia (CBT-I)**. Its guidelines are good sleep habits for anyone:"
+    },
+    {
+     "t": "table",
+     "head": [
+      "CBT-I guideline",
+      "Why or how"
+     ],
+     "rows": [
+      [
+       "Same bedtime and wake time every day",
+       "Keeps the sleep rhythm steady"
+      ],
+      [
+       "Time in bed matched to the sleep you actually get",
+       "Avoids long stretches lying awake"
+      ],
+      [
+       "Bed is for sleep only (sex is the exception)",
+       "Builds a strong bed equals sleep link"
+      ],
+      [
+       "Get up if you cannot sleep",
+       "Breaks the link between bed and worrying about not sleeping"
+      ],
+      [
+       "Challenge unhelpful sleep thoughts",
+       "For example, catastrophising about how awful tomorrow will be"
+      ],
+      [
+       "Practise relaxation",
+       "Counters the tension and anxiety that come with insomnia"
+      ],
+      [
+       "Mindful awareness and acceptance",
+       "Interrupts sleep worries and lets go of forcing sleep"
+      ],
+      [
+       "Other sleep-friendly habits",
+       "Limit caffeine, especially after lunch; keep the room cool, dark and quiet; keep electronics out; exercise regularly"
+      ],
+      [
+       "Avoid naps in general",
+       "Naps can make night sleep harder"
+      ],
+      [
+       "A winding-down routine",
+       "Signals bedtime is near, for example light stretching, reading for pleasure or herbal tea"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "text": "Practice: if your sleep has been poor, choose the guidelines you will follow this week and write the plan in your notebook."
+    }
+   ]
+  },
+  {
+   "id": "nutrition",
+   "title": "Nourish your body and brain",
+   "pages": "164-166",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Food affects physical health. Lots of sugar raises the risk of obesity and problems such as type 2 diabetes, and blood sugar spikes and crashes cause low energy and cravings that keep the cycle going. Growing evidence shows diet also affects mental and emotional health, giving rise to **nutritional psychiatry/psychology**."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Eat more",
+      "Limit or avoid"
+     ],
+     "rows": [
+      [
+       "Vegetables and fruits",
+       "Highly processed foods"
+      ],
+      [
+       "Nuts and legumes",
+       "Refined sugar"
+      ],
+      [
+       "Potatoes and whole grains",
+       "Fast food"
+      ],
+      [
+       "Fish and healthy fats such as olive oil",
+       "Trans fats (for example hydrogenated oil)"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "text": "This pattern resembles the **Mediterranean diet**. The book's evidence:"
+    },
+    {
+     "t": "list",
+     "items": [
+      "A 2009 British Journal of Psychiatry study: a diet high in processed food raised the odds of depression by up to 58 percent over five years. Similar effects have been found for anxiety disorders.",
+      "The first trial of its kind used a Mediterranean-style diet plus fish oil supplements to treat depression. It beat the control condition, cutting depression symptoms by nearly 50 percent on average at three months, and the gain held at six months.",
+      "The diet is appealing because it is not very restrictive: many colourful fruits and vegetables, satisfying healthy fats and enough protein.",
+      "Inflammation seems to be a key mechanism. One study found a diet heavy in inflammation-triggering foods more than doubled the odds of depression; this may apply only to women, though men would also benefit from the same guidelines."
+     ]
+    },
+    {
+     "t": "callout",
+     "kind": "box",
+     "title": "Sidebar quote: Rucklidge and Kaplan",
+     "text": "Julia Rucklidge and Bonnie Kaplan argue that the more a person's diet leans towards fruit, vegetables, healthy fats, nuts and fish, and away from processed food, the more protection it gives against developing a mental disorder."
+    },
+    {
+     "t": "p",
+     "text": "**Challenges to eating well.** The main barrier is inconvenience. Like John with his frozen waffles and vending-machine snacks, rushed people grab what is quick. Healthy eating at home needs planning: choosing recipes, writing a grocery list, shopping and perhaps learning to cook, while processed food just needs a bag opened. Convenience foods also combine fat, sugar and salt, a very rewarding mix, so we can end up eating mostly beige food made from ingredients we cannot name."
+    },
+    {
+     "t": "p",
+     "text": "If you want to eat better, make a plan towards that goal (the book's Resources section points to Mayo Clinic information). Better mental health, better physical health and a longer life make the effort worthwhile."
+    }
+   ]
+  },
+  {
+   "id": "movement",
+   "title": "Move your body",
+   "pages": "166-168",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Regular exercise is essential to every part of health. Beyond physical benefits, research shows it helps anxiety, depression, eating disorders, substance use disorders, chronic pain and neurodegenerative conditions such as Alzheimer's disease. It has been studied most in depression, where the benefits tend to be large. Both **aerobic** (for example running) and **anaerobic** (for example weight lifting) exercise help."
+    },
+    {
+     "t": "p",
+     "text": "How exercise helps:"
+    },
+    {
+     "t": "list",
+     "items": [
+      "Better sleep, which goes with better mental health",
+      "Release of endorphins, the body's natural feel-good chemicals",
+      "A sense of accomplishment from exercising and getting fitter",
+      "Distraction from unhealthy thinking such as rumination",
+      "More blood flow to the brain",
+      "Better executive functions such as organisation and focus",
+      "Social contact with others who exercise",
+      "Time outdoors, when you exercise outside"
+     ]
+    },
+    {
+     "t": "p",
+     "text": "**Getting started** uses the behavioural activation steps from chapter 3:"
+    },
+    {
+     "t": "steps",
+     "items": [
+      "Define what matters to you about being active, for example joy or feeling that you are caring for yourself.",
+      "Find activities you enjoy, even ones not labelled exercise, such as walking with a friend, tennis or a dance class. The more you enjoy it, the more consistently you will do it.",
+      "Schedule specific exercise times in your calendar and start gradually so the goals do not overwhelm you."
+     ]
+    },
+    {
+     "t": "p",
+     "text": "Careful planning lets regular exercise become part of your routine."
+    }
+   ]
+  },
+  {
+   "id": "stress",
+   "title": "Manage stress",
+   "pages": "168-170",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Anything that demands physical, mental or emotional resources creates some **stress**, so stress cannot be avoided. As with emotions, the aim is to manage stress well, not remove it. Hungarian endocrinologist Hans Selye showed a common stress response whatever the source: being chased by an alligator or giving a speech both switch on the **sympathetic nervous system**."
+    },
+    {
+     "t": "callout",
+     "kind": "box",
+     "title": "Sidebar quote: Robert Sapolsky",
+     "text": "In Why Zebras Don't Get Ulcers, Sapolsky offers a deliberately simple picture: depression can be seen as the thinking cortex producing an abstract negative thought and persuading the rest of the brain that it is as real as a physical threat."
+    },
+    {
+     "t": "p",
+     "text": "Selye found we cope well with short-term stress: the body responds, we deal with the situation, and the **parasympathetic nervous system** brings us back to baseline. When stress goes on and on, body and brain wear down. Long-term stress impairs immune function, contributes to digestive and heart problems and psychological illness, and living constantly on high alert is simply unpleasant."
+    },
+    {
+     "t": "p",
+     "text": "**The first step is awareness.** Become curious about how you respond to stress. Ask yourself:"
+    },
+    {
+     "t": "list",
+     "items": [
+      "Is my jaw clenched?",
+      "Is my stomach tight?",
+      "Am I holding tension in my neck and shoulders?",
+      "What is my breathing like?",
+      "What are my thoughts doing?"
+     ]
+    },
+    {
+     "t": "p",
+     "text": "With practice we recognise stress in body and mind sooner and can begin to let it go. Mindfulness (chapter 6) helps."
+    },
+    {
+     "t": "p",
+     "text": "Ways to manage stress:"
+    },
+    {
+     "t": "list",
+     "items": [
+      "Cut unnecessary stress, for example avoid people who create it",
+      "Say no to commitments when already overstretched",
+      "Relax rigid, unrealistic standards (such as insisting a project must be finished today)",
+      "Focus on what is happening right now",
+      "Slow breathing",
+      "Meditation",
+      "A yoga class",
+      "Regular exercise",
+      "Progressive muscle relaxation",
+      "Short breaks through the day",
+      "Going on vacation",
+      "Protecting time away from work each day and at weekends",
+      "Challenging unhelpful thoughts about what you should be doing",
+      "Making time for relaxing things you enjoy, such as reading or a warm bath"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pmr",
+   "title": "Progressive muscle relaxation",
+   "pages": "170-172",
+   "blocks": [
+    {
+     "t": "callout",
+     "kind": "box",
+     "title": "Boxed exercise: Progressive muscle relaxation",
+     "text": "A step-by-step routine for reaching deep relaxation by tensing and releasing muscle groups from the feet upwards, then pairing calm breathing with a cue word."
+    },
+    {
+     "t": "steps",
+     "items": [
+      "Choose a quiet spot where no one will interrupt you, and silence your phone.",
+      "Sit in a chair, legs stretched out and heels on the floor. Get comfortable and close your eyes.",
+      "Work up the body from the feet. For each muscle group, create moderate tension for a few seconds, then let it all go at once and really notice the change from tense to relaxed. Stay relaxed for 30 to 60 seconds before the next group.",
+      "Take a few slow breaths, releasing any leftover tension so the whole body sinks into deep relaxation.",
+      "Focus on your breath. On each out-breath, silently say one word you link with relaxation (for example calm or peace). Keep this up for three to five minutes.",
+      "Gradually come back to the room. Wiggle your fingers and toes, open your eyes when ready, and notice how you feel.",
+      "Practise at least once a day, ideally twice.",
+      "With skill, shorten it: do both legs or both arms together, and only the groups where you hold tension."
+     ]
+    },
+    {
+     "t": "table",
+     "head": [
+      "Muscle group (in order)",
+      "How to tense it"
+     ],
+     "rows": [
+      [
+       "Lower legs",
+       "One leg at a time, pull the toes up towards your head so the shin muscle tightens"
+      ],
+      [
+       "Thighs",
+       "One leg at a time, straighten the leg and tighten the quadriceps at the front of the thigh"
+      ],
+      [
+       "Glutes",
+       "Clench the muscles of your seat"
+      ],
+      [
+       "Abdomen",
+       "Brace the belly muscles, pulling the navel back towards the spine"
+      ],
+      [
+       "Breath",
+       "Take a deep breath that expands the chest, hold it, then release the tension as you breathe out"
+      ],
+      [
+       "Upper arms",
+       "One arm at a time, tighten the upper arm muscles"
+      ],
+      [
+       "Forearms and hands",
+       "One arm at a time, clench a fist and pull it back towards the elbow so the hand, wrist and forearm all tighten"
+      ],
+      [
+       "Neck and upper back",
+       "Hunch both shoulders up towards the ears"
+      ],
+      [
+       "Face and scalp",
+       "Lift the eyebrows and screw the eyes shut at the same time (take out contact lenses first if needed)"
+      ]
+     ]
+    },
+    {
+     "t": "callout",
+     "kind": "key",
+     "title": "Relaxation on cue",
+     "text": "Pairing deep relaxation with a word and an out-breath trains mind and body to relax on cue. When tension rises, take a calming breath and say your word as you breathe out to draw on your training."
+    },
+    {
+     "t": "p",
+     "text": "A busy culture makes relaxing feel unaffordable, but relaxation time is never wasted and is not a luxury. Investing in your well-being makes you more productive and more pleasant company."
+    }
+   ]
+  },
+  {
+   "id": "real-world",
+   "title": "Engage with the real world",
+   "pages": "172-173",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "The author recalls a time before mobile phones, laptops, social media and e-mail; these technologies have spread into every area of life within about a decade."
+    },
+    {
+     "t": "p",
+     "text": "Technology now touches every part of life. It brings real benefits, such as fast sharing of ideas and easy contact with people worldwide, but research points to downsides:"
+    },
+    {
+     "t": "list",
+     "items": [
+      "Heavier Facebook users become less happy and less satisfied with life over time.",
+      "Seeing others look happier or more successful on social media lowers self-esteem and raises anxiety and jealousy.",
+      "More smartphone use at home goes with more work-home conflict.",
+      "More time on technology is linked with more burnout.",
+      "More technology in the bedroom goes with worse sleep."
+     ]
+    },
+    {
+     "t": "p",
+     "text": "Technology can be very addictive, so overuse is easy. We find a loved one's constant phone use irritating, yet may do the same. Reflect on your relationship with screens and notice over a few days how often you reach for your phone. On a screen a whole world is available, yet the scene in front of you never changes. Consider more time in real life:"
+    },
+    {
+     "t": "list",
+     "items": [
+      "Use Do Not Disturb when you want a break",
+      "Sometimes leave the phone at home",
+      "Turn off notifications",
+      "Make meals technology-free",
+      "Make social media harder to reach, for example uninstall it from the phone",
+      "Keep fewer apps, since each one adds reasons to pick up the phone",
+      "Swap the smartphone for a basic mobile phone; the author found this freeing when he did it for three years"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "outside",
+   "title": "Spend time outside",
+   "pages": "174-175",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Being outdoors supports well-being. Greener neighbourhoods are linked with better mental health. In a study by Ian Alcock and colleagues, people who moved to a greener area had improved mental health that lasted through three years of follow-up. Part of this seems to come from more walking for recreation, and parks act as meeting places that help neighbours connect."
+    },
+    {
+     "t": "p",
+     "text": "Natural, non-built settings also seem to help directly: we enjoy natural beauty, perhaps with a sense of spiritual connection, and we get a break from traffic, constant advertising and entertainment, and automatic watchfulness for threatening people."
+    },
+    {
+     "t": "callout",
+     "kind": "box",
+     "title": "Sidebar quote: Rachel Carson",
+     "text": "Rachel Carson wrote that people who take in the beauty of the earth find lasting reserves of strength, and that nature's repeating cycles, such as dawn after night and spring after winter, are deeply healing."
+    },
+    {
+     "t": "list",
+     "items": [
+      "Lab studies show viewing nature scenes engages the parasympathetic nervous system and aids recovery after stress.",
+      "A walk in a natural setting (grassland with scattered trees near a university), compared with an urban walk, reduced rumination and lowered activity in a brain region linked with rumination."
+     ]
+    },
+    {
+     "t": "p",
+     "text": "Ask yourself where you could spend more time in nature for its satisfaction and stress relief."
+    }
+   ]
+  },
+  {
+   "id": "serve",
+   "title": "Serve others",
+   "pages": "175-176",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Self-care is not selfish, because feeling well leaves us more to offer others. It works the other way as well: helping others makes us feel better, and research shows deliberate helping improves anxiety and depression symptoms."
+    },
+    {
+     "t": "p",
+     "text": "Possible reasons helping others helps us:"
+    },
+    {
+     "t": "steps",
+     "items": [
+      "Focusing on others distracts us from our own distress.",
+      "Helping gives meaning and purpose.",
+      "Prosocial acts may release oxytocin, involved in trust and bonding.",
+      "Doing kind things is rewarding in itself and may release dopamine.",
+      "Reaching out may calm the stress response system."
+     ]
+    },
+    {
+     "t": "p",
+     "text": "Ways to serve:"
+    },
+    {
+     "t": "list",
+     "items": [
+      "Support someone you care about who is struggling",
+      "Respond with compassion when someone makes a mistake",
+      "Treat a friend to a meal",
+      "Ease your partner's load today",
+      "Show courtesy to other drivers",
+      "Listen mindfully",
+      "Use words that build others up",
+      "Volunteer for people in harder circumstances",
+      "Help someone who can probably never repay you",
+      "Give away things you do not need to people who can use them",
+      "Lend a neighbour a hand with garden chores",
+      "Prepare food for someone who needs it",
+      "Donate to a charity whose work matters to you",
+      "Visit an acquaintance who is in hospital"
+     ]
+    },
+    {
+     "t": "p",
+     "text": "Helping is contagious: kind acts multiply as others respond in kind. Look for a chance this week, or right now, to brighten someone's day and your own."
+    }
+   ]
+  },
+  {
+   "id": "gratitude",
+   "title": "Give thanks",
+   "pages": "176-178",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Our minds lean towards what is wrong and overlook what is going well. Noticing and appreciating the good often reveals more joy than we expected. **Gratitude** is linked with better mood, lower depression risk, less stress, more life satisfaction and stronger relationships, even with short, simple practices."
+    },
+    {
+     "t": "p",
+     "text": "In one study, people listed either things they were thankful for or recent hassles. The gratitude group had more positive emotion, a more positive view of their lives and more optimism about the future. Gratitude also makes people more willing to help others even at a cost to themselves, because feeling that we have plenty makes sharing easier."
+    },
+    {
+     "t": "p",
+     "text": "Attention is tuned to change, so constant blessings fade into the background. When we look, we usually find a lot, for example:"
+    },
+    {
+     "t": "list",
+     "items": [
+      "Your own bed to sleep in",
+      "People who care about you",
+      "Clothes to wear",
+      "A planet full of life",
+      "A sun that warms the planet and allows photosynthesis",
+      "Food for body and effort",
+      "Electricity, running water and climate control",
+      "Ways to get around",
+      "A reasonably safe place to live",
+      "Lungs that bring in oxygen and remove carbon dioxide",
+      "A brain that makes all your experiences possible",
+      "A heart pumping blood through you",
+      "All five of your senses"
+     ]
+    },
+    {
+     "t": "p",
+     "text": "We often value such things only when we might lose them, like appreciating health after an illness. We can even find gratitude within hardship, for example being thankful for round-the-clock medical care during a night-time trip to the emergency room with a child."
+    },
+    {
+     "t": "callout",
+     "kind": "caution",
+     "title": "Careful with others",
+     "text": "Be wary of urging someone in a hard time to be grateful. It can feel invalidating or dismissive of their struggle."
+    },
+    {
+     "t": "p",
+     "text": "Ways to practise gratitude:"
+    },
+    {
+     "t": "list",
+     "items": [
+      "Keep a daily list of what you are grateful for (doing it before bed may even help sleep)",
+      "Spend a few minutes recalling what you are thankful for",
+      "Tell someone you are grateful to them",
+      "Write and deliver a gratitude letter to someone",
+      "Practise gratitude meditation"
+     ]
+    },
+    {
+     "t": "p",
+     "text": "Recent research suggests expressing gratitude to others works better than only reflecting on it, and may help most when we feel depressed."
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "title": "Chapter summary and homework",
+   "pages": "179-180",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Each of us carries a possible best friend: a voice that can encourage us, celebrate our wins, comfort us when we are low, arrange pleasant experiences, give our strengths a chance and challenge us with kindness. Too often we act against ourselves instead, by being harsh and unforgiving, skipping exercise, cutting sleep, eating badly and shrinking our enjoyment of life."
+    },
+    {
+     "t": "p",
+     "text": "This chapter's approach is to plan your life as you would for someone you love: nourishing food, restful sleep, regular movement, managing stress, time in nature, gratitude and giving to others."
+    },
+    {
+     "t": "callout",
+     "kind": "key",
+     "title": "The practices add up",
+     "text": "Studies of the Mediterranean lifestyle found the diet alone cut depression risk by about 20 percent, while adding more physical activity and socialising raised the reduction to 50 percent."
+    },
+    {
+     "t": "p",
+     "text": "Homework. Start with the steps that matter most to you:"
+    },
+    {
+     "t": "steps",
+     "items": [
+      "Ask whether you treat yourself like someone you care about, and how you would like to treat yourself better.",
+      "Plan and start a steady routine that puts sleep first.",
+      "Make one nutrition change, for example cooking a set number of meals at home each week.",
+      "Add more movement to your day, starting slowly and building up.",
+      "Write a stress-management plan with one small daily activity (such as relaxing music on the way home), one bigger weekly activity (such as yoga) and one monthly activity (such as a professional massage).",
+      "Add more time in nature each week, with other people if possible.",
+      "Find small daily ways to serve others plus bigger regular service (such as weekly volunteering at a food bank).",
+      "Each evening before bed, write down three things you are grateful for."
+     ]
+    }
+   ]
+  }
+ ],
+ "highYield": [
+  {
+   "text": "Habits, energy and mood form a loop: poor habits drain energy and mood, which keep the habits going (John).",
+   "page": 159
+  },
+  {
+   "text": "We act as our own coach; the chapter asks us to plan our lives as we would for someone we love.",
+   "page": 160
+  },
+  {
+   "text": "Most adults need 7 to 9 hours of sleep (7 to 8 for older adults); a minority need only 6.",
+   "page": 160
+  },
+  {
+   "text": "Estimate sleep need by tracking two weeks of time in bed minus time awake, then averaging.",
+   "page": 160
+  },
+  {
+   "text": "Trying to recover lost sleep by going to bed early, sleeping in or napping usually worsens insomnia.",
+   "page": 162
+  },
+  {
+   "text": "CBT-I is the leading treatment for chronic sleep difficulty: fixed sleep times, bed for sleep only, get up if not sleeping, no naps, wind-down routine.",
+   "page": 163
+  },
+  {
+   "text": "A diet high in processed food raised odds of depression by up to 58 percent over five years.",
+   "page": 164
+  },
+  {
+   "text": "A Mediterranean-style diet plus fish oil reduced depression symptoms by nearly 50 percent at three months, maintained at six.",
+   "page": 165
+  },
+  {
+   "text": "Inflammation appears to be a key link between diet and depression.",
+   "page": 165
+  },
+  {
+   "text": "Both aerobic and anaerobic exercise improve mental health; start using behavioural activation steps.",
+   "page": 166
+  },
+  {
+   "text": "Selye: one common stress response whatever the source; short-term stress is handled well, chronic stress wears us down.",
+   "page": 168
+  },
+  {
+   "text": "The first step in managing stress is awareness of how it shows in body and mind.",
+   "page": 169
+  },
+  {
+   "text": "PMR: tense for a few seconds, release at once, relax 30 to 60 seconds; feet upwards; pair exhale with a cue word; practise once or twice daily.",
+   "page": 170
+  },
+  {
+   "text": "Heavier technology and social media use is linked with lower happiness, burnout and worse sleep.",
+   "page": 172
+  },
+  {
+   "text": "Time in nature reduces rumination, and deliberately helping others improves anxiety and depression symptoms, partly by distracting us from our own distress.",
+   "page": 175
+  },
+  {
+   "text": "Expressing gratitude to others works better than reflecting alone, but do not push gratitude on someone who is struggling.",
+   "page": 178
+  }
+ ],
+ "cases": [
+  {
+   "name": "John",
+   "page": 158,
+   "summary": "John starts the day tired, eats on the run, skips a lunch break for vending-machine snacks and caffeine, and spends the evening on pizza, beer, ice cream and TV instead of the gym. He then lies awake, falls asleep with the TV on and criticises himself in the morning.",
+   "lesson": "Habits, energy and mood feed one another in a loop, and we are effectively our own coach. Changing the instructions we give ourselves, for sleep, food, movement and self-talk, can break the cycle."
+  }
+ ],
+ "techniques": [
+  {
+   "id": "c10-kind-coach",
+   "name": "Coach yourself like someone you love",
+   "strand": "think",
+   "problems": [
+    "self-criticism",
+    "depression",
+    "general"
+   ],
+   "what": "Notice the instructions you give yourself and ask whether a caring coach would give them. Planning life as you would for a loved one shifts you from being your own enemy to your own friend.",
+   "how": [
+    "Review a typical day: sleep, food, movement, stress, self-talk.",
+    "Ask whether a coach who cared about you would direct you this way.",
+    "Ask what you would advise a good friend in your place.",
+    "Pick the changes that matter most and plan them."
+   ],
+   "page": 160,
+   "patient_en": "Imagine you had a coach telling you how to live each day. Would a good coach tell you to skip sleep, skip meals and criticise yourself? You are your own coach. Let us plan your days the way you would for someone you really care about.",
+   "patient_tl": "Isipin po ninyo na may coach kayo na nagsasabi kung paano kayo mamumuhay araw-araw. Sasabihin ba ng mabuting coach na magpuyat kayo, laktawan ang pagkain, at laging pagalitan ang sarili? Kayo po mismo ang coach ninyo. Planuhin natin ang araw ninyo na parang para sa isang taong mahal ninyo."
+  },
+  {
+   "id": "c10-sleep-track",
+   "name": "Track sleep to find your need",
+   "strand": "act",
+   "problems": [
+    "sleep"
+   ],
+   "what": "Most adults need seven to nine hours, but individuals differ. A two-week sleep log shows how much you actually sleep and, with daytime sleepiness, whether you need more.",
+   "how": [
+    "For two weeks, record the time you go to bed and the time you get up.",
+    "Subtract the approximate time awake at the start, middle and end of the night.",
+    "Average the nightly totals.",
+    "If you are often sleepy by day with no medical cause, aim for more sleep."
+   ],
+   "page": 160,
+   "patient_en": "Let us find out how much you really sleep. For two weeks, write down when you go to bed and get up, and roughly how long you lay awake. Then we work out your average and see if you need more.",
+   "patient_tl": "Alamin po natin kung gaano talaga kahaba ang tulog ninyo. Sa loob ng dalawang linggo, isulat ninyo kung anong oras kayo humihiga at bumabangon, at mga gaano katagal kayong gising sa kama. Tapos kukunin natin ang average para makita kung kulang kayo sa tulog."
+  },
+  {
+   "id": "c10-cbti",
+   "name": "CBT-I sleep guidelines",
+   "strand": "act",
+   "problems": [
+    "sleep",
+    "anxiety"
+   ],
+   "what": "CBT for insomnia is the leading treatment for chronic sleep problems. It rebuilds the bed equals sleep link, removes habits that backfire such as naps and sleeping in, and calms the worry and tension that keep insomnia going.",
+   "how": [
+    "Keep the same bedtime and wake time every day and stay in bed only as long as you actually sleep.",
+    "Use the bed only for sleep (and sex); get up if you cannot sleep.",
+    "Avoid naps, limit caffeine after lunch, and keep the bedroom cool, dark, quiet and free of electronics.",
+    "Challenge catastrophic thoughts about tomorrow, and use relaxation and mindful acceptance instead of forcing sleep.",
+    "Follow a calm winding-down routine before bed."
+   ],
+   "page": 163,
+   "patient_en": "When sleep goes wrong, we often try to catch up by napping or sleeping in, and that makes it worse. We will set fixed times to sleep and wake, use the bed only for sleep, and get up if you cannot sleep. A calm routine before bed tells your body it is time to rest.",
+   "patient_tl": "Kapag nasira po ang tulog, madalas bumabawi tayo sa pag-idlip o pagtulog nang tanghali, pero lalo itong lumalala. Magtatakda tayo ng pare-parehong oras ng pagtulog at paggising, gagamitin lang ang kama sa pagtulog, at babangon muna kayo kapag hindi makatulog. Ang kalmadong routine bago matulog ay senyales sa katawan na oras na para magpahinga."
+  },
+  {
+   "id": "c10-eat-well",
+   "name": "Plan to eat for mental health",
+   "strand": "act",
+   "problems": [
+    "depression",
+    "anxiety",
+    "general"
+   ],
+   "what": "A minimally processed, Mediterranean-style diet is linked with lower risk of depression and anxiety and has improved depression in a trial. Because convenience is the main barrier, eating well needs a plan.",
+   "how": [
+    "Eat more vegetables, fruit, nuts, legumes, whole grains, fish and healthy fats.",
+    "Cut back on highly processed food, refined sugar, fast food and trans fats.",
+    "Plan ahead: choose recipes, write a grocery list, shop and cook.",
+    "Start with one change, such as cooking a set number of home meals each week."
+   ],
+   "page": 164,
+   "patient_en": "What we eat affects our mood, not just our body. Eating more vegetables, fruit, fish and whole foods and less processed food is linked with less depression. The hard part is convenience, so let us plan one small change, like cooking at home a few times a week.",
+   "patient_tl": "Ang kinakain po natin ay nakakaapekto rin sa mood, hindi lang sa katawan. Ang mas maraming gulay, prutas, isda at hindi processed na pagkain ay konektado sa mas kaunting depression. Ang mahirap ay ang convenience, kaya magplano tayo ng isang maliit na pagbabago, gaya ng pagluluto sa bahay ilang beses kada linggo."
+  },
+  {
+   "id": "c10-move",
+   "name": "Start moving with behavioural activation",
+   "strand": "act",
+   "problems": [
+    "depression",
+    "anxiety",
+    "stress",
+    "general"
+   ],
+   "what": "Exercise improves sleep, releases endorphins, gives a sense of accomplishment, distracts from rumination and builds social contact. Using the chapter 3 steps makes it enjoyable and sustainable.",
+   "how": [
+    "Define what matters to you about being active.",
+    "Choose enjoyable activities, even ones that do not feel like exercise.",
+    "Schedule specific times in your calendar.",
+    "Start gradually and build up."
+   ],
+   "page": 167,
+   "patient_en": "Exercise helps mood a lot, especially depression. It does not have to be the gym. Pick something you enjoy, like walking with a friend or dancing, put it in your schedule, and start small.",
+   "patient_tl": "Malaki po ang naitutulong ng ehersisyo sa mood, lalo na sa depression. Hindi kailangang gym. Pumili kayo ng gusto ninyo, gaya ng paglalakad kasama ang kaibigan o pagsasayaw, ilagay sa schedule, at magsimula nang paunti-unti."
+  },
+  {
+   "id": "c10-stress-awareness",
+   "name": "Stress awareness check",
+   "strand": "be",
+   "problems": [
+    "stress",
+    "anxiety"
+   ],
+   "what": "Managing stress starts with noticing it. Curious attention to body and mind helps you spot stress early so you can let it go.",
+   "how": [
+    "Pause and check your jaw, stomach, neck and shoulders for tension.",
+    "Notice the quality of your breathing.",
+    "Notice what your thoughts are doing.",
+    "Use mindfulness to let the tension go."
+   ],
+   "page": 169,
+   "patient_en": "Before we can lower stress, we need to notice it. A few times a day, check in: is your jaw clenched, your stomach tight, your shoulders raised? How is your breathing? Just noticing is the first step to letting it go.",
+   "patient_tl": "Bago po natin mabawasan ang stress, kailangan muna natin itong mapansin. Ilang beses sa isang araw, tingnan ninyo ang sarili: nakakuyom ba ang panga, masikip ba ang sikmura, nakataas ba ang balikat? Kumusta ang paghinga? Ang pagpansin pa lang ay unang hakbang na para mabitawan ito."
+  },
+  {
+   "id": "c10-stress-plan",
+   "name": "Stress-management plan",
+   "strand": "act",
+   "problems": [
+    "stress",
+    "anxiety",
+    "general"
+   ],
+   "what": "Stress cannot be removed, but it can be managed by reducing unnecessary demands and building in regular recovery. A plan with daily, weekly and monthly activities keeps this going.",
+   "how": [
+    "Cut unnecessary stress and say no when already overstretched.",
+    "Loosen rigid standards and challenge thoughts about what you should be doing.",
+    "Build in short breaks, protected time off work and enjoyable relaxing activities.",
+    "Write one small daily, one bigger weekly and one monthly stress-relief activity."
+   ],
+   "page": 169,
+   "patient_en": "Stress is part of life, so the goal is to manage it, not get rid of it. Let us plan one small thing each day, one bigger thing each week and one treat each month that helps you unwind, and look at where you can say no.",
+   "patient_tl": "Bahagi po ng buhay ang stress, kaya ang layunin ay ma-manage ito, hindi tuluyang alisin. Magplano tayo ng isang maliit na gawain araw-araw, isang mas malaki kada linggo, at isang espesyal kada buwan na makakatulong sa inyong mag-relax, at tingnan din natin kung saan kayo puwedeng tumanggi."
+  },
+  {
+   "id": "c10-pmr",
+   "name": "Progressive muscle relaxation with a cue word",
+   "strand": "act",
+   "problems": [
+    "stress",
+    "anxiety",
+    "sleep"
+   ],
+   "what": "Tensing and then releasing each muscle group teaches the contrast between tension and relaxation. Pairing the relaxed state with a word on each out-breath trains you to relax on cue.",
+   "how": [
+    "Sit comfortably in a quiet place with eyes closed.",
+    "Tense each muscle group from the feet up for a few seconds, release at once, and relax 30 to 60 seconds.",
+    "Breathe slowly and silently say a calming word on each out-breath for three to five minutes.",
+    "Return slowly, then practise once or twice a day and shorten the routine over time."
+   ],
+   "page": 170,
+   "patient_en": "We will tighten and then relax your muscles, one area at a time, from your feet up to your face. Notice how different relaxed feels from tense. Then, as you breathe out, say a calm word in your mind. With practice, that word and one slow breath can relax you anywhere.",
+   "patient_tl": "Hihigpitan po natin at pagkatapos ay irerelax ang mga kalamnan, isa-isa, mula paa hanggang mukha. Pansinin ninyo ang pagkakaiba ng relaxed sa naninigas. Tapos, sa bawat paghinga palabas, sabihin sa isip ang isang salitang nagpapakalma, gaya ng 'kalma'. Kapag nasanay na, isang mabagal na hinga at ang salitang iyon ay makakapag-relax na sa inyo kahit saan."
+  },
+  {
+   "id": "c10-tech-limits",
+   "name": "Engage with the real world",
+   "strand": "act",
+   "problems": [
+    "stress",
+    "depression",
+    "sleep",
+    "general"
+   ],
+   "what": "Heavy technology and social media use are linked with lower happiness, comparison, burnout and worse sleep. Setting limits frees time for real life and relationships.",
+   "how": [
+    "Notice over a few days how often you reach for your phone.",
+    "Turn off notifications and use Do Not Disturb.",
+    "Make meals technology-free and sometimes leave the phone at home.",
+    "Make social media harder to reach and reduce the number of apps."
+   ],
+   "page": 173,
+   "patient_en": "Phones are useful, but too much screen time is linked with feeling worse, comparing ourselves to others and poor sleep. Try turning off notifications, keeping meals phone-free and removing social media from your phone for a while.",
+   "patient_tl": "Kapaki-pakinabang po ang cellphone, pero ang sobrang screen time ay konektado sa pagiging malungkot, pagkukumpara sa iba, at hindi magandang tulog. Subukan ninyong i-off ang notifications, huwag mag-cellphone habang kumakain, at pansamantalang alisin ang social media sa phone."
+  },
+  {
+   "id": "c10-nature",
+   "name": "Spend time in nature",
+   "strand": "act",
+   "problems": [
+    "stress",
+    "depression",
+    "general"
+   ],
+   "what": "Natural settings calm the stress response, reduce rumination and give a break from traffic, advertising and vigilance. Green spaces also encourage walking and social connection.",
+   "how": [
+    "Identify natural places you can reach.",
+    "Schedule regular time there each week.",
+    "Combine it with walking or time with other people where possible."
+   ],
+   "page": 174,
+   "patient_en": "Time in nature calms the body and quiets repetitive worrying. Where is a park, garden or green place you could walk in this week, maybe with a friend or family?",
+   "patient_tl": "Ang pagpunta po sa kalikasan ay nagpapakalma ng katawan at nagpapahina ng paulit-ulit na pag-iisip. Saan po may parke, hardin o luntiang lugar na puwede ninyong lakaran ngayong linggo, kasama siguro ang kaibigan o pamilya?"
+  },
+  {
+   "id": "c10-serve",
+   "name": "Serve others",
+   "strand": "act",
+   "problems": [
+    "depression",
+    "anxiety",
+    "general"
+   ],
+   "what": "Helping others improves anxiety and depression, likely by distracting from distress, giving meaning, and engaging bonding and reward systems while calming stress. Kindness also spreads.",
+   "how": [
+    "Choose a small daily act of kindness, such as listening mindfully or encouraging someone.",
+    "Plan a bigger regular service, such as weekly volunteering.",
+    "Notice how you feel afterwards."
+   ],
+   "page": 175,
+   "patient_en": "Helping others is not only good for them; it helps us feel better too, including with anxiety and depression. Let us think of one small kind thing you can do each day, and maybe one bigger way to help regularly.",
+   "patient_tl": "Ang pagtulong po sa iba ay hindi lang mabuti para sa kanila; nakakagaan din ito ng loob natin, pati sa anxiety at depression. Mag-isip tayo ng isang maliit na kabutihan na puwede ninyong gawin araw-araw, at baka isang mas malaking paraan ng pagtulong nang regular."
+  },
+  {
+   "id": "c10-gratitude",
+   "name": "Gratitude practice",
+   "strand": "think",
+   "problems": [
+    "depression",
+    "stress",
+    "sleep",
+    "general"
+   ],
+   "what": "The mind drifts to what is wrong and overlooks constant good things. Deliberately noticing and expressing gratitude lifts mood, optimism and relationships; expressing it to others may work best.",
+   "how": [
+    "Each evening before bed, write three things you are grateful for.",
+    "Spend a few minutes recalling what you are thankful for, including everyday things like health and food.",
+    "Tell someone, or write and deliver a letter, thanking them.",
+    "Try gratitude meditation."
+   ],
+   "page": 178,
+   "patient_en": "Our minds easily notice what is wrong and forget what is going well. Each night, write three things you are thankful for, even small ones. Telling someone you are grateful for them can help even more.",
+   "patient_tl": "Madali po sa isip natin na mapansin ang mali at makalimutan ang mabuti. Tuwing gabi, isulat ninyo ang tatlong bagay na ipinagpapasalamat ninyo, kahit maliliit lang. Mas makakatulong pa kung sasabihin ninyo sa isang tao na nagpapasalamat kayo sa kanya."
+  }
+ ],
+ "homework": [
+  {
+   "id": "c10h1",
+   "text": "Take stock of whether you treat yourself like someone you care about, and list ways to treat yourself better.",
+   "page": 179
+  },
+  {
+   "id": "c10h2",
+   "text": "Plan and begin a consistent routine that puts sleep first.",
+   "page": 179
+  },
+  {
+   "id": "c10h3",
+   "text": "Make one nutrition change, such as cooking a set number of meals at home each week.",
+   "page": 179
+  },
+  {
+   "id": "c10h4",
+   "text": "Add more movement to your day, starting slowly and building up.",
+   "page": 180
+  },
+  {
+   "id": "c10h5",
+   "text": "Write a stress-management plan with one small daily, one bigger weekly and one monthly activity.",
+   "page": 180
+  },
+  {
+   "id": "c10h6",
+   "text": "Add more time in nature to your week, with other people if possible.",
+   "page": 180
+  },
+  {
+   "id": "c10h7",
+   "text": "Look for small daily ways to serve others and a bigger regular service project.",
+   "page": 180
+  },
+  {
+   "id": "c10h8",
+   "text": "Each evening before bed, write down three things you are grateful for.",
+   "page": 180
+  },
+  {
+   "id": "c10h9",
+   "text": "If sleep has been poor, choose the sleep guidelines you will follow this week and write them in your notebook.",
+   "page": 164
+  },
+  {
+   "id": "c10h10",
+   "text": "Practise progressive muscle relaxation at least once a day, ideally twice.",
+   "page": 171
+  }
+ ],
+ "glossary": [
+  {
+   "term": "Habits-energy-mood cycle",
+   "def": "The loop in which daily habits affect energy and mood, and energy and mood in turn keep the habits going.",
+   "page": 159
+  },
+  {
+   "term": "Insomnia",
+   "def": "Ongoing trouble falling asleep, staying asleep or waking much earlier than intended despite enough time in bed.",
+   "page": 162
+  },
+  {
+   "term": "CBT-I",
+   "def": "Cognitive behavioral therapy for insomnia; the leading treatment for chronic sleep difficulty, whose guidelines are good sleep habits in general.",
+   "page": 163
+  },
+  {
+   "term": "Bed equals sleep association",
+   "def": "The learned link between the bed and sleeping, strengthened by using the bed only for sleep and getting up when unable to sleep.",
+   "page": 163
+  },
+  {
+   "term": "Nutritional psychiatry/psychology",
+   "def": "A newer field studying how diet affects mental and emotional well-being.",
+   "page": 164
+  },
+  {
+   "term": "Mediterranean-style diet",
+   "def": "A minimally processed eating pattern rich in vegetables, fruit, nuts, legumes, whole grains, fish and healthy fats, low in processed food and sugar.",
+   "page": 164
+  },
+  {
+   "term": "Inflammation",
+   "def": "The body's inflammatory response; a diet that triggers it is linked with higher odds of depression and appears to be a key way diet affects mood.",
+   "page": 165
+  },
+  {
+   "term": "Aerobic and anaerobic exercise",
+   "def": "Aerobic exercise such as running and anaerobic exercise such as weight lifting; both can improve mental health.",
+   "page": 166
+  },
+  {
+   "term": "Endorphins",
+   "def": "The body's natural feel-good chemicals, released during exercise.",
+   "page": 167
+  },
+  {
+   "term": "Stress",
+   "def": "The response to anything that places demands on physical, mental or emotional resources; unavoidable, so the goal is management.",
+   "page": 168
+  },
+  {
+   "term": "Sympathetic nervous system",
+   "def": "The system that switches on the common stress response to meet a challenge, whatever its source.",
+   "page": 168
+  },
+  {
+   "term": "Parasympathetic nervous system",
+   "def": "The system that brings the body back to baseline after stress; viewing nature scenes engages it.",
+   "page": 168
+  },
+  {
+   "term": "Progressive muscle relaxation",
+   "def": "A practice of tensing and then releasing muscle groups in sequence, noticing the contrast, to reach deep relaxation.",
+   "page": 170
+  },
+  {
+   "term": "Cue word",
+   "def": "A single relaxing word said silently on each out-breath during relaxation, so that later the word and a breath can bring on relaxation.",
+   "page": 171
+  },
+  {
+   "term": "Prosocial behaviour",
+   "def": "Acts that help others; may release oxytocin and dopamine and calm the stress system.",
+   "page": 175
+  },
+  {
+   "term": "Gratitude",
+   "def": "Noticing and appreciating the good in life; linked with better mood, less stress and stronger relationships.",
+   "page": 176
+  }
+ ],
+ "cards": [
+  {
+   "q": "What three things form the loop shown in John's case?",
+   "a": "Habits, energy and mood. Habits affect energy and mood, which in turn keep the habits going.",
+   "page": 159
+  },
+  {
+   "q": "Why does the author ask what we would think of John's coach?",
+   "a": "Because John is effectively his own coach. Seeing that we would call such coaching harmful prompts us to give ourselves kinder instructions.",
+   "page": 160
+  },
+  {
+   "q": "How much sleep do most adults need per the National Sleep Foundation?",
+   "a": "Seven to nine hours for most adults, seven to eight for older adults; a minority need only six.",
+   "page": 160
+  },
+  {
+   "q": "How do you estimate your actual sleep?",
+   "a": "Log bedtime and rising time for two weeks, subtract time awake at the start, middle and end of each night, and average the totals.",
+   "page": 160
+  },
+  {
+   "q": "What suggests you are getting enough sleep?",
+   "a": "Usually waking fairly refreshed, not being very sleepy in the day, and not relying on caffeine or stimulants to stay awake.",
+   "page": 161
+  },
+  {
+   "q": "Name three benefits of sleep the chapter gives.",
+   "a": "Better learning and memory, bodily healing, and lower inflammatory markers (sleep loss raises them).",
+   "page": 161
+  },
+  {
+   "q": "Why do attempts to catch up on sleep backfire?",
+   "a": "Sleeping in, early bedtimes and naps make the next night's sleep harder, and lying awake creates anxiety about sleep, which keeps insomnia going after the trigger has gone.",
+   "page": 162
+  },
+  {
+   "q": "What is the leading treatment for chronic sleep difficulty?",
+   "a": "Cognitive behavioral therapy for insomnia (CBT-I).",
+   "page": 163
+  },
+  {
+   "q": "Why get out of bed when you cannot sleep?",
+   "a": "To break the link between the bed and anxiety about not sleeping, protecting the bed equals sleep association.",
+   "page": 163
+  },
+  {
+   "q": "Give three examples of a winding-down routine.",
+   "a": "Gentle stretching, reading for pleasure, or a cup of herbal tea.",
+   "page": 163
+  },
+  {
+   "q": "Which foods does the chapter say to limit or avoid?",
+   "a": "Highly processed foods, refined sugar, fast food and trans fats such as hydrogenated oil.",
+   "page": 164
+  },
+  {
+   "q": "What did the 2009 British Journal of Psychiatry study find?",
+   "a": "A diet high in processed food raised the odds of depression by up to 58 percent over five years.",
+   "page": 164
+  },
+  {
+   "q": "What was the result of the first diet-for-depression trial?",
+   "a": "A Mediterranean-style diet plus fish oil beat the control condition, cutting symptoms by nearly 50 percent at three months, maintained at six months.",
+   "page": 165
+  },
+  {
+   "q": "What is the main barrier to eating healthily, and what is the remedy?",
+   "a": "Inconvenience; the remedy is advance planning such as recipes, grocery lists, shopping and learning to cook.",
+   "page": 165
+  },
+  {
+   "q": "List four ways exercise helps mental health.",
+   "a": "Any four of: better sleep, endorphins, sense of accomplishment, distraction from rumination, more blood flow to the brain, better executive function, social contact, time outdoors.",
+   "page": 167
+  },
+  {
+   "q": "What are the three behavioural activation steps for starting exercise?",
+   "a": "Define what matters to you about being active, find activities you enjoy, and schedule specific times, starting gradually.",
+   "page": 167
+  },
+  {
+   "q": "What did Hans Selye show about stress?",
+   "a": "There is one common stress response whatever the source; we handle short-term stress well, but chronic stress wears body and brain down.",
+   "page": 168
+  },
+  {
+   "q": "What is the first step in managing stress?",
+   "a": "Awareness: becoming curious about how stress shows up in your body, breathing and thoughts.",
+   "page": 169
+  },
+  {
+   "q": "In PMR, how long do you tense and how long do you relax?",
+   "a": "Moderate tension for a few seconds, release all at once, then relax for 30 to 60 seconds before the next group.",
+   "page": 170
+  },
+  {
+   "q": "What is the purpose of the cue word in PMR?",
+   "a": "Pairing the word with an out-breath and deep relaxation trains you to relax on cue later with one breath and the word.",
+   "page": 172
+  },
+  {
+   "q": "How can PMR be shortened over time?",
+   "a": "Do both legs or both arms together and only work the muscle groups where you tend to hold tension.",
+   "page": 171
+  },
+  {
+   "q": "Name three research findings on technology and well-being.",
+   "a": "Any three of: more Facebook use, less happiness; social comparison lowers self-esteem and raises anxiety and jealousy; home smartphone use, work-home conflict; more tech, more burnout; tech in the bedroom, worse sleep.",
+   "page": 172
+  },
+  {
+   "q": "Why does time in nature help?",
+   "a": "It engages the parasympathetic system, reduces rumination, encourages walking and social contact, and gives a break from traffic, advertising and vigilance.",
+   "page": 174
+  },
+  {
+   "q": "Give the five suggested reasons that helping others helps us.",
+   "a": "Distraction from distress, meaning and purpose, oxytocin release, inherent reward with possible dopamine release, and lower stress-system activity.",
+   "page": 175
+  },
+  {
+   "q": "Why might gratitude make us more generous?",
+   "a": "When we realise we have plenty, we are more willing to share, even at a cost to ourselves.",
+   "page": 177
+  },
+  {
+   "q": "What caution does the chapter give about gratitude?",
+   "a": "Do not press gratitude on someone going through a hard time; it can feel invalidating or dismissive.",
+   "page": 178
+  },
+  {
+   "q": "Which works better: reflecting on gratitude or expressing it?",
+   "a": "Expressing it to others, which may be most effective when feeling depressed.",
+   "page": 178
+  },
+  {
+   "q": "How much did adding activity and socialising to the Mediterranean diet reduce depression risk?",
+   "a": "About 50 percent, compared with about 20 percent for the diet alone.",
+   "page": 179
+  }
+ ],
+ "quiz": [
+  {
+   "q": "According to the chapter, what keeps John's unhelpful habits going?",
+   "options": [
+    "His job demands",
+    "The effects of the habits on his energy and mood",
+    "Lack of information about health",
+    "His coworkers' influence"
+   ],
+   "answer": 1,
+   "why": "Habits lower energy and mood, which in turn maintain the habits.",
+   "page": 159
+  },
+  {
+   "q": "What sleep range do National Sleep Foundation guidelines give for most adults?",
+   "options": [
+    "Six to seven hours",
+    "Exactly eight hours",
+    "Seven to nine hours",
+    "Nine to ten hours"
+   ],
+   "answer": 2,
+   "why": "Seven to nine for most adults, seven to eight for older adults.",
+   "page": 160
+  },
+  {
+   "q": "A patient is in bed from 10:00 p.m. to 6:00 a.m., takes 20 minutes to fall asleep and is awake 40 minutes during the night. About how much does she sleep?",
+   "options": [
+    "7 hours",
+    "8 hours",
+    "6 hours",
+    "7 hours 40 minutes"
+   ],
+   "answer": 0,
+   "why": "Eight hours in bed minus one hour awake gives about seven hours of sleep.",
+   "page": 161
+  },
+  {
+   "q": "A man with new insomnia after work stress now naps daily and sleeps in on weekends. What best describes this?",
+   "options": [
+    "A good way to repay sleep debt",
+    "Only a problem if he drinks caffeine",
+    "Required by CBT-I",
+    "A compensation that tends to worsen insomnia"
+   ],
+   "answer": 3,
+   "why": "Sleeping in and napping make night sleep harder and keep insomnia going.",
+   "page": 162
+  },
+  {
+   "q": "Which is NOT a CBT-I guideline in the chapter?",
+   "options": [
+    "Same bedtime and wake time daily",
+    "Get out of bed if you cannot sleep",
+    "Avoid napping",
+    "Spend extra time in bed to rest even when awake"
+   ],
+   "answer": 3,
+   "why": "CBT-I limits time in bed to the time you actually sleep.",
+   "page": 163
+  },
+  {
+   "q": "A patient lies awake thinking that tomorrow will be a disaster without sleep. Which CBT-I element targets this directly?",
+   "options": [
+    "Keeping the room dark",
+    "Limiting caffeine",
+    "Avoiding naps",
+    "Challenging unhelpful thoughts about sleep"
+   ],
+   "answer": 3,
+   "why": "Catastrophic sleep thoughts are addressed by challenging them.",
+   "page": 163
+  },
+  {
+   "q": "By how much did a diet high in processed food raise the odds of depression in the 2009 study?",
+   "options": [
+    "Up to 20 percent",
+    "No effect",
+    "Up to 100 percent",
+    "Up to 58 percent"
+   ],
+   "answer": 3,
+   "why": "Up to 58 percent over five years.",
+   "page": 164
+  },
+  {
+   "q": "What mechanism does the chapter highlight linking diet and depression?",
+   "options": [
+    "Inflammation",
+    "Vitamin deficiency",
+    "Food allergy",
+    "Weight loss"
+   ],
+   "answer": 0,
+   "why": "Diets that trigger inflammation more than doubled the odds of depression in one study.",
+   "page": 165
+  },
+  {
+   "q": "A resident says she would exercise but hates the gym. Following the chapter, what is the best advice?",
+   "options": [
+    "Push through the gym anyway",
+    "Wait until she feels motivated",
+    "Find enjoyable movement such as dancing or walking with a friend and schedule it",
+    "Only aerobic exercise helps mood"
+   ],
+   "answer": 2,
+   "why": "Enjoyable activity, scheduled and started gradually, builds consistency.",
+   "page": 167
+  },
+  {
+   "q": "What did Hans Selye find?",
+   "options": [
+    "Different stressors cause entirely different responses",
+    "There is a common stress response whatever the source",
+    "Short-term stress is the most harmful",
+    "Stress can be eliminated with practice"
+   ],
+   "answer": 1,
+   "why": "A speech and an alligator chase trigger the same basic response.",
+   "page": 168
+  },
+  {
+   "q": "In progressive muscle relaxation, what is the order of muscle groups?",
+   "options": [
+    "Feet upwards to face and scalp",
+    "Face down to feet",
+    "Arms first, then legs",
+    "Any order"
+   ],
+   "answer": 0,
+   "why": "The sequence starts with the lower legs and works upwards, ending with the face and scalp.",
+   "page": 170
+  },
+  {
+   "q": "A nurse feels tense before handover. She has practised PMR with the word 'calm' for weeks. What can she do in the moment?",
+   "options": [
+    "Run through the full sequence at the nurses' station",
+    "Take a slow breath and say her cue word as she breathes out",
+    "Hold her breath until the tension passes",
+    "Tense her whole body as hard as possible"
+   ],
+   "answer": 1,
+   "why": "PMR training lets a breath plus the cue word bring on relaxation on cue.",
+   "page": 172
+  },
+  {
+   "q": "Which finding about technology does the chapter report?",
+   "options": [
+    "More technology time is linked with less burnout",
+    "Phones in the bedroom improve sleep",
+    "Facebook users grow happier over time",
+    "Seeing others' happy posts can lower self-esteem and raise jealousy"
+   ],
+   "answer": 3,
+   "why": "Social comparison online lowers self-esteem and increases anxiety and jealousy.",
+   "page": 172
+  },
+  {
+   "q": "In the nature walk study, what did walking in a natural setting reduce compared with an urban walk?",
+   "options": [
+    "Heart rate only",
+    "Sleep quality",
+    "Appetite",
+    "Rumination and activity in a related brain region"
+   ],
+   "answer": 3,
+   "why": "Rumination and brain activity linked with it both decreased.",
+   "page": 174
+  },
+  {
+   "q": "A depressed patient feels guilty taking time for herself. Which point from the chapter fits best?",
+   "options": [
+    "Self-care is selfish but sometimes needed",
+    "Self-care is not selfish; the better we feel, the more we can give",
+    "She should focus only on others",
+    "Self-care should wait until she recovers"
+   ],
+   "answer": 1,
+   "why": "The chapter frames self-care as enabling us to give more to others.",
+   "page": 175
+  },
+  {
+   "q": "A friend's mother has just been diagnosed with a serious illness. What does the chapter advise about gratitude here?",
+   "options": [
+    "Remind her to count her blessings",
+    "Tell her gratitude cures distress",
+    "Give her a gratitude journal at once",
+    "Be careful urging gratitude, as it can feel invalidating"
+   ],
+   "answer": 3,
+   "why": "Urging gratitude on someone in a hard time can feel dismissive.",
+   "page": 178
+  },
+  {
+   "q": "Which gratitude approach may be most effective when depressed?",
+   "options": [
+    "Silent reflection only",
+    "Avoiding thinking about blessings",
+    "Expressing gratitude to others",
+    "Listing hassles"
+   ],
+   "answer": 2,
+   "why": "Expressing gratitude to others outperforms reflection and may help most in depression.",
+   "page": 178
+  },
+  {
+   "q": "For the stress-management homework, which set matches the book's structure?",
+   "options": [
+    "One daily, one weekly and one monthly activity",
+    "Three daily activities",
+    "One yearly vacation",
+    "Only meditation"
+   ],
+   "answer": 0,
+   "why": "Small daily, bigger weekly and monthly activities, such as music, yoga and a massage.",
+   "page": 180
+  }
+ ],
+ "tagalog": {
+  "title": "Maging Mabait sa Sarili",
+  "points": [
+   "Ang ating mga gawi, enerhiya at mood ay magkakaugnay. Kapag hindi maganda ang gawi, bumababa ang enerhiya at mood, at lalo tayong nahihirapang magbago.",
+   "Tayo mismo ang coach ng sarili natin. Planuhin po natin ang buhay natin na parang para sa isang taong mahal natin.",
+   "Karamihan sa mga adult ay kailangan ng pito hanggang siyam na oras na tulog. Ang pag-idlip at pagtulog nang tanghali para bumawi ay kadalasang nagpapalala ng insomnia.",
+   "Sa CBT-I, pare-pareho ang oras ng tulog at gising, ang kama ay para lang sa pagtulog, at bumabangon muna kapag hindi makatulog.",
+   "Ang pagkaing hindi processed, gaya ng gulay, prutas, isda at whole grains, ay konektado sa mas mababang tsansa ng depression.",
+   "Ang ehersisyo, aerobic man o weights, ay nakakatulong sa mood. Pumili ng gusto ninyo at ilagay sa schedule.",
+   "Hindi maiiwasan ang stress, pero puwede itong i-manage. Ang unang hakbang ay mapansin kung paano ito nararamdaman sa katawan.",
+   "Sa progressive muscle relaxation, hinihigpitan at binibitawan ang bawat grupo ng kalamnan, at may salitang pampakalma sa bawat paghinga palabas.",
+   "Ang pagbawas sa cellphone, paglabas sa kalikasan, at pagtulong sa kapwa ay nakakagaan ng loob at nakakabawas ng paulit-ulit na pag-iisip.",
+   "Ang pasasalamat, lalo na kapag sinasabi sa ibang tao, ay nagpapaganda ng mood, pero huwag itong ipilit sa taong nahihirapan."
+  ],
+  "phrases": [
+   {
+    "en": "If you had a coach who cared about you, would they tell you to live this way?",
+    "tl": "Kung may coach po kayong talagang nagmamalasakit sa inyo, ganito rin ba ang sasabihin niyang gawin ninyo?"
+   },
+   {
+    "en": "Let's plan your day the way you would for someone you love.",
+    "tl": "Planuhin po natin ang araw ninyo na parang para sa isang taong mahal ninyo."
+   },
+   {
+    "en": "For two weeks, please write down when you go to bed and when you get up.",
+    "tl": "Sa loob po ng dalawang linggo, pakisulat kung anong oras kayo humihiga at bumabangon."
+   },
+   {
+    "en": "If you can't sleep after a while, get up and do something calm, then come back to bed when sleepy.",
+    "tl": "Kung hindi po kayo makatulog pagkalipas ng ilang sandali, bumangon muna kayo at gumawa ng tahimik na bagay, tapos bumalik sa kama kapag inaantok na."
+   },
+   {
+    "en": "Try to avoid naps for now, even if you're tired.",
+    "tl": "Iwasan po muna natin ang pag-idlip sa hapon, kahit pagod kayo."
+   },
+   {
+    "en": "What is one small change you could make in what you eat this week?",
+    "tl": "Ano po ang isang maliit na pagbabago sa kinakain ninyo na kaya ninyong gawin ngayong linggo?"
+   },
+   {
+    "en": "What kind of movement do you actually enjoy?",
+    "tl": "Anong klaseng galaw o ehersisyo po ang talagang nag-eenjoy kayo?"
+   },
+   {
+    "en": "Where in your body do you feel the stress right now?",
+    "tl": "Saan po sa katawan ninyo nararamdaman ang stress ngayon?"
+   },
+   {
+    "en": "Tighten this muscle for a few seconds, then let it go all at once and notice the difference.",
+    "tl": "Higpitan po ninyo ang kalamnang ito nang ilang segundo, tapos bitawan nang sabay-sabay at pansinin ang pagkakaiba."
+   },
+   {
+    "en": "Each time you breathe out, say a calming word in your mind.",
+    "tl": "Sa bawat paghinga palabas, sabihin po ninyo sa isip ang isang salitang nagpapakalma."
+   },
+   {
+    "en": "Could you keep your phone away during meals this week?",
+    "tl": "Kaya po ba ninyong hindi mag-cellphone habang kumakain ngayong linggo?"
+   },
+   {
+    "en": "Before bed, write down three things you're thankful for today.",
+    "tl": "Bago po matulog, isulat ninyo ang tatlong bagay na ipinagpapasalamat ninyo ngayong araw."
+   }
+  ]
+ },
+ "extras": {
+  "selfCareAreas": [
+   {
+    "id": "sleep-tight",
+    "name": "Sleep Tight",
+    "keyPoints": [
+     "Most adults need seven to nine hours; older adults seven to eight; a few need six.",
+     "Too little sleep harms mood, energy, focus, relationships, work and driving.",
+     "Sleep supports learning, memory and healing; sleep loss raises inflammatory markers.",
+     "Catching up by napping or sleeping in tends to worsen insomnia.",
+     "CBT-I is the leading treatment for chronic sleep difficulty."
+    ],
+    "actions": [
+     "Track sleep for two weeks and average it.",
+     "Set a planned bedtime and an alarm to start your bedtime routine.",
+     "Pick CBT-I guidelines to follow this week and write them down.",
+     "Start a consistent routine that puts sleep first."
+    ]
+   },
+   {
+    "id": "nourish",
+    "name": "Nourish Your Body and Brain",
+    "keyPoints": [
+     "Diet affects mental as well as physical health (nutritional psychiatry/psychology).",
+     "Favour minimally processed food; limit processed food, refined sugar, fast food and trans fats.",
+     "Processed-food diets raised depression odds up to 58 percent; a Mediterranean-style diet plus fish oil cut depression symptoms by nearly half.",
+     "Inflammation appears to be a key link.",
+     "Inconvenience and the fat, sugar and salt combination make healthy eating hard."
+    ],
+    "actions": [
+     "Make a plan for eating better.",
+     "Plan recipes, write a grocery list and shop ahead.",
+     "Cook a set number of meals at home each week."
+    ]
+   },
+   {
+    "id": "move",
+    "name": "Move Your Body",
+    "keyPoints": [
+     "Exercise helps anxiety, depression, eating and substance use disorders, chronic pain and neurodegenerative conditions.",
+     "Benefits are especially large for depression.",
+     "Both aerobic and anaerobic exercise help.",
+     "Benefits include better sleep, endorphins, accomplishment, distraction from rumination and social contact."
+    ],
+    "actions": [
+     "Define what matters to you about being active.",
+     "Find enjoyable activities, even ones not called exercise.",
+     "Schedule specific times and start gradually."
+    ]
+   },
+   {
+    "id": "manage-stress",
+    "name": "Manage Stress",
+    "keyPoints": [
+     "Stress is unavoidable; the aim is to manage it.",
+     "There is one common stress response regardless of source.",
+     "Short-term stress is handled well; chronic stress wears down body and brain.",
+     "Awareness of stress in body and mind is the first step."
+    ],
+    "actions": [
+     "Check jaw, stomach, neck, shoulders, breathing and thoughts for stress.",
+     "Cut unnecessary stress and say no when overstretched.",
+     "Practise progressive muscle relaxation daily.",
+     "Write a plan with daily, weekly and monthly stress relief."
+    ]
+   },
+   {
+    "id": "real-world",
+    "name": "Engage with the Real World",
+    "keyPoints": [
+     "Technology has real benefits but can be addictive.",
+     "Heavy use is linked with less happiness, social comparison, work-home conflict, burnout and worse sleep.",
+     "Constant phone use can strain relationships."
+    ],
+    "actions": [
+     "Notice how often you reach for your phone.",
+     "Turn off notifications and use Do Not Disturb.",
+     "Make meals technology-free.",
+     "Uninstall social media or reduce apps."
+    ]
+   },
+   {
+    "id": "outside",
+    "name": "Spend Time Outside",
+    "keyPoints": [
+     "Greener neighbourhoods are linked with better mental health that lasts.",
+     "Green spaces encourage walking and social connection.",
+     "Natural settings give a break from traffic, advertising and vigilance.",
+     "Nature engages the parasympathetic system and reduces rumination."
+    ],
+    "actions": [
+     "Choose places in nature to spend more time.",
+     "Add more nature time each week, combined with social contact where possible."
+    ]
+   },
+   {
+    "id": "serve",
+    "name": "Serve Others",
+    "keyPoints": [
+     "Self-care is not selfish; feeling better lets us give more.",
+     "Helping others improves anxiety and depression symptoms.",
+     "Possible reasons: distraction, meaning, oxytocin, dopamine and a calmer stress system.",
+     "Kindness is contagious."
+    ],
+    "actions": [
+     "Look for small ways to serve every day.",
+     "Plan bigger regular service, such as weekly volunteering.",
+     "Brighten someone's day this week, or right now."
+    ]
+   },
+   {
+    "id": "give-thanks",
+    "name": "Give Thanks",
+    "keyPoints": [
+     "The mind focuses on what is wrong and misses ongoing good things.",
+     "Gratitude is linked with better mood, lower depression risk, less stress, more satisfaction and stronger relationships.",
+     "Gratitude makes us more willing to help others.",
+     "Expressing gratitude to others may work best, especially when depressed.",
+     "Do not urge gratitude on someone in a hard time."
+    ],
+    "actions": [
+     "Write three things you are grateful for each evening.",
+     "Spend a few minutes recalling what you are thankful for.",
+     "Tell someone or write them a gratitude letter.",
+     "Practise gratitude meditation."
+    ]
+   }
+  ],
+  "sleepGuidelines": [
+   "Aim for seven to nine hours a night (seven to eight for older adults); a minority need only six.",
+   "Track your sleep for two weeks to estimate how much you actually get.",
+   "If you are often sleepy in the day without a medical explanation, aim for more sleep.",
+   "Plan a specific bedtime based on your wake time and sleep goal.",
+   "Set an alarm to remind you to start your bedtime routine.",
+   "Go to bed and get up at the same time every day.",
+   "Plan to be in bed only for as long as you actually sleep.",
+   "Use the bed for sleep only (sex is the exception).",
+   "Get out of bed if you are struggling to sleep.",
+   "Challenge unhelpful thoughts about sleep, such as catastrophising about the next day.",
+   "Practise relaxation to counter insomnia-related tension and anxiety.",
+   "Use mindful awareness and acceptance to interrupt sleep worries and stop forcing sleep.",
+   "Limit caffeine, especially after lunchtime.",
+   "Keep the bedroom cool, dark and quiet, and keep electronics out.",
+   "Exercise regularly.",
+   "Avoid napping in general.",
+   "Follow a winding-down routine, such as gentle stretching, pleasure reading or herbal tea."
+  ],
+  "pmr": {
+   "intro": "Progressive muscle relaxation is a way to reach deep relaxation. Sit in a quiet place with legs stretched out, heels on the floor and eyes closed, phone silenced. Working from the feet upwards, tense each major muscle group moderately for a few seconds, then let go all at once and really notice the shift from tense to relaxed. Stay relaxed for 30 to 60 seconds before moving to the next group.",
+   "groups": [
+    {
+     "area": "Lower legs",
+     "action": "One leg at a time, pull the toes up towards your head so the shin muscle tightens."
+    },
+    {
+     "area": "Thighs",
+     "action": "One leg at a time, tighten the quadriceps at the front of the thigh."
+    },
+    {
+     "area": "Glutes",
+     "action": "Clench the muscles of your seat."
+    },
+    {
+     "area": "Abdomen",
+     "action": "Brace the belly muscles, pulling the navel back towards the spine."
+    },
+    {
+     "area": "Breath",
+     "action": "Take a deep breath that expands the chest, hold it, then release the tension as you breathe out."
+    },
+    {
+     "area": "Upper arms",
+     "action": "One arm at a time, tighten the upper arm muscles."
+    },
+    {
+     "area": "Forearms and hands",
+     "action": "One arm at a time, clench a fist and pull it back towards the elbow so the hand, wrist and forearm all tighten."
+    },
+    {
+     "area": "Neck and upper back",
+     "action": "Hunch both shoulders up towards the ears."
+    },
+    {
+     "area": "Face and scalp",
+     "action": "Lift the eyebrows and screw the eyes shut at the same time (take out contact lenses first if needed)."
+    }
+   ],
+   "closing": "Take a few slow breaths to release any leftover tension. Then follow the breath and silently say a relaxing word on each out-breath for three to five minutes. Slowly return, wiggle fingers and toes, open your eyes and notice how you feel. Practise at least once a day, ideally twice. As you improve, shorten it by doing both legs or both arms together and only the groups where you hold tension; eventually a calming breath and your word can bring relaxation on cue."
+  },
+  "waysToServe": [
+   "Show support when someone you care about is struggling",
+   "Respond with compassion when someone makes a mistake",
+   "Treat a friend to a meal",
+   "Ease your partner's load today",
+   "Show courtesy to other drivers",
+   "Listen mindfully to another person",
+   "Use your words to build others up",
+   "Volunteer your time for people in less fortunate circumstances",
+   "Go out of your way for someone who can probably never repay you",
+   "Donate things you do not need to people who could use them",
+   "Lend a neighbour a hand with garden chores",
+   "Prepare food for someone who needs it",
+   "Donate money to a charity whose work you find meaningful",
+   "Visit an acquaintance who is in hospital"
+  ],
+  "gratitudePractices": [
+   "Write down things you are grateful for each day (before bed may even improve sleep)",
+   "Spend a few minutes recalling things you are thankful for",
+   "Tell a person in your life that you are grateful to them",
+   "Write and deliver a letter expressing your gratitude to someone",
+   "Practise gratitude meditation"
+  ]
+ }
+}
