@@ -4,6 +4,20 @@
    then bump APP_META.version, VERSION in sw.js, and "Latest version" in the footer / README. */
 window.APP_CHANGELOG = [
   {
+    version: '1.1.0',
+    date: '2026-12-18',
+    title: 'Ten new practice tools',
+    items: [
+      { type: 'feature', text: 'Goal-setting workshop (Chapter 2): what makes a goal work, questions for six life areas, a “fix the goal” drill and a sheet for your own goals.', href: '#/goals' },
+      { type: 'feature', text: 'Mindfulness practice: guided timers for breath meditation, mindful walking and other everyday practices, the anger meditation and progressive muscle relaxation, plus a myth drill.', href: '#/practice' },
+      { type: 'feature', text: 'Stay on task (Chapter 7): drivers of procrastination, replies to permission-giving thoughts, a to-do list with priority and due date, and a 25-minute focus timer.', href: '#/ontask' },
+      { type: 'feature', text: 'Anger toolkit (Chapter 9): the anger model, “should” rewrites, calming phrases, your triggers, and an anger diagram with a plan in advance.', href: '#/anger' },
+      { type: 'feature', text: 'Case vignettes: 49 short cases across all chapters. Choose the strategy that fits best.', href: '#/vignettes' },
+      { type: 'feature', text: 'Self-care review, sleep guidelines, stress plan and gratitude log (Chapter 10), and a printable staying-well plan (Conclusion).', href: '#/selfcare' },
+      { type: 'update', text: 'The menu now groups the worksheets and timers under “Tools by chapter”, and each chapter page links to its own tools.' }
+    ]
+  },
+  {
     version: '1.0.1',
     date: '2026-12-18',
     title: 'New app icon',

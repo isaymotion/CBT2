@@ -115,12 +115,19 @@
     { label: 'High-yield', href: '#/highyield', icon: 'star', group: 'Study' },
     { label: 'Glossary', href: '#/glossary', icon: 'abc', group: 'Study' },
     { label: 'Strategy finder', href: '#/finder', icon: 'compass', group: 'Practise' },
+    { label: 'Case vignettes', href: '#/vignettes', icon: 'users', group: 'Practise' },
     { label: 'Thinking error drill', href: '#/errors', icon: 'alert', group: 'Practise' },
-    { label: 'Thought record trainer', href: '#/record', icon: 'note', group: 'Practise' },
-    { label: 'Downward arrow and core beliefs', href: '#/arrow', icon: 'arrowdown', group: 'Practise' },
-    { label: 'Activation planner', href: '#/activate', icon: 'sun', group: 'Practise' },
-    { label: 'Exposure ladder', href: '#/ladder', icon: 'ladder', group: 'Practise' },
     { label: 'Homework checklist', href: '#/homework', icon: 'check', group: 'Practise' },
+    { label: 'Goal-setting workshop', href: '#/goals', icon: 'target', group: 'Tools by chapter' },
+    { label: 'Activation planner', href: '#/activate', icon: 'sun', group: 'Tools by chapter' },
+    { label: 'Thought record trainer', href: '#/record', icon: 'note', group: 'Tools by chapter' },
+    { label: 'Downward arrow and core beliefs', href: '#/arrow', icon: 'arrowdown', group: 'Tools by chapter' },
+    { label: 'Mindfulness practice', href: '#/practice', icon: 'clock', group: 'Tools by chapter' },
+    { label: 'Stay on task', href: '#/ontask', icon: 'list', group: 'Tools by chapter' },
+    { label: 'Exposure ladder', href: '#/ladder', icon: 'ladder', group: 'Tools by chapter' },
+    { label: 'Anger toolkit', href: '#/anger', icon: 'flame', group: 'Tools by chapter' },
+    { label: 'Self-care and gratitude', href: '#/selfcare', icon: 'heart', group: 'Tools by chapter' },
+    { label: 'My staying-well plan', href: '#/plan', icon: 'shield', group: 'Tools by chapter' },
     { label: 'Tagalog', href: '#/tagalog', icon: 'chat', group: 'Teach' },
     /* ===== add your screens' NAV entries here, e.g. { label: 'Birthdays', href: '#/birthdays', icon: 'calendar', group: 'Screens' }, ===== */
     { label: 'What’s new', tkey: 'nav.whatsNew', href: '#/whats-new', icon: 'news', group: 'App', tile: false, badge: 'news' },
@@ -583,7 +590,7 @@
         '<li>Every chapter guide, card and question is paraphrased from <em>Cognitive Behavioral Therapy Made Simple</em> (Seth J. Gillihan, 2018) and carries the book page so you can read the original.</li>' +
         '<li>Practice sheets (thought records, chains, planners, ladders) stay on this device and are included in your backup. Do not enter patient names or identifying details.</li>' +
         '<li>The Tagalog text is a draft pending Dr. Navarro’s review.</li>' +
-        '<li>Coming in 1.1: goal-setting workshop, anger and procrastination toolkits, guided practice timers, case vignettes, self-care review and gratitude log, and a staying-well plan.</li></ul></div>' +
+        '<li>The guided timers and worksheets are for learning the exercises yourself before you teach them. They are not a treatment programme.</li></ul></div>' +
       '<h2>Urgent help</h2><div class="callout callout--caution"><p class="callout__title">This app is a study aid, not treatment</p>The book advises seeking professional help for severe symptoms or thoughts of self-harm. In the Philippines: NCMH Crisis Hotline 1553 (landline), 0917-899-8727 or 0919-057-1553, open 24 hours; emergency 911; or go to the nearest emergency room.</div>' +
       '<h2>' + esc(t('about.tips')) + '</h2><div class="card"><ul class="prose" style="margin:0;padding-left:1.2em">' +
         [1, 2, 3, 4, 5].map(function (i) { return '<li>' + rich(t('about.tip' + i)) + '</li>'; }).join('') +
@@ -1374,6 +1381,418 @@
       ['Activation planner', '#/activate', 'behavioural activation values activities difficulty daily activities log enjoyment importance mood rating'], ['Exposure ladder', '#/ladder', 'exposure hierarchy discomfort level safety behaviours faces of fear phobia panic'],
       ['Homework checklist', '#/homework', 'chapter homework practice'], ['Flashcards', '#/review', 'spaced repetition review cards'], ['Quiz', '#/quiz', 'questions test'], ['High-yield', '#/highyield', 'must know summary']]
       .forEach(function (x) { SEARCH_INDEX.push({ title: x[0], text: x[2], href: x[1], kind: 'Tool' }); });
+  })();
+
+  /* ===================================================================================
+     RELEASE 1.1 SCREENS: goal-setting workshop, mindfulness practice (guided timers and myths),
+     stay on task, anger toolkit, case vignettes, self-care and gratitude, staying-well plan.
+     =================================================================================== */
+  ICONS.flame = '<path d="M12 3c1 3.5 5 5.5 5 10a5 5 0 0 1-10 0c0-2 1-3.2 2-4.2.3 1.6 1 2.4 2 2.7-.6-3 .2-6 1-8.500z"/>';
+  ICONS.heart = '<path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.600A4 4 0 0 1 19 10c0 5.600-7 10-7 10z"/>';
+  ICONS.shield = '<path d="M12 3l7 3v6c0 4.500-3 7.500-7 9-4-1.500-7-4.500-7-9V6z"/><path d="M9 12l2.200 2.200L15 10.500"/>';
+  function tabsRow(label, tabs, cur) {
+    return '<div class="filters no-print" role="group" aria-label="' + esc(label) + '">' + tabs.map(function (x) { return '<a class="filter" href="' + x[0] + '" aria-pressed="' + (x[2] === cur) + '">' + esc(x[1]) + '</a>'; }).join('') + '</div>';
+  }
+  function ul(a) { return '<ul class="tight">' + arr(a).map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ul>'; }
+  function ol(a) { return '<ol class="steps">' + arr(a).map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ol>'; }
+  function wsOne(key) { var l = wsList(key); return l[0] || wsNew(key, {}); }   // a sheet there is only one of
+  function mapGet(key) { var m = store.get('ws:' + key, null); return m && typeof m === 'object' && !Array.isArray(m) ? m : {}; }
+  function mapSet(key, m) { store.set('ws:' + key, m); }
+  function strandLists(n) {
+    var ts = TECH.filter(function (x) { return x.ch === n; });
+    return ['think', 'act', 'be'].map(function (s) {
+      var l = ts.filter(function (x) { return x.strand === s; });
+      return l.length ? '<details class="iv"><summary>' + STRAND[s] + ' · ' + STRAND_SUB[s] + ' <span class="pg">' + plural(l.length, 'strategy', 'strategies') + '</span></summary><div class="stack" style="padding-bottom:12px">' + l.map(techRow).join('') + '</div></details>' : '';
+    }).join('');
+  }
+  function grow(el) { el.style.height = 'auto'; el.style.height = (el.scrollHeight + 2) + 'px'; }
+  function growAll() { var t = main.querySelectorAll('textarea.field'); for (var i = 0; i < t.length; i++) grow(t[i]); }
+  main.addEventListener('input', function (e) { if (e.target.tagName === 'TEXTAREA') grow(e.target); });
+  window.addEventListener('beforeprint', growAll);
+  function tick(act, on, label, attrs) { return '<button type="button" class="skill__b" data-act="' + act + '" ' + attrs + ' aria-pressed="' + (!!on) + '" aria-label="' + esc(label) + '">' + icon('check', 'skill__ico') + '</button>'; }
+
+  /* ---------- Guided practice player (timers) ---------- */
+  var TM = null, AC = null, WL = null, FAST = Number(window.CMS_FAST) || 1;
+  function chime() {
+    if (store.get('chime', 'on') === 'off') return;
+    try {
+      var C = window.AudioContext || window.webkitAudioContext; if (!C) return;
+      AC = AC || new C(); if (AC.state === 'suspended') AC.resume();
+      var o = AC.createOscillator(), g = AC.createGain(), t0 = AC.currentTime;
+      o.type = 'sine'; o.frequency.value = 528;
+      g.gain.setValueAtTime(0.0001, t0); g.gain.exponentialRampToValueAtTime(0.25, t0 + 0.03); g.gain.exponentialRampToValueAtTime(0.0001, t0 + 1.4);
+      o.connect(g); g.connect(AC.destination); o.start(t0); o.stop(t0 + 1.5);
+    } catch (e) {}
+  }
+  function wake(on) {
+    try {
+      if (on && navigator.wakeLock && !WL) navigator.wakeLock.request('screen').then(function (l) { WL = l; }, function () {});
+      if (!on && WL) { WL.release(); WL = null; }
+    } catch (e) {}
+  }
+  function tmStop() { if (TM) { clearInterval(TM.h); TM = null; } wake(false); }
+  function clock(ms) { var s = Math.max(0, Math.ceil(ms / 1000)); return Math.floor(s / 60) + ':' + pad2(s % 60); }
+  function pracLog() { return store.get('prac', null) || {}; }
+  function tmStart(id, name, phases, doneHTML) {   // phases: [{k, text, secs}]; secs 0 = wait for Next
+    tmStop();
+    TM = { id: id, name: name, phases: phases, i: 0, left: 0, running: true, last: Date.now(), doneHTML: doneHTML || '' };
+    tmEnter(0, true);
+    TM.h = setInterval(function () {
+      if (!TM) return;
+      var now = Date.now(), d = (now - TM.last) * FAST; TM.last = now;
+      var p = TM.phases[TM.i];
+      if (!TM.running || !p || !p.secs) return;
+      TM.left -= d;
+      if (TM.left <= 0) { chime(); tmEnter(TM.i + 1); } else tmClock();
+    }, 200);
+    wake(true); chime();
+  }
+  function tmEnter(i, quiet) {
+    if (!TM) return;
+    if (i >= TM.phases.length) return tmFinish(true);
+    TM.i = Math.max(0, i); TM.left = (TM.phases[TM.i].secs || 0) * 1000; TM.last = Date.now(); tmPaint();
+  }
+  function tmFinish(complete) {
+    var box = document.getElementById('player'), t = TM; tmStop();
+    if (!box || !t) return;
+    if (complete) { var lg = pracLog(), e = lg[t.id] || { n: 0 }; e.n++; e.last = isoToday(); lg[t.id] = e; store.set('prac', lg); }
+    box.innerHTML = '<div class="result-card"><h2 style="margin-top:0">' + (complete ? 'Practice complete' : 'Practice ended') + '</h2><p>' + (complete ? 'Notice how you feel now. ' : '') + esc(t.name) + (complete ? ': done ' + plural((pracLog()[t.id] || {}).n || 1, 'time') + ' on this device.' : '.') + '</p>' + t.doneHTML + '<p class="actions"><button type="button" class="btn btn--solid" data-act="again">Back to the instructions</button></p></div>';
+    box.scrollIntoView({ block: 'nearest' });
+  }
+  function tmClock() { var c = document.getElementById('tm-clock'); if (c && TM) c.textContent = clock(TM.left); }
+  function tmPaint() {
+    var box = document.getElementById('player'); if (!box || !TM) return;
+    var p = TM.phases[TM.i], timed = !!p.secs;
+    box.innerHTML = '<div class="player" aria-live="polite"><div class="tally"><span>' + (TM.i + 1) + ' / ' + TM.phases.length + '</span><div class="tally__bar"><span class="tally__known" style="width:' + pct(TM.i, TM.phases.length) + '%"></span></div></div>' +
+      '<p class="player__k">' + esc(p.k || '') + '</p><p class="player__t">' + esc(p.text) + '</p>' +
+      (timed ? '<p class="player__clock" id="tm-clock" aria-hidden="true">' + clock(TM.left) + '</p>' : '<p class="muted">Take as long as you like, then go on.</p>') +
+      '<p class="actions">' + (TM.i > 0 ? '<button type="button" class="btn" data-act="tm-back">Back</button> ' : '') +
+      (timed ? '<button type="button" class="btn" data-act="tm-pause">' + (TM.running ? 'Pause' : 'Resume') + '</button> ' : '') +
+      '<button type="button" class="btn' + (timed ? '' : ' btn--solid') + '" data-act="tm-next">' + (TM.i + 1 >= TM.phases.length ? 'Finish' : (timed ? 'Skip' : 'Next')) + '</button> <button type="button" class="btn" data-act="tm-end">End</button></p></div>';
+  }
+  function soundBtn() { var on = store.get('chime', 'on') !== 'off'; return '<button type="button" class="btn" data-act="tm-sound" aria-pressed="' + on + '">Chime ' + (on ? 'on' : 'off') + '</button>'; }
+  function segRadio(name, label, opts, cur, unit) {
+    return '<div class="wsf"><span class="lbl">' + esc(label) + '</span><div class="seg">' + opts.map(function (o) { return '<label><input type="radio" name="' + name + '" value="' + o + '"' + (o === cur ? ' checked' : '') + '><span>' + o + (unit ? ' ' + unit : '') + '</span></label>'; }).join('') + '</div></div>';
+  }
+  function radioVal(name, dflt) { var r = main.querySelector('input[name="' + name + '"]:checked'); return r ? Number(r.value) : dflt; }
+  function practices() {
+    var out = [];
+    arr(ex(6).practices).forEach(function (p) { if (arr(p.steps).length) out.push({ id: p.id, name: p.name, steps: p.steps, page: p.page, ch: 6, note: p.note || '', kind: p.id === 'sitting-meditation' ? 'sit' : 'paced' }); });
+    var am = ex(9).angerMeditation; if (am) out.push({ id: 'anger-meditation', name: 'Meditation for managing anger', steps: am.steps, page: am.page, ch: 9, note: am.why, kind: 'manual' });
+    var pm = ex(10).pmr; if (pm) out.push({ id: 'pmr', name: 'Progressive muscle relaxation', steps: arr(pm.groups).map(function (g) { return g.area + ': ' + g.action; }), page: 170, ch: 10, note: '', kind: 'pmr' });
+    return out;
+  }
+  function pmrPhases(relax, breathe) {
+    var pm = ex(10).pmr, ph = [{ k: 'Get ready', text: 'Sit somewhere quiet with your legs stretched out, heels on the floor and eyes closed. Silence your phone. Tense each muscle group moderately, then let go all at once and notice the change.', secs: 0 }];
+    arr(pm.groups).forEach(function (g) {
+      var sides = /^One (leg|arm) at a time/i.test(g.action) ? ['first side', 'other side'] : [''];
+      sides.forEach(function (s) {
+        ph.push({ k: 'Tense · ' + g.area + (s ? ' (' + s + ')' : ''), text: g.action, secs: 5 });
+        ph.push({ k: 'Release · ' + g.area + (s ? ' (' + s + ')' : ''), text: 'Let go all at once. Notice the shift from tense to relaxed.', secs: relax });
+      });
+    });
+    ph.push({ k: 'Breathe', text: 'Take a few slow breaths to release what is left. Then follow the breath and silently say a relaxing word on each out-breath.', secs: breathe * 60 });
+    ph.push({ k: 'Return', text: 'Come back slowly. Wiggle your fingers and toes, open your eyes and notice how you feel.', secs: 0 });
+    return ph;
+  }
+  TITLES.practice = 'Mindfulness practice';
+  VIEWS.practice = function (id) {
+    var P = practices(), lg = pracLog(), back = ['#/practice', 'Mindfulness practice'];
+    if (id === 'myths') {
+      var D = arr(ex(6).mythDrill);
+      mcqStart({ items: pickRound(D, 'myths', 10).map(function (d) { return { id: d.id, q: d.statement, options: ['The book agrees', 'A myth, according to the book'], answer: d.isTrue ? 0 : 1, why: d.why, page: ex(6).mythPage, tag: 'Mindfulness: myth or not?' }; }),
+        statKey: 'myths', grid: true, requeue: true, keepOrder: true,
+        done: function () { return '<p>' + rightCount('myths', D) + ' of ' + D.length + ' statements sorted correctly so far.</p><p class="actions"><a class="btn btn--solid" href="#/practice/myths" data-act="again">New round</a> <a class="btn" href="#/practice">Mindfulness practice</a></p>'; } });
+      return page(head('Mindfulness myths', 'Decide whether the book agrees with each statement or lists it as a myth. From Chapter 6.', back) + '<div id="mcq"></div>');
+    }
+    MCQ = null;
+    if (id) {
+      var p = byId(P, id); if (!p) return missingView();
+      var n = (lg[p.id] || {}).n || 0, setup;
+      if (p.kind === 'sit') setup = segRadio('tm-min', 'Length', [3, 5, 10, 15, 20], 5, 'min') + '<p class="muted">The book suggests five minutes as a good length to start with.</p>';
+      else if (p.kind === 'paced') setup = segRadio('tm-min', 'Length', [2, 5, 10, 15], 5, 'min') + '<p class="muted">The timer moves through the points above at an even pace. You can also simply read them and practise without the timer.</p>';
+      else if (p.kind === 'pmr') setup = segRadio('tm-relax', 'Relax after each muscle group for', [30, 45, 60], 30, 'sec') + segRadio('tm-min', 'Breathing with your word at the end', [3, 4, 5], 3, 'min') + '<p class="muted">Each group is tensed for about five seconds. The whole practice takes roughly ' + '10 to 20 minutes.</p>';
+      else setup = '<p class="muted">This practice is not timed. Move to the next step when you are ready. If you feel overwhelmed at any point, return to the breath.</p>';
+      var pm = ex(10).pmr;
+      return page(head(p.name, chTag(p.ch) + ', p. ' + p.page + (n ? ' · practised ' + plural(n, 'time') : ''), back) +
+        (p.kind === 'pmr' && pm ? '<p class="lead">' + esc(pm.intro) + '</p>' : '') +
+        '<h2>' + (p.kind === 'pmr' ? 'Muscle groups, feet upwards' : 'How to do it') + '</h2><div class="card">' + ol(p.steps) + '</div>' +
+        (p.kind === 'pmr' && pm ? '<p class="muted">' + esc(pm.closing) + '</p>' : (p.note ? '<p class="muted">' + esc(p.note) + '</p>' : '')) +
+        '<h2 class="no-print">Guided practice</h2><div id="player" class="no-print"><div class="card">' + setup + '<p class="actions" style="margin-bottom:0"><button type="button" class="btn btn--solid" data-act="tm-start" data-id="' + esc(p.id) + '">Start</button> ' + soundBtn() + '</p></div></div>' +
+        '<div class="callout callout--box"><p class="callout__title">For your own practice</p>A study aid for learning the exercises before you teach them. Stop if a practice makes you feel worse.</div>');
+    }
+    var groups = [[6, 'Mindfulness (Chapter 6)'], [9, 'Anger (Chapter 9)'], [10, 'Relaxation (Chapter 10)']];
+    return page(head('Mindfulness practice', 'Guided timers for the exercises the book gives instructions for, and a myth drill. From Chapters 6, 9 and 10.') +
+      '<div class="duo" style="margin-bottom:18px"><a class="mini" href="#/practice/sitting-meditation"><span class="mini__k">Start here</span><span class="mini__t">Breath meditation, 5 minutes</span></a><a class="mini" href="#/practice/myths"><span class="mini__k">Drill</span><span class="mini__t">Mindfulness: myth or not?</span></a></div>' +
+      groups.map(function (g) {
+        var l = P.filter(function (p) { return p.ch === g[0]; });
+        return l.length ? '<h2>' + g[1] + '</h2><div class="stack">' + l.map(function (p) {
+          var k = (lg[p.id] || {}).n || 0;
+          return '<a class="row row--sm" href="#/practice/' + esc(p.id) + '"><span class="row__ico">' + icon('clock') + '</span><span><h3>' + esc(p.name) + '</h3><p class="row__meta">p. ' + esc(p.page) + ' · ' + plural(p.steps.length, 'step') + (k ? ' · practised ' + plural(k, 'time') : '') + '</p></span></a>';
+        }).join('') + '</div>' : '';
+      }).join('') +
+      (arr(ex(6).practices).some(function (p) { return !arr(p.steps).length; }) ? '<p class="muted">The book also names the body scan, meditation on sounds and loving-kindness meditation, but gives no instructions for them, so they have no timer here.</p>' : ''));
+  };
+  AFTER.practice = function () { mcqPaint(); };
+  window.addEventListener('hashchange', tmStop);
+
+  /* ---------- Goal-setting workshop (Chapter 2) ---------- */
+  TITLES.goals = 'Goal-setting workshop';
+  VIEWS.goals = function (tab) {
+    var X = ex(2), areas = arr(X.lifeAreas), back = ['#/chapter/2', 'Chapter 2'];
+    var tabs = tabsRow('Workshop parts', [['#/goals', 'Method', undefined], ['#/goals/drill', 'Fix the goal', 'drill'], ['#/goals/mine', 'My goals', 'mine']], tab);
+    if (tab === 'drill') {
+      var D = arr(X.goalDrill), PR = arr(X.problems), names = PR.map(function (p) { return p.name; });
+      mcqStart({ items: pickRound(D, 'goals', 10).map(function (d) {
+          var pr = byId(PR, d.problem), nm = pr ? pr.name : d.problem, opts = shuffle([nm].concat(distract(names, nm, 3))), pn = byId(arr(X.principles), pr ? pr.principle : '');
+          return { id: d.id, q: (d.context ? d.context + ' ' : '') + '“' + d.goal + '”', options: opts, answer: opts.indexOf(nm), why: d.why + ' A better version: “' + d.rewrite + '”', page: pn ? pn.page : 20, tag: 'What most needs fixing in this goal?' };
+        }), statKey: 'goals', requeue: true, keepOrder: true,
+        done: function () { return '<p>' + rightCount('goals', D) + ' of ' + D.length + ' goals diagnosed correctly so far.</p><p class="actions"><a class="btn btn--solid" href="#/goals/drill" data-act="again">New round</a> <a class="btn" href="#/goals/mine">Write my goals</a></p>'; } });
+      return page(head('Fix the goal', 'Name the main weakness in each goal, then compare your rewrite with the model one.', back) + tabs + '<div id="mcq"></div>');
+    }
+    MCQ = null;
+    if (tab === 'mine') {
+      var items = wsList('goal'), notes = wsOne('goalnotes');
+      return page(head('My goals', 'Start from your strengths, review each life area, then write goals that pass the checks.', back) + tabs + PRIVACY +
+        wsFormHTML('goalnotes', notes, [{ k: 'strengths', label: 'My strengths', hint: 'What do you bring to the world? What would people who love you say? Keep these in view while you set goals.' }, { k: 'tenYears', label: 'Ten years from now', hint: 'How would you want the people who know you best to describe you?' }]) +
+        '<h2 class="no-print">Add a goal</h2><div class="card no-print"><div class="wsf"><label class="lbl" for="goal-area">Life area</label><select class="field" id="goal-area">' + areas.map(function (a) { return '<option value="' + esc(a.id) + '">' + esc(a.name) + '</option>'; }).join('') + '</select></div>' +
+        '<div class="wsf"><label class="lbl" for="goal-text">Goal</label><p class="muted wsf__h">Specific enough that you will know when you have met it.</p><input class="field" id="goal-text" autocomplete="off"></div>' +
+        '<div class="wsf"><label class="lbl" for="goal-why">Why it matters to me</label><input class="field" id="goal-why" autocomplete="off"></div>' +
+        '<p class="actions" style="margin-bottom:0"><button type="button" class="btn btn--solid" data-act="goal-add">Add goal</button></p></div>' +
+        (items.length ? areas.filter(function (a) { return items.some(function (i) { return i.area === a.id; }); }).map(function (a) {
+          return '<h2>' + esc(a.name) + '</h2><ul class="skills">' + items.filter(function (i) { return i.area === a.id; }).map(function (i) {
+            return '<li class="skill skill--x">' + tick('list-done', i.done, 'Mark as reached', 'data-ws="goal" data-id="' + esc(i.id) + '"') + '<span class="skill__t">' + esc(i.goal) + (i.why ? '<small>' + esc(i.why) + '</small>' : '') + '</span><button type="button" class="link-btn no-print" data-act="list-del" data-ws="goal" data-id="' + esc(i.id) + '" aria-label="Remove ' + esc(i.goal) + '">Remove</button></li>';
+          }).join('') + '</ul>';
+        }).join('') : '<p class="muted">No goals yet. A rough placeholder is fine for now; you can sharpen it later.</p>') +
+        '<div class="callout"><p class="callout__title">Check each goal</p>' + ul(X.checks) + '</div>' +
+        '<p class="actions no-print"><button type="button" class="btn" data-act="print">Print</button> <span class="muted" id="ws-saved" role="status"></span></p>');
+    }
+    var jg = X.jeffGoals;
+    return page(head('Goal-setting workshop', 'Turn a wish to feel better into goals you can act on and measure. From Chapter 2.', back) + tabs +
+      '<h2>What makes a goal work</h2><div class="stack">' + arr(X.principles).map(function (p) { return '<div class="card"><p class="card__k">' + esc(p.name) + pg(p.page) + '</p><p>' + esc(p.explain) + '</p></div>'; }).join('') + '</div>' +
+      '<h2>Review six life areas</h2><p class="muted">Ask yourself, or a practice partner, the questions for each area. Note what is going well and what you would like to change.</p>' +
+      areas.map(function (a) { return '<details class="iv"><summary>' + esc(a.name) + pg(a.page) + '</summary><div>' + (a.note ? '<p>' + esc(a.note) + '</p>' : '') + ul(a.prompts) + '</div></details>'; }).join('') +
+      (jg ? '<h2>Example: Jeff’s goal list</h2><div class="card">' + ol(jg.goals) + '<p class="muted" style="margin-bottom:0">' + esc(jg.note) + pg(jg.page) + '</p></div>' : '') +
+      '<h2>Keep the goals alive</h2><div class="card">' + ul(X.keepGoing) + '</div>' +
+      '<div class="duo" style="margin:18px 0"><a class="mini" href="#/goals/drill"><span class="mini__k">Drill</span><span class="mini__t">Fix the goal</span></a><a class="mini" href="#/goals/mine"><span class="mini__k">Worksheet</span><span class="mini__t">My goals</span></a></div>');
+  };
+  AFTER.goals = function () { mcqPaint(); growAll(); };
+
+  /* ---------- Stay on task: procrastination toolkit (Chapter 7) ---------- */
+  TITLES.ontask = 'Stay on task';
+  var PRI = { 1: 'High', 2: 'Medium', 3: 'Low' };
+  VIEWS.ontask = function (tab) {
+    var X = ex(7), back = ['#/chapter/7', 'Chapter 7'];
+    var tabs = tabsRow('Toolkit parts', [['#/ontask', 'Toolkit', undefined], ['#/ontask/list', 'To-do list', 'list'], ['#/ontask/focus', 'Focus timer', 'focus']], tab);
+    if (tab === 'list') {
+      var items = wsList('task').slice().sort(function (a, b) { return (a.done ? 1 : 0) - (b.done ? 1 : 0) || a.pri - b.pri || (a.due || '9') .localeCompare(b.due || '9'); }), todo = byId(TECH, 'c7-todo-list');
+      return page(head('To-do list', 'One list, with a priority and a due date for every task, as Chapter 7 recommends.', back) + tabs + PRIVACY +
+        '<div class="card no-print"><div class="wsf"><label class="lbl" for="task-text">Task</label><p class="muted wsf__h">Break a big task into steps small enough to start.</p><input class="field" id="task-text" autocomplete="off"></div>' +
+        '<div class="wsf"><span class="lbl">Priority</span><div class="seg">' + [1, 2, 3].map(function (d) { return '<label><input type="radio" name="task-pri" value="' + d + '"' + (d === 2 ? ' checked' : '') + '><span>' + PRI[d] + '</span></label>'; }).join('') + '</div></div>' +
+        '<div class="wsf"><label class="lbl" for="task-due">Due date</label><input class="field" id="task-due" type="date"></div>' +
+        '<p class="actions" style="margin-bottom:0"><button type="button" class="btn btn--solid" data-act="task-add">Add task</button></p></div>' +
+        (items.length ? '<ul class="skills">' + items.map(function (i) {
+          return '<li class="skill skill--x">' + tick('list-done', i.done, 'Mark as done', 'data-ws="task" data-id="' + esc(i.id) + '"') + '<span class="skill__t">' + esc(i.task) + '<small>' + esc(PRI[i.pri] || '') + ' priority' + (i.due ? ' · due ' + esc(fmtDate(i.due)) : '') + '</small></span><button type="button" class="link-btn no-print" data-act="list-del" data-ws="task" data-id="' + esc(i.id) + '" aria-label="Remove ' + esc(i.task) + '">Remove</button></li>';
+        }).join('') + '</ul>' : '<p class="muted">No tasks yet. Add one thing you have been putting off.</p>') +
+        (todo ? '<h2>Making the list work</h2><div class="card">' + ol(todo.how) + '</div>' : '') +
+        '<p class="actions no-print"><button type="button" class="btn" data-act="print">Print</button></p>');
+    }
+    if (tab === 'focus') {
+      var pom = byId(TECH, 'c7-pomodoro'), k = (pracLog().focus || {}).n || 0;
+      return page(head('Focus timer', 'One short, uninterrupted work session at a time.' + (k ? ' ' + plural(k, 'session') + ' finished on this device.' : ''), back) + tabs +
+        (pom ? '<p class="lead">' + esc(pom.what) + pg(pom.page) + '</p><div class="card">' + ol(pom.how) + '</div>' : '') +
+        '<h2>Session</h2><div id="player"><div class="card">' + segRadio('tm-min', 'Length', [15, 25], 25, 'min') + '<p class="actions" style="margin-bottom:0"><button type="button" class="btn btn--solid" data-act="tm-start" data-id="focus">Start</button> ' + soundBtn() + '</p></div></div>');
+    }
+    return page(head('Stay on task', 'Why we put things off, how to answer the thoughts that allow it, and tools to get started. From Chapter 7.', back) + tabs +
+      '<h2>What drives procrastination</h2><div class="stack">' + arr(X.drivers).map(function (d) { return '<div class="card"><p class="card__k">' + esc(d.name) + '</p><p>' + esc(d.explain) + '</p></div>'; }).join('') + '</div>' +
+      '<h2>Answer the permission-giving thought</h2><p class="muted">Say your own reply first, then open the thought to compare.</p>' +
+      arr(X.permissionThoughts).map(function (p) { return '<details class="iv"><summary>“' + esc(p.thought) + '”</summary><div><p>' + esc(p.reply) + '</p></div></details>'; }).join('') +
+      '<h2>Strategies</h2><p class="muted">Pick one or two from each strand for the task in front of you.</p>' + strandLists(7) +
+      '<div class="duo" style="margin:18px 0"><a class="mini" href="#/ontask/list"><span class="mini__k">Worksheet</span><span class="mini__t">To-do list</span></a><a class="mini" href="#/ontask/focus"><span class="mini__k">Timer</span><span class="mini__t">25-minute focus session</span></a></div>');
+  };
+
+  /* ---------- Anger toolkit (Chapter 9) ---------- */
+  TITLES.anger = 'Anger toolkit';
+  var ANGER_FIELDS = [
+    { h: 'Anger diagram' },
+    { k: 'trigger', label: 'Triggering situation', hint: 'What happened? Just the facts.' },
+    { k: 'thoughts', label: 'Thoughts', hint: 'How did you read the situation? Any “should”?' },
+    { k: 'feelings', label: 'Feelings', type: 'text' },
+    { k: 'sensations', label: 'Physical sensations', type: 'text' },
+    { k: 'expression', label: 'Expression of anger', hint: 'What did you do with the anger?' },
+    { h: 'Look again' },
+    { k: 'rewrite', label: 'A more accurate thought', hint: 'Check the facts. Turn a “should” into a preference.' },
+    { k: 'primary', label: 'Was another emotion underneath?', hint: 'For example hurt or fear.', type: 'text' },
+    { h: 'Plan in advance' },
+    { k: 'chain', label: 'What led up to it', hint: 'Trace the chain of events and the warning signs that came first.' },
+    { k: 'plan', label: 'What I will do next time', hint: 'A helpful mind-set, calming breaths, extra time, or another strategy from the chapter.' }
+  ];
+  VIEWS.anger = function (tab) {
+    var X = ex(9), back = ['#/chapter/9', 'Chapter 9'], AT = ['#/anger', 'Anger toolkit'];
+    var tabs = tabsRow('Toolkit parts', [['#/anger', 'Toolkit', undefined], ['#/anger/shoulds', 'Shoulds', 'shoulds'], ['#/anger/mine', 'My triggers and plans', 'mine']], tab);
+    if (tab === 'shoulds') {
+      var q = byId(TECH, 'c9-question-shoulds');
+      return page(head('Question the “shoulds”', 'Rewrite each rule as a preference before you open it.', back) + tabs +
+        (q ? '<div class="card" style="margin-bottom:18px">' + ol(q.how) + '</div>' : '') +
+        arr(X.shoulds).map(function (s) { return '<details class="iv"><summary>“' + esc(s.should) + '”</summary><div><p>' + esc(s.rewrite) + '</p></div></details>'; }).join('') +
+        '<h2>Talk yourself down</h2><p class="muted">Short phrases to prepare in advance. Say them the way you would to an upset friend.</p><div class="card">' + ul(X.selfTalk) + '</div>');
+    }
+    if (tab === 'mine') {
+      var tr = mapGet('angertrig'), notes = wsOne('angernotes');
+      return page(head('My triggers and plans', 'Know your triggers, remember the costs, then plan one situation at a time.', back) + tabs + PRIVACY +
+        '<h2>My triggers</h2><ul class="skills">' + arr(X.triggers).map(function (t, i) { return '<li class="skill">' + tick('map-tick', tr[i], 'This applies to me', 'data-map="angertrig" data-k="' + i + '"') + '<span class="skill__t">' + esc(t) + '</span></li>'; }).join('') + '</ul>' +
+        wsFormHTML('angernotes', notes, [{ k: 'other', label: 'Other triggers of mine' }].concat(arr(X.costPrompts).map(function (c, i) { return { k: 'cost' + i, label: c }; })).concat([{ k: 'phrases', label: 'My calming phrases' }])) +
+        '<h2>My anger diagrams and plans</h2>' + wsListHTML('anger', 'anger', function (r) { return r.trigger || r.thoughts; }, 'None yet. Start with a recent situation that made you angry, or a made-up case.') +
+        '<p class="muted" id="ws-saved" role="status"></p>');
+    }
+    if (tab) {
+      var r = wsGet('anger', tab); if (!r) return missingView();
+      return page(head('Anger diagram and plan', 'Started ' + shortDate(r.created), ['#/anger/mine', 'My triggers and plans']) + PRIVACY + wsFormHTML('anger', r, ANGER_FIELDS) + wsActions('anger', r.id, 'anger/mine'));
+    }
+    return page(head('Anger toolkit', 'Break anger into its parts, question the thoughts that feed it, and plan ahead. From Chapter 9.', back) + tabs +
+      '<h2>The anger model</h2><ol class="chain">' + arr(X.angerModel).map(function (s, i) { return '<li class="chain__n' + (i === 4 ? ' chain__n--label' : '') + '"><span class="chain__k">' + (i < 4 ? (i === 0 ? 'Trigger' : 'Experience of anger') : 'What we do') + '</span>' + esc(s) + '</li>'; }).join('') + '</ol>' +
+      '<p class="muted">Thoughts, feelings and physical sensations make up the experience of anger. Its expression is separate, and that is where we have some choice.</p>' +
+      '<h2>Common triggers and contributors</h2><div class="card">' + ul(X.triggers) + '</div>' +
+      '<h2>Strategies</h2><p class="muted">Pick one or two from each strand and note what works.</p>' + strandLists(9) +
+      '<div class="duo" style="margin:18px 0"><a class="mini" href="#/anger/shoulds"><span class="mini__k">Practice</span><span class="mini__t">Question the “shoulds”</span></a><a class="mini" href="#/anger/mine"><span class="mini__k">Worksheet</span><span class="mini__t">My triggers and plans</span></a>' +
+      '<a class="mini" href="#/practice/anger-meditation"><span class="mini__k">Guided practice</span><span class="mini__t">Meditation for managing anger</span></a><a class="mini" href="#/record"><span class="mini__k">Worksheet</span><span class="mini__t">Thought record for angry thoughts</span></a></div>');
+  };
+  AFTER.anger = growAll;
+
+  /* ---------- Case vignettes: which strategy? ---------- */
+  var VIG = [];
+  CH.forEach(function (c) { arr(c.extras && c.extras.vignettes).forEach(function (v) { VIG.push({ id: v.id, ch: c.n, q: v.q, options: v.options, answer: v.answer, why: v.why, page: v.page }); }); });
+  function vigSet(s) { return s === 'all' ? VIG : VIG.filter(function (v) { return String(v.ch) === String(s); }); }
+  TITLES.vignettes = 'Case vignettes';
+  VIEWS.vignettes = function (scope) {
+    if (!scope) {
+      MCQ = null;
+      return page(head('Case vignettes', 'Short cases from the book and new ones. Choose the strategy that fits best, as the book teaches it.') +
+        '<div class="stack"><a class="row row--sm" href="#/vignettes/all"><span class="row__n">All</span><span><h3>All chapters</h3><p class="row__meta">' + rightCount('vig', VIG) + ' of ' + VIG.length + ' answered correctly</p></span></a>' +
+        CH.filter(function (c) { return vigSet(c.n).length; }).map(function (c) { var l = vigSet(c.n); return '<a class="row row--sm" href="#/vignettes/' + c.n + '"><span class="row__n">' + (c.n === 11 ? '+' : c.n) + '</span><span><h3>' + esc(c.title) + '</h3><p class="row__meta">' + rightCount('vig', l) + ' of ' + l.length + ' answered correctly</p></span></a>'; }).join('') + '</div>' +
+        '<div class="callout callout--box"><p class="callout__title">A study drill</p>The cases teach which strategy the book pairs with which problem. They are not a guide to managing a real patient.</div>');
+    }
+    var l = vigSet(scope); if (!l.length) return missingView();
+    mcqStart({ items: pickRound(l, 'vig', 8).map(function (v) { return { id: v.id, q: v.q, options: v.options, answer: v.answer, why: v.why, page: v.page, tag: chTag(v.ch) + ' · Which strategy?' }; }), statKey: 'vig',
+      done: function () { return '<p>' + rightCount('vig', l) + ' of ' + l.length + ' cases in this set answered correctly so far.</p><p class="actions"><a class="btn btn--solid" href="#/vignettes/' + esc(scope) + '" data-act="again">New round</a> <a class="btn" href="#/vignettes">Choose another set</a> <a class="btn" href="#/finder">Strategy finder</a></p>'; } });
+    return page(head('Case vignettes', scopeName(scope), ['#/vignettes', 'Case vignettes']) + '<div id="mcq"></div>');
+  };
+  AFTER.vignettes = function () { mcqPaint(); };
+
+  /* ---------- Self-care review, sleep guidelines and gratitude log (Chapter 10) ---------- */
+  TITLES.selfcare = 'Self-care and gratitude';
+  VIEWS.selfcare = function (tab, date) {
+    var X = ex(10), back = ['#/chapter/10', 'Chapter 10'], care = mapGet('care');
+    var tabs = tabsRow('Self-care parts', [['#/selfcare', 'Review', undefined], ['#/selfcare/sleep', 'Sleep', 'sleep'], ['#/selfcare/gratitude', 'Gratitude log', 'gratitude']], tab);
+    if (tab === 'sleep') {
+      var n = arr(X.sleepGuidelines).filter(function (g, i) { return care['sleep:' + i]; }).length;
+      return page(head('Sleep guidelines', 'Tick the guidelines you will follow this week. ' + n + ' chosen.', back) + tabs + PRIVACY +
+        '<ul class="skills">' + arr(X.sleepGuidelines).map(function (g, i) { return '<li class="skill">' + tick('map-tick', care['sleep:' + i], 'I will follow this', 'data-map="care" data-k="sleep:' + i + '"') + '<span class="skill__t">' + esc(g) + '</span></li>'; }).join('') + '</ul>' +
+        '<p class="actions"><a class="btn" href="#/practice/pmr">Progressive muscle relaxation</a> <a class="btn" href="#/practice/mindful-bedtime">Mindful going to bed</a></p>');
+    }
+    if (tab === 'gratitude') {
+      var d = /^\d{4}-\d{2}-\d{2}$/.test(date || '') ? date : isoToday(), G = mapGet('grat'), day = arr(G[d]), days = Object.keys(G).filter(function (k) { return arr(G[k]).some(function (x) { return x; }); }).sort().reverse();
+      return page(head('Gratitude log', 'Each evening, write three things you are grateful for. ' + plural(days.length, 'day') + ' logged.', back) + tabs + PRIVACY +
+        '<p class="actions no-print"><a class="btn" href="#/selfcare/gratitude/' + isoShift(d, -1) + '" aria-label="Previous day">‹</a> <strong>' + esc(fmtDate(d)) + (d === isoToday() ? ' (today)' : '') + '</strong> ' + (d < isoToday() ? '<a class="btn" href="#/selfcare/gratitude/' + isoShift(d, 1) + '" aria-label="Next day">›</a>' : '') + '</p>' +
+        '<div class="card">' + [0, 1, 2].map(function (i) { return '<div class="wsf"><label class="lbl" for="grat-' + i + '">' + (i + 1) + '. I am grateful for</label><input class="field" id="grat-' + i + '" data-grat="' + i + '" data-d="' + d + '" value="' + esc(day[i] || '') + '" autocomplete="off"></div>'; }).join('') + '<p class="muted" id="ws-saved" role="status" style="margin:0"></p></div>' +
+        '<h2>Other ways to practise gratitude</h2><div class="card">' + ul(X.gratitudePractices) + '</div>' +
+        '<div class="callout callout--caution"><p class="callout__title">A caution from the book</p>Do not press gratitude on someone who is going through a hard time.</div>' +
+        (days.length ? '<h2>Earlier entries</h2>' + days.slice(0, 14).map(function (k) { return '<div class="card" style="margin-bottom:10px"><p class="card__k"><a href="#/selfcare/gratitude/' + k + '">' + esc(fmtDate(k)) + '</a></p>' + ul(arr(G[k]).filter(function (x) { return x; })) + '</div>'; }).join('') : ''));
+    }
+    var chosen = Object.keys(care).filter(function (k) { return care[k] === true && k.indexOf('sleep:') !== 0; }).length, coach = byId(TECH, 'c10-kind-coach'), notes = wsOne('carenotes');
+    return page(head('Self-care review', 'Coach yourself the way you would someone you love: review eight areas and choose what to do this week. From Chapter 10.', back) + tabs + PRIVACY +
+      (coach ? '<div class="card" style="margin-bottom:18px"><p class="card__k">' + esc(coach.name) + pg(coach.page) + '</p>' + ol(coach.how) + '</div>' : '') +
+      '<p class="muted">' + plural(chosen, 'action') + ' chosen for this week.</p>' +
+      arr(X.selfCareAreas).map(function (a) {
+        var mine = arr(a.actions).filter(function (x, i) { return care[a.id + ':' + i]; }).length;
+        return '<details class="iv"' + (mine ? ' open' : '') + '><summary>' + esc(a.name) + (mine ? ' <span class="badge badge--ok">' + mine + ' chosen</span>' : '') + '</summary><div>' + ul(a.keyPoints) +
+          '<p class="card__k">This week I will</p><ul class="skills">' + arr(a.actions).map(function (x, i) { return '<li class="skill">' + tick('map-tick', care[a.id + ':' + i], 'Choose this action', 'data-map="care" data-k="' + esc(a.id) + ':' + i + '"') + '<span class="skill__t">' + esc(x) + '</span></li>'; }).join('') + '</ul>' +
+          (a.id === 'serve' && arr(X.waysToServe).length ? '<p class="card__k">Ways to serve</p>' + ul(X.waysToServe) : '') +
+          (a.id === 'sleep-tight' ? '<p><a class="btn" href="#/selfcare/sleep">Sleep guidelines</a></p>' : '') + (a.id === 'manage-stress' ? '<p><a class="btn" href="#/practice/pmr">Progressive muscle relaxation</a></p>' : '') + (a.id === 'give-thanks' ? '<p><a class="btn" href="#/selfcare/gratitude">Gratitude log</a></p>' : '') + '</div></details>';
+      }).join('') +
+      '<h2>My stress-management plan</h2>' + wsFormHTML('carenotes', notes, [{ k: 'daily', label: 'One small thing every day', type: 'text' }, { k: 'weekly', label: 'One bigger thing every week', type: 'text' }, { k: 'monthly', label: 'One thing every month', type: 'text' }]) +
+      '<p class="actions no-print"><button type="button" class="btn" data-act="print">Print</button> <span class="muted" id="ws-saved" role="status"></span></p>');
+  };
+
+  /* ---------- My staying-well plan (Conclusion) ---------- */
+  TITLES.plan = 'My staying-well plan';
+  VIEWS.plan = function () {
+    var X = ex(11), r = wsOne('plan'), filled = arr(X.planPrompts).filter(function (p, i) { return String(r['p' + i] || '').trim(); }).length;
+    return page(head('My staying-well plan', 'A written record of what keeps you well, the warning signs, and what you will do. From the Conclusion.', ['#/chapter/11', 'Conclusion']) + PRIVACY +
+      '<p class="muted no-print">' + filled + ' of ' + arr(X.planPrompts).length + ' parts written.</p>' +
+      wsFormHTML('plan', r, arr(X.planPrompts).map(function (p, i) { return { k: 'p' + i, label: (i + 1) + '. ' + p }; })) +
+      '<p class="actions no-print"><button type="button" class="btn btn--solid" data-act="print">Print</button> <a class="btn" href="#/goals/mine">My goals</a> <span class="muted" id="ws-saved" role="status"></span></p>' +
+      '<h2>If you are still struggling</h2><div class="card">' + ul(X.ifStruggling) + '</div>' +
+      '<div class="callout callout--caution"><p class="callout__title">Urgent help in the Philippines</p>NCMH Crisis Hotline 1553 (landline), 0917-899-8727 or 0919-057-1553, open 24 hours; emergency 911; or go to the nearest emergency room.</div>');
+  };
+  AFTER.plan = growAll; AFTER.selfcare = growAll; AFTER.record = growAll; AFTER.arrow = growAll;
+
+  /* ---------- Clicks and inputs for the 1.1 screens ---------- */
+  main.addEventListener('click', function (e) {
+    var el = e.target.closest ? e.target.closest('[data-act]') : null; if (!el) return;
+    var act = el.getAttribute('data-act'), id = el.getAttribute('data-id'), ws = el.getAttribute('data-ws');
+    if (act === 'list-done') { wsUpdate(ws, id, function (r) { r.done = !r.done; }); route({ keepScroll: true }); return; }
+    if (act === 'list-del') { wsDelete(ws, id); route({ keepScroll: true }); return; }
+    if (act === 'map-tick') { var mk = el.getAttribute('data-map'), m = mapGet(mk), k = el.getAttribute('data-k'); if (m[k]) delete m[k]; else m[k] = true; mapSet(mk, m); el.setAttribute('aria-pressed', String(!!m[k])); return; }
+    if (act === 'goal-add') {
+      var g = val('goal-text'); if (!g) { var gf = document.getElementById('goal-text'); if (gf) gf.focus(); return; }
+      wsNew('goal', { area: val('goal-area'), goal: g, why: val('goal-why'), done: false }); route({ keepScroll: true }); return;
+    }
+    if (act === 'task-add') {
+      var tk = val('task-text'); if (!tk) { var tf2 = document.getElementById('task-text'); if (tf2) tf2.focus(); return; }
+      wsNew('task', { task: tk, pri: radioVal('task-pri', 2), due: val('task-due'), done: false }); route({ keepScroll: true }); return;
+    }
+    if (act === 'tm-sound') { var on = store.get('chime', 'on') !== 'off'; store.set('chime', on ? 'off' : 'on'); el.setAttribute('aria-pressed', String(!on)); el.textContent = 'Chime ' + (on ? 'off' : 'on'); if (!on) chime(); return; }
+    if (act === 'tm-start') {
+      var mins = radioVal('tm-min', 5), p;
+      if (id === 'focus') { tmStart('focus', 'Focus session', [{ k: 'Focused work', text: 'One task, full attention, no interruptions until the timer rings.', secs: mins * 60 }], '<p>Take a short break, then start another session if you need one.</p>'); return; }
+      p = byId(practices(), id); if (!p) return;
+      if (p.kind === 'sit') tmStart(p.id, p.name, [{ k: 'Settle', text: 'Sit comfortably, eyes closed or gaze lowered. Put the screen where you cannot see it. A chime will mark the end.', secs: 0 }, { k: 'Breath meditation', text: 'Feel each breath, all the way in and all the way out. When the mind drifts, guide it back without criticising yourself.', secs: mins * 60 }]);
+      else if (p.kind === 'pmr') tmStart(p.id, p.name, pmrPhases(radioVal('tm-relax', 30), radioVal('tm-min', 3)));
+      else if (p.kind === 'manual') tmStart(p.id, p.name, p.steps.map(function (s, i) { return { k: 'Step ' + (i + 1), text: s, secs: 0 }; }));
+      else tmStart(p.id, p.name, p.steps.map(function (s, i) { return { k: 'Focus ' + (i + 1) + ' of ' + p.steps.length, text: s, secs: Math.max(10, Math.round(mins * 60 / p.steps.length)) }; }));
+      var pl = document.getElementById('player'); if (pl) pl.scrollIntoView({ block: 'nearest' });
+      return;
+    }
+    if (!TM) return;
+    if (act === 'tm-pause') { TM.running = !TM.running; TM.last = Date.now(); tmPaint(); return; }
+    if (act === 'tm-next') { tmEnter(TM.i + 1); return; }
+    if (act === 'tm-back') { tmEnter(TM.i - 1); return; }
+    if (act === 'tm-end') { tmFinish(false); return; }
+  });
+  main.addEventListener('input', function (e) {
+    var gi = e.target.getAttribute && e.target.getAttribute('data-grat'); if (gi === null || gi === undefined) return;
+    var d = e.target.getAttribute('data-d'), G = mapGet('grat'), day = arr(G[d]).slice(); while (day.length < 3) day.push('');
+    day[Number(gi)] = e.target.value; G[d] = day; mapSet('grat', G);
+    var s = document.getElementById('ws-saved'); if (s) s.textContent = 'Saved';
+  });
+
+  /* ---------- chapter chips, NAV status lines and search rows for the 1.1 screens ---------- */
+  (function () {
+    function add(n, row) { (CH_TOOLS[n] = CH_TOOLS[n] || []).push(row); }
+    add(2, ['#/goals', 'Goal-setting workshop']); add(2, ['#/goals/drill', 'Fix the goal drill']);
+    add(6, ['#/practice', 'Guided practice timers']); add(6, ['#/practice/myths', 'Mindfulness myths']);
+    add(7, ['#/ontask', 'Stay on task toolkit']); add(7, ['#/ontask/list', 'To-do list']); add(7, ['#/ontask/focus', 'Focus timer']);
+    add(9, ['#/anger', 'Anger toolkit']); add(9, ['#/anger/shoulds', 'Question the shoulds']); add(9, ['#/practice/anger-meditation', 'Anger meditation']);
+    add(10, ['#/selfcare', 'Self-care review']); add(10, ['#/selfcare/sleep', 'Sleep guidelines']); add(10, ['#/practice/pmr', 'Muscle relaxation timer']); add(10, ['#/selfcare/gratitude', 'Gratitude log']);
+    add(11, ['#/plan', 'My staying-well plan']);
+    CH.forEach(function (c) { if (vigSet(c.n).length) add(c.n, ['#/vignettes/' + c.n, 'Case vignettes']); });
+    function nav(href) { for (var i = 0; i < NAV.length; i++) if (NAV[i].href === href) return NAV[i]; return {}; }
+    nav('#/vignettes').meta = function () { return rightCount('vig', VIG) + ' of ' + VIG.length + ' right'; };
+    nav('#/goals').meta = function () { return plural(wsList('goal').length, 'goal') + ' written'; };
+    nav('#/practice').meta = function () { var lg = pracLog(), n = 0; Object.keys(lg).forEach(function (k) { if (k !== 'focus') n += lg[k].n || 0; }); return practices().length + ' timers · ' + n + ' done'; };
+    nav('#/ontask').meta = function () { var l = wsList('task'); return l.filter(function (x) { return !x.done; }).length + ' to do · focus timer'; };
+    nav('#/anger').meta = function () { return plural(wsList('anger').length, 'plan') + ' saved'; };
+    nav('#/selfcare').meta = function () { return plural(Object.keys(mapGet('grat')).length, 'gratitude day'); };
+    nav('#/plan').meta = function () { var r = wsList('plan')[0] || {}, n = 0; arr(ex(11).planPrompts).forEach(function (p, i) { if (String(r['p' + i] || '').trim()) n++; }); return n + ' of ' + arr(ex(11).planPrompts).length + ' parts written'; };
+    [['Goal-setting workshop', '#/goals', 'goals specific realistic right gear life areas relationships faith meaning work health home leisure strengths'], ['Fix the goal drill', '#/goals/drill', 'vague goal rewrite specific measurable'],
+      ['Mindfulness practice', '#/practice', 'guided timer breath meditation mindful walking eating shower progressive muscle relaxation PMR'], ['Mindfulness myths', '#/practice/myths', 'myth true false mindfulness religion meditation'],
+      ['Stay on task', '#/ontask', 'procrastination permission-giving thoughts drivers negative reinforcement'], ['To-do list', '#/ontask/list', 'tasks priority due date planner'], ['Focus timer', '#/ontask/focus', 'pomodoro 25 minutes work session timer'],
+      ['Anger toolkit', '#/anger', 'anger model triggers shoulds self-talk plan in advance anger diagram'], ['Case vignettes', '#/vignettes', 'cases which strategy scenario practice'],
+      ['Self-care review', '#/selfcare', 'sleep nutrition exercise stress technology nature serve others kindness coach'], ['Sleep guidelines', '#/selfcare/sleep', 'CBT-I insomnia bedtime caffeine naps'], ['Gratitude log', '#/selfcare/gratitude', 'three things grateful thanks'],
+      ['My staying-well plan', '#/plan', 'relapse prevention setback warning signs slogan plan keeping it going']]
+      .forEach(function (x) { SEARCH_INDEX.push({ title: x[0], text: x[2], href: x[1], kind: 'Tool' }); });
+    practices().forEach(function (p) { SEARCH_INDEX.push({ title: p.name, text: 'guided practice timer ' + p.steps.join(' '), href: '#/practice/' + p.id, kind: 'Practice' }); });
   })();
 
   /* ===== Router ===== */

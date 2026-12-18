@@ -6,7 +6,7 @@ A study app for psychiatry residents: learn the ten strategies of *Cognitive Beh
 
 Study content is drawn only from the book, paraphrased, with book page numbers. Tagalog text is a draft pending Dr. Navarro's review.
 
-## Features (1.0.0)
+## Features (1.1.0)
 
 - **Chapters**: study guides for Chapters 1 to 10 and the Conclusion, with objectives, high-yield points, the book's cases, strategies, homework and a section list (beside the text on wide screens, a "Jump to a section" bar on phones).
 - **Flashcards** with spaced repetition (SM-2), **Quiz** (ten questions a round, per chapter or all), **High-yield** page, **Glossary** with tap-to-define terms.
@@ -14,6 +14,12 @@ Study content is drawn only from the book, paraphrased, with book page numbers. 
 - **Thinking error drill** (Chapter 4), **Thought record trainer** (Chapter 4), **Downward arrow and core belief builder** (Chapters 4 and 5).
 - **Activation planner** (Chapter 3): values and activities with difficulty ratings, daily activities log with enjoyment, importance and a daily mood rating.
 - **Exposure ladder** (Chapter 8) with two drills: safety behaviour or not, and faces of fear.
+- **Goal-setting workshop** (Chapter 2): what makes a goal work, questions for six life areas, a "fix the goal" drill and a sheet for your own goals.
+- **Mindfulness practice** (Chapters 6, 9 and 10): guided timers for breath meditation, mindful walking and other everyday practices, the anger meditation and progressive muscle relaxation, plus a mindfulness myth drill.
+- **Stay on task** (Chapter 7): drivers of procrastination, replies to permission-giving thoughts, a to-do list with priority and due date, and a 25-minute focus timer.
+- **Anger toolkit** (Chapter 9): the anger model, "should" rewrites, calming phrases, triggers, and an anger diagram with a plan in advance.
+- **Case vignettes**: 49 short cases across all chapters; choose the strategy that fits best.
+- **Self-care and gratitude** (Chapter 10): self-care review, sleep guidelines, stress plan and gratitude log. **My staying-well plan** (Conclusion), printable.
 - **Homework checklist** for every chapter and **Tagalog** teaching points and phrases for every chapter.
 - Shared isaymotion shell: search (`/`), back and forward buttons, light, dark or match-device theme, text size, colour themes, What's new, backup (export, import, undo), offline copy.
 - Practice sheets and progress are saved in the browser on each device only. No accounts, servers or tracking.
