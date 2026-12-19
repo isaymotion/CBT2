@@ -1,9 +1,8 @@
 # CBT Made Simple: handoff (updated 18 Dec 2026, after publishing release 1.1.0)
 
 ## 0. Read this first: publish state
-Release **1.1.0 was pushed to `main` on 18 Dec 2026** (commit `a1070c4`), with Dr. Navarro's go-ahead. The `dev-tools` branch was **not** pushed: she approved `main` only.
-- If `dev-tools` on GitHub has no `tools/content/vig/` folder, it still holds the 1.0.1 tools, which cannot rebuild 1.1.0. Ask Dr. Navarro to attach `CBT2-1.1.0-tools.zip` (this `tools/` folder plus this file), unzip `tools/` to `/home/claude/work`, run the tests in section 5, then ask her before pushing `dev-tools`.
-- A new chat may need the repo added to the session with push access before `git push` works.
+Release **1.1.0 is live on `main`** (commit `a1070c4`, pushed 18 Dec 2026) and the matching tools are on `dev-tools` (pushed 19 Dec 2026), both with Dr. Navarro's go-ahead.
+- A new chat may need the repo added to the session with push access before `git push` works. Ask her before every push.
 
 ## 1. Project and audience
 - A GitHub Pages study app for psychiatry residents at Mariveles Mental Wellness and General Hospital, built by Dr. Isabella Navarro. Residents learn CBT chapter by chapter from Seth J. Gillihan, *Cognitive Behavioral Therapy Made Simple* (2018), practise each skill, and teach it to patients in English or Tagalog.
@@ -84,15 +83,14 @@ Only if the book text is needed: `python3 split_book.py <PDF>` writes `content/s
 |---|---|
 | Chapter guides 1 to 10 + Conclusion | Done: 302 cards, 184 quiz, 127 glossary, 137 strategies |
 | Release 1.0 tools | Done |
-| Release 1.1.0: goal-setting workshop, mindfulness practice (15 guided timers, myth drill), stay on task (to-do list, focus timer), anger toolkit, 49 case vignettes, self-care review, sleep guidelines, stress plan, gratitude log, staying-well plan, chapter chips, About and changelog | Done, live on `main`; tools not yet on `dev-tools` (section 0) |
+| Release 1.1.0: goal-setting workshop, mindfulness practice (15 guided timers, myth drill), stay on task (to-do list, focus timer), anger toolkit, 49 case vignettes, self-care review, sleep guidelines, stress plan, gratitude log, staying-well plan, chapter chips, About and changelog | Done, live on `main`; tools on `dev-tools` |
 | GitHub Pages switched on | Not confirmed; she does this in repo Settings |
 | Tagalog review | Pending (hers) |
 | Urgent-help numbers (NCMH 1553, 0917-899-8727, 0919-057-1553, 911) on About and on the staying-well plan | Pending her confirmation |
 
 ## 7. Next steps
-1. Bring `dev-tools` up to date if section 0 shows it is behind.
-2. Ask Dr. Navarro what she wants next. Candidates, none approved yet: Tagalog for the 1.1 tools (patient wording of the goal checks, calming phrases, relaxation script); her review of the 49 vignettes and 10 practice goals; an install message and preview video (skills `app-install-message`, `app-preview-video`); adding CBT Made Simple to the cross-book Topic Review.
-3. Next version numbers: 1.1.1 for fixes, 1.2.0 for new features; cache `cbt2-<version>`.
+1. Ask Dr. Navarro what she wants next. Candidates, none approved yet: Tagalog for the 1.1 tools (patient wording of the goal checks, calming phrases, relaxation script); her review of the 49 vignettes and 10 practice goals; an install message and preview video (skills `app-install-message`, `app-preview-video`); adding CBT Made Simple to the cross-book Topic Review.
+2. Next version numbers: 1.1.1 for fixes, 1.2.0 for new features; cache `cbt2-<version>`.
 Open question she has not answered: audience tone for worksheets (assumed: residents practising on themselves or made-up cases).
 
 ## 8. Pitfalls learned
@@ -109,4 +107,3 @@ Open question she has not answered: audience tone for worksheets (assumed: resid
 
 ## 9. Files to re-attach
 - The book PDF. Needed only to write or re-check content against the book. Not needed to build screens from existing `extras`.
-- `CBT2-1.1.0-tools.zip`, only if section 0 says `dev-tools` is behind.
