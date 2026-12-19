@@ -1,0 +1,146 @@
+{
+ "practices": [
+  {
+   "id": "sitting-meditation",
+   "name": "Sitting meditation on the breath",
+   "steps": [
+    "Choose a time of day when you are awake and alert.",
+    "Pick a quiet spot free of interruptions, with your phone and other distractions out of reach.",
+    "Sit wherever is comfortable: floor, chair or elsewhere. On the floor, a blanket or yoga block under the hips can make it easier.",
+    "Keep your eyes closed, or open with a lowered gaze on the floor a few feet ahead.",
+    "You can follow a recording; without one, set a timer and keep it where you cannot see it. Five minutes is a good starting length.",
+    "Feel the sensations of breathing, staying with each full inhale and exhale.",
+    "Whenever you catch your mind drifting, guide it back to the breath, without criticising yourself.",
+    "If you prefer guidance, free apps such as Aura and Insight Timer offer guided meditations.",
+    "Keep a light touch: do not let it become one more chore."
+   ]
+  },
+  {
+   "id": "mindful-yoga",
+   "name": "Mindful yoga",
+   "steps": [
+    "Notice the physical sensations of each pose.",
+    "Follow the breath as it moves in time with your movement.",
+    "If a pose is uncomfortable, practise accepting the discomfort.",
+    "Choose either to stay and breathe with the discomfort or to change position if necessary."
+   ]
+  },
+  {
+   "id": "accept-the-moment",
+   "name": "Accepting a difficult moment",
+   "steps": [
+    "Take a calming breath before facing the difficult moment.",
+    "In place of thoughts like 'I hate this', say plainly that right now this is how things are.",
+    "Take stock of what that statement actually means: what is in front of you and what is fine.",
+    "Keep your preferences, but hold them more lightly, without assuming anyone is doing something wrong.",
+    "Keep following your sensible plan, accepting that you cannot control the outcome."
+   ]
+  },
+  {
+   "id": "mindful-daily-activity",
+   "name": "Mindful daily activity (six principles)",
+   "steps": [
+    "Focus on what the senses pick up, and also on thoughts, feelings and bodily sensations.",
+    "Open up to the present, allowing experience to be as it is instead of resisting it.",
+    "Bring a beginner's mind, as if it were the first time you had done or seen this, letting go of fixed expectations.",
+    "Do not hurry on to the next thing; give the activity its natural pace.",
+    "Watch for the pull to keep what is pleasant and be rid of what is not.",
+    "Let thoughts drift in and out as only thoughts, without being swept away by them or battling them."
+   ]
+  },
+  {
+   "id": "mindful-shower",
+   "name": "Mindful shower",
+   "steps": [
+    "Feel the water on your body.",
+    "Listen to the sound of the water.",
+    "Notice the warmth and dampness of the air.",
+    "Feel your feet on the floor of the stall or tub.",
+    "Notice the smell of the soap or shampoo."
+   ]
+  },
+  {
+   "id": "mindful-grooming",
+   "name": "Mindful grooming",
+   "steps": [
+    "Choose a routine task such as shaving, combing your hair or brushing your teeth.",
+    "Remember how welcome these tasks feel after a time when you could not do them, for example after oral surgery.",
+    "Take your time and do the task as if for the very first time."
+   ]
+  },
+  {
+   "id": "mindful-outdoors",
+   "name": "Being outdoors",
+   "steps": [
+    "Pretend, or realise, that you are a visitor on planet Earth.",
+    "See the sky, feel the air, hear the birds and look at the trees as if you had never encountered this strange, awe-inspiring place."
+   ]
+  },
+  {
+   "id": "mindful-eating",
+   "name": "Mindful eating",
+   "steps": [
+    "Notice the colour and aroma of your food.",
+    "Notice its taste and texture in your mouth.",
+    "Notice the sensations of chewing and swallowing.",
+    "Savour it as though you had never eaten before."
+   ]
+  },
+  {
+   "id": "mindful-reading",
+   "name": "Mindful reading",
+   "steps": [
+    "Notice the feel and smell of the book, and its weight.",
+    "Notice the texture of the pages and the sound they make when turned.",
+    "Be aware of the feeling of settling into a book."
+   ]
+  },
+  {
+   "id": "mindful-listening",
+   "name": "Mindful listening",
+   "steps": [
+    "Notice the person's eyes as they speak.",
+    "Notice the tone of their voice.",
+    "Notice the changes in their emotion.",
+    "Practise hearing and seeing them as if for the first time."
+   ]
+  },
+  {
+   "id": "mindful-bedtime",
+   "name": "Mindful going to bed",
+   "steps": [
+    "Let go of your past experiences with sleep and open to whatever this night brings.",
+    "Feel your body pressing into the mattress and the mattress supporting you.",
+    "Notice your head on the pillow and the blanket or sheet on top of you.",
+    "Listen to sounds in the room and outside it.",
+    "Feel the breath moving in and out of your body."
+   ]
+  },
+  {
+   "id": "mindful-walking",
+   "name": "Mindful walking",
+   "steps": [
+    "Bring more attention and curiosity to your walk than usual.",
+    "Notice the firmness of the ground under your feet.",
+    "Notice the movements and muscle work of balancing and walking, such as arm swing, push-off of each foot, and leg and lower back muscles.",
+    "Notice the sounds you make, like your breath and footfalls, and the sounds around you, like birds, cars and wind in the trees.",
+    "Look at sights around you, including things you have passed many times without noticing.",
+    "Notice smells in the air, air on your skin and the warmth of the sun.",
+    "Notice the light, with its angle, strength and colours, and the details of the sky."
+   ]
+  },
+  {
+   "id": "notice-the-mind",
+   "name": "Noticing what the mind is up to",
+   "steps": [
+    "During the day, observe whether your mind is on the past, the present or the future.",
+    "Observe whether your mind is opening to your experience or resisting it.",
+    "Only observe, letting go as far as you can of judging what your mind is doing."
+   ]
+  }
+ ],
+ "sitPhases": {
+  "settle": "Sit comfortably, eyes closed or gaze lowered. Put the screen where you cannot see it. A chime will mark the end.",
+  "breath": "Feel each breath, all the way in and all the way out. When the mind drifts, guide it back without criticising yourself."
+ }
+}

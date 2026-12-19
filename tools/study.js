@@ -457,7 +457,16 @@
       '<h2>Mga pangunahing punto</h2><div class="card"><ol class="steps" lang="fil">' + arr(x.points).map(function (p) { return '<li>' + esc(p) + '</li>'; }).join('') + '</ol></div>' +
       '<h2>Mga puwedeng sabihin sa pasyente</h2><div class="stack">' + arr(x.phrases).map(function (p) { return '<div class="card tl2"><p class="tl2__tl" lang="fil">' + esc(p.tl) + '</p><p class="tl2__en">' + esc(p.en) + '</p></div>'; }).join('') + '</div>' +
       (ts.length ? '<h2>Paliwanag ng bawat strategy</h2><div class="stack">' + ts.map(function (z) { return '<div class="card tl2"><p class="card__k"><a href="#/technique/' + encodeURIComponent(z.id) + '">' + esc(z.name) + '</a></p><p class="tl2__tl" lang="fil">' + esc(z.patient_tl) + '</p><p class="tl2__en">' + esc(z.patient_en) + '</p></div>'; }).join('') + '</div>' : '') +
+      (TL_TOOLS[c.n] && TLX(c.n) ? '<h2>Mga tool sa Tagalog</h2><p class="muted">These open with the patient wording in Tagalog. Switch back to English on any tool page.</p><div class="stack">' + TL_TOOLS[c.n].map(function (t) { return '<a class="row row--sm" href="' + t[0] + '" data-act="tl-on"><span class="row__ico">' + icon('chat') + '</span><span><h3>' + esc(t[1]) + '</h3><p class="row__meta" lang="fil">' + esc(t[2]) + '</p></span></a>'; }).join('') + '</div>' : '') +
       '<p class="actions"><a class="btn" href="#/chapter/' + c.n + '">Open ' + esc(chLabel(c)) + '</a></p>');
+  };
+  var TL_TOOLS = {
+    2: [['#/goals', 'Goal-setting workshop', 'Mga tanong sa bawat bahagi ng buhay at pagsusuri ng goal']],
+    6: [['#/practice', 'Mindfulness practice', 'Mga hakbang at guided timer sa Tagalog']],
+    7: [['#/ontask', 'Stay on task', 'Mga sagot sa mga dahilan para ipagpaliban']],
+    9: [['#/anger/shoulds', 'Question the “shoulds”', 'Mga “dapat”, at mga pampakalmang salita'], ['#/practice/anger-meditation', 'Meditation for managing anger', 'Meditasyon para sa galit']],
+    10: [['#/practice/pmr', 'Progressive muscle relaxation', 'Gabay sa pag-relax ng mga kalamnan'], ['#/selfcare/sleep', 'Sleep guidelines', 'Mga gabay para sa maayos na tulog'], ['#/selfcare/gratitude', 'Gratitude log', 'Pasasalamat']],
+    11: [['#/plan', 'My staying-well plan', 'Plano para manatiling maayos']]
   };
 
   /* ---------- Thinking error drill (Chapter 4) ---------- */
@@ -780,6 +789,19 @@
   function growAll() { var t = main.querySelectorAll('textarea.field'); for (var i = 0; i < t.length; i++) grow(t[i]); }
   main.addEventListener('input', function (e) { if (e.target.tagName === 'TEXTAREA') grow(e.target); });
   window.addEventListener('beforeprint', growAll);
+  /* ---------- 1.2: Tagalog patient wording for the 1.1 tools (drafts for review) ---------- */
+  function TLX(n) { var t = ex(n).tl; return t && typeof t === 'object' ? t : null; }
+  function tlOn(n) { return store.get('tlt', 'en') === 'tl' && !!TLX(n); }
+  function tlT(n) { return tlOn(n) ? TLX(n) : null; }             // the chapter's Tagalog block, only when switched on
+  function dl(en, tl) { return tl ? '<span lang="fil">' + esc(tl) + '</span><small class="tl-en">' + esc(en) + '</small>' : esc(en); }
+  function ulT(a, t) { return '<ul class="tight">' + arr(a).map(function (x, i) { return '<li>' + dl(x, t && t[i]) + '</li>'; }).join('') + '</ul>'; }
+  function olT(a, t) { return '<ol class="steps">' + arr(a).map(function (x, i) { return '<li>' + dl(x, t && t[i]) + '</li>'; }).join('') + '</ol>'; }
+  function langBar(n) {
+    if (!TLX(n)) return '';
+    var cur = tlOn(n) ? 'tl' : 'en';
+    return '<div class="tl-switch no-print"><span class="lbl">Patient wording</span><div class="seg">' + [['en', 'English'], ['tl', 'Tagalog']].map(function (o) { return '<label><input type="radio" name="tlt" value="' + o[0] + '"' + (cur === o[0] ? ' checked' : '') + '><span>' + o[1] + '</span></label>'; }).join('') + '</div>' +
+      (cur === 'tl' ? '<span class="badge badge--soft">Draft for review</span>' : '') + '</div>';
+  }
   function tick(act, on, label, attrs) { return '<button type="button" class="skill__b" data-act="' + act + '" ' + attrs + ' aria-pressed="' + (!!on) + '" aria-label="' + esc(label) + '">' + icon('check', 'skill__ico') + '</button>'; }
 
   /* ---------- Guided practice player (timers) ---------- */
@@ -854,17 +876,26 @@
     return out;
   }
   function pmrPhases(relax, breathe) {
-    var pm = ex(10).pmr, ph = [{ k: 'Get ready', text: 'Sit somewhere quiet with your legs stretched out, heels on the floor and eyes closed. Silence your phone. Tense each muscle group moderately, then let go all at once and notice the change.', secs: 0 }];
-    arr(pm.groups).forEach(function (g) {
-      var sides = /^One (leg|arm) at a time/i.test(g.action) ? ['first side', 'other side'] : [''];
+    var pm = ex(10).pmr, T = tlT(10), tp = T && T.pmr, P = tp ? tp.phases : null;
+    var L = tp ? { ready: 'Maghanda', tense: 'Higpitan', release: 'Bitawan', breathe: 'Huminga', ret: 'Bumalik', sides: ['unang panig', 'kabilang panig'] } : { ready: 'Get ready', tense: 'Tense', release: 'Release', breathe: 'Breathe', ret: 'Return', sides: ['first side', 'other side'] };
+    var ph = [{ k: L.ready, text: P ? P.ready : 'Sit somewhere quiet with your legs stretched out, heels on the floor and eyes closed. Silence your phone. Tense each muscle group moderately, then let go all at once and notice the change.', secs: 0 }];
+    arr(pm.groups).forEach(function (g, gi) {
+      var tg = tp && tp.groups[gi], area = tg ? tg.area : g.area;
+      var sides = /^One (leg|arm) at a time/i.test(g.action) ? L.sides : [''];
       sides.forEach(function (s) {
-        ph.push({ k: 'Tense · ' + g.area + (s ? ' (' + s + ')' : ''), text: g.action, secs: 5 });
-        ph.push({ k: 'Release · ' + g.area + (s ? ' (' + s + ')' : ''), text: 'Let go all at once. Notice the shift from tense to relaxed.', secs: relax });
+        ph.push({ k: L.tense + ' · ' + area + (s ? ' (' + s + ')' : ''), text: tg ? tg.action : g.action, secs: 5 });
+        ph.push({ k: L.release + ' · ' + area + (s ? ' (' + s + ')' : ''), text: P ? P.release : 'Let go all at once. Notice the shift from tense to relaxed.', secs: relax });
       });
     });
-    ph.push({ k: 'Breathe', text: 'Take a few slow breaths to release what is left. Then follow the breath and silently say a relaxing word on each out-breath.', secs: breathe * 60 });
-    ph.push({ k: 'Return', text: 'Come back slowly. Wiggle your fingers and toes, open your eyes and notice how you feel.', secs: 0 });
+    ph.push({ k: L.breathe, text: P ? P.breathe : 'Take a few slow breaths to release what is left. Then follow the breath and silently say a relaxing word on each out-breath.', secs: breathe * 60 });
+    ph.push({ k: L.ret, text: P ? P.return : 'Come back slowly. Wiggle your fingers and toes, open your eyes and notice how you feel.', secs: 0 });
     return ph;
+  }
+  function tlSteps(p) {   // Tagalog steps for a practice, or null
+    var T = tlT(p.ch); if (!T) return null;
+    if (p.kind === 'pmr') return T.pmr ? arr(T.pmr.groups).map(function (g) { return g.area + ': ' + g.action; }) : null;
+    if (p.id === 'anger-meditation') return T.angerMeditation || null;
+    var x = byId(arr(T.practices), p.id); return x ? x.steps : null;
   }
   TITLES.practice = 'Mindfulness practice';
   VIEWS.practice = function (id) {
@@ -884,11 +915,12 @@
       else if (p.kind === 'paced') setup = segRadio('tm-min', 'Length', [2, 5, 10, 15], 5, 'min') + '<p class="muted">The timer moves through the points above at an even pace. You can also simply read them and practise without the timer.</p>';
       else if (p.kind === 'pmr') setup = segRadio('tm-relax', 'Relax after each muscle group for', [30, 45, 60], 30, 'sec') + segRadio('tm-min', 'Breathing with your word at the end', [3, 4, 5], 3, 'min') + '<p class="muted">Each group is tensed for about five seconds. The whole practice takes roughly ' + '10 to 20 minutes.</p>';
       else setup = '<p class="muted">This practice is not timed. Move to the next step when you are ready. If you feel overwhelmed at any point, return to the breath.</p>';
-      var pm = ex(10).pmr;
-      return page(head(p.name, chTag(p.ch) + ', p. ' + p.page + (n ? ' · practised ' + plural(n, 'time') : ''), back) +
-        (p.kind === 'pmr' && pm ? '<p class="lead">' + esc(pm.intro) + '</p>' : '') +
-        '<h2>' + (p.kind === 'pmr' ? 'Muscle groups, feet upwards' : 'How to do it') + '</h2><div class="card">' + ol(p.steps) + '</div>' +
-        (p.kind === 'pmr' && pm ? '<p class="muted">' + esc(pm.closing) + '</p>' : (p.note ? '<p class="muted">' + esc(p.note) + '</p>' : '')) +
+      var pm = ex(10).pmr, tps = tlSteps(p), tpm = p.kind === 'pmr' && tlT(10) ? tlT(10).pmr : null;
+      return page(head(p.name, chTag(p.ch) + ', p. ' + p.page + (n ? ' · practised ' + plural(n, 'time') : ''), back) + langBar(p.ch) +
+        (p.kind === 'pmr' && pm ? '<p class="lead">' + dl(pm.intro, tpm && tpm.intro) + '</p>' : '') +
+        '<h2>' + (p.kind === 'pmr' ? 'Muscle groups, feet upwards' : 'How to do it') + '</h2><div class="card">' + olT(p.steps, tps) + '</div>' +
+        (p.kind === 'pmr' && pm ? '<p class="muted">' + dl(pm.closing, tpm && tpm.closing) + '</p>' : (p.note ? '<p class="muted">' + esc(p.note) + '</p>' : '')) +
+        (tps ? '<p class="muted no-print">The guided practice below reads its steps in Tagalog.</p>' : '') +
         '<h2 class="no-print">Guided practice</h2><div id="player" class="no-print"><div class="card">' + setup + '<p class="actions" style="margin-bottom:0"><button type="button" class="btn btn--solid" data-act="tm-start" data-id="' + esc(p.id) + '">Start</button> ' + soundBtn() + '</p></div></div>' +
         '<div class="callout callout--box"><p class="callout__title">For your own practice</p>A study aid for learning the exercises before you teach them. Stop if a practice makes you feel worse.</div>');
     }
@@ -924,7 +956,7 @@
     MCQ = null;
     if (tab === 'mine') {
       var items = wsList('goal'), notes = wsOne('goalnotes');
-      return page(head('My goals', 'Start from your strengths, review each life area, then write goals that pass the checks.', back) + tabs + PRIVACY +
+      return page(head('My goals', 'Start from your strengths, review each life area, then write goals that pass the checks.', back) + tabs + langBar(2) + PRIVACY +
         wsFormHTML('goalnotes', notes, [{ k: 'strengths', label: 'My strengths', hint: 'What do you bring to the world? What would people who love you say? Keep these in view while you set goals.' }, { k: 'tenYears', label: 'Ten years from now', hint: 'How would you want the people who know you best to describe you?' }]) +
         '<h2 class="no-print">Add a goal</h2><div class="card no-print"><div class="wsf"><label class="lbl" for="goal-area">Life area</label><select class="field" id="goal-area">' + areas.map(function (a) { return '<option value="' + esc(a.id) + '">' + esc(a.name) + '</option>'; }).join('') + '</select></div>' +
         '<div class="wsf"><label class="lbl" for="goal-text">Goal</label><p class="muted wsf__h">Specific enough that you will know when you have met it.</p><input class="field" id="goal-text" autocomplete="off"></div>' +
@@ -935,14 +967,15 @@
             return '<li class="skill skill--x">' + tick('list-done', i.done, 'Mark as reached', 'data-ws="goal" data-id="' + esc(i.id) + '"') + '<span class="skill__t">' + esc(i.goal) + (i.why ? '<small>' + esc(i.why) + '</small>' : '') + '</span><button type="button" class="link-btn no-print" data-act="list-del" data-ws="goal" data-id="' + esc(i.id) + '" aria-label="Remove ' + esc(i.goal) + '">Remove</button></li>';
           }).join('') + '</ul>';
         }).join('') : '<p class="muted">No goals yet. A rough placeholder is fine for now; you can sharpen it later.</p>') +
-        '<div class="callout"><p class="callout__title">Check each goal</p>' + ul(X.checks) + '</div>' +
+        '<div class="callout"><p class="callout__title">Check each goal</p>' + ulT(X.checks, tlT(2) && tlT(2).checks) + '</div>' +
         '<p class="actions no-print"><button type="button" class="btn" data-act="print">Print</button> <span class="muted" id="ws-saved" role="status"></span></p>');
     }
-    var jg = X.jeffGoals;
-    return page(head('Goal-setting workshop', 'Turn a wish to feel better into goals you can act on and measure. From Chapter 2.', back) + tabs +
-      '<h2>What makes a goal work</h2><div class="stack">' + arr(X.principles).map(function (p) { return '<div class="card"><p class="card__k">' + esc(p.name) + pg(p.page) + '</p><p>' + esc(p.explain) + '</p></div>'; }).join('') + '</div>' +
+    var jg = X.jeffGoals, T2 = tlT(2);
+    return page(head('Goal-setting workshop', 'Turn a wish to feel better into goals you can act on and measure. From Chapter 2.', back) + tabs + langBar(2) +
+      '<h2>What makes a goal work</h2><div class="stack">' + arr(X.principles).map(function (p, i) { var t = T2 && T2.principles[i]; return '<div class="card"><p class="card__k">' + (t ? '<span lang="fil">' + esc(t.name) + '</span> · ' : '') + esc(p.name) + pg(p.page) + '</p><p>' + dl(p.explain, t && t.explain) + '</p></div>'; }).join('') + '</div>' +
       '<h2>Review six life areas</h2><p class="muted">Ask yourself, or a practice partner, the questions for each area. Note what is going well and what you would like to change.</p>' +
-      areas.map(function (a) { return '<details class="iv"><summary>' + esc(a.name) + pg(a.page) + '</summary><div>' + (a.note ? '<p>' + esc(a.note) + '</p>' : '') + ul(a.prompts) + '</div></details>'; }).join('') +
+      areas.map(function (a, i) { var t = T2 && T2.lifeAreas[i]; return '<details class="iv"><summary>' + (t ? '<span lang="fil">' + esc(t.name) + '</span> · ' : '') + esc(a.name) + pg(a.page) + '</summary><div>' + (a.note ? '<p>' + esc(a.note) + '</p>' : '') + ulT(a.prompts, t && t.prompts) + '</div></details>'; }).join('') +
+      '<div class="callout"><p class="callout__title">Check each goal</p>' + ulT(X.checks, T2 && T2.checks) + '</div>' +
       (jg ? '<h2>Example: Jeff’s goal list</h2><div class="card">' + ol(jg.goals) + '<p class="muted" style="margin-bottom:0">' + esc(jg.note) + pg(jg.page) + '</p></div>' : '') +
       '<h2>Keep the goals alive</h2><div class="card">' + ul(X.keepGoing) + '</div>' +
       '<div class="duo" style="margin:18px 0"><a class="mini" href="#/goals/drill"><span class="mini__k">Drill</span><span class="mini__t">Fix the goal</span></a><a class="mini" href="#/goals/mine"><span class="mini__k">Worksheet</span><span class="mini__t">My goals</span></a></div>');
@@ -974,10 +1007,11 @@
         (pom ? '<p class="lead">' + esc(pom.what) + pg(pom.page) + '</p><div class="card">' + ol(pom.how) + '</div>' : '') +
         '<h2>Session</h2><div id="player"><div class="card">' + segRadio('tm-min', 'Length', [15, 25], 25, 'min') + '<p class="actions" style="margin-bottom:0"><button type="button" class="btn btn--solid" data-act="tm-start" data-id="focus">Start</button> ' + soundBtn() + '</p></div></div>');
     }
-    return page(head('Stay on task', 'Why we put things off, how to answer the thoughts that allow it, and tools to get started. From Chapter 7.', back) + tabs +
+    var T7 = tlT(7);
+    return page(head('Stay on task', 'Why we put things off, how to answer the thoughts that allow it, and tools to get started. From Chapter 7.', back) + tabs + langBar(7) +
       '<h2>What drives procrastination</h2><div class="stack">' + arr(X.drivers).map(function (d) { return '<div class="card"><p class="card__k">' + esc(d.name) + '</p><p>' + esc(d.explain) + '</p></div>'; }).join('') + '</div>' +
       '<h2>Answer the permission-giving thought</h2><p class="muted">Say your own reply first, then open the thought to compare.</p>' +
-      arr(X.permissionThoughts).map(function (p) { return '<details class="iv"><summary>“' + esc(p.thought) + '”</summary><div><p>' + esc(p.reply) + '</p></div></details>'; }).join('') +
+      arr(X.permissionThoughts).map(function (p, i) { var t = T7 && T7.permissionThoughts[i]; return '<details class="iv"><summary>' + (t ? '<span lang="fil">“' + esc(t.thought) + '”</span><small class="tl-en">“' + esc(p.thought) + '”</small>' : '“' + esc(p.thought) + '”') + '</summary><div><p>' + dl(p.reply, t && t.reply) + '</p></div></details>'; }).join('') +
       '<h2>Strategies</h2><p class="muted">Pick one or two from each strand for the task in front of you.</p>' + strandLists(7) +
       '<div class="duo" style="margin:18px 0"><a class="mini" href="#/ontask/list"><span class="mini__k">Worksheet</span><span class="mini__t">To-do list</span></a><a class="mini" href="#/ontask/focus"><span class="mini__k">Timer</span><span class="mini__t">25-minute focus session</span></a></div>');
   };
@@ -1002,11 +1036,11 @@
     var X = ex(9), back = ['#/chapter/9', 'Chapter 9'], AT = ['#/anger', 'Anger toolkit'];
     var tabs = tabsRow('Toolkit parts', [['#/anger', 'Toolkit', undefined], ['#/anger/shoulds', 'Shoulds', 'shoulds'], ['#/anger/mine', 'My triggers and plans', 'mine']], tab);
     if (tab === 'shoulds') {
-      var q = byId(TECH, 'c9-question-shoulds');
-      return page(head('Question the “shoulds”', 'Rewrite each rule as a preference before you open it.', back) + tabs +
+      var q = byId(TECH, 'c9-question-shoulds'), T9 = tlT(9);
+      return page(head('Question the “shoulds”', 'Rewrite each rule as a preference before you open it.', back) + tabs + langBar(9) +
         (q ? '<div class="card" style="margin-bottom:18px">' + ol(q.how) + '</div>' : '') +
-        arr(X.shoulds).map(function (s) { return '<details class="iv"><summary>“' + esc(s.should) + '”</summary><div><p>' + esc(s.rewrite) + '</p></div></details>'; }).join('') +
-        '<h2>Talk yourself down</h2><p class="muted">Short phrases to prepare in advance. Say them the way you would to an upset friend.</p><div class="card">' + ul(X.selfTalk) + '</div>');
+        arr(X.shoulds).map(function (s, i) { var t = T9 && T9.shoulds[i]; return '<details class="iv"><summary>' + (t ? '<span lang="fil">“' + esc(t.should) + '”</span><small class="tl-en">“' + esc(s.should) + '”</small>' : '“' + esc(s.should) + '”') + '</summary><div><p>' + dl(s.rewrite, t && t.rewrite) + '</p></div></details>'; }).join('') +
+        '<h2>Talk yourself down</h2><p class="muted">Short phrases to prepare in advance. Say them the way you would to an upset friend.</p><div class="card">' + ulT(X.selfTalk, T9 && T9.selfTalk) + '</div>');
     }
     if (tab === 'mine') {
       var tr = mapGet('angertrig'), notes = wsOne('angernotes');
@@ -1057,16 +1091,17 @@
     var tabs = tabsRow('Self-care parts', [['#/selfcare', 'Review', undefined], ['#/selfcare/sleep', 'Sleep', 'sleep'], ['#/selfcare/gratitude', 'Gratitude log', 'gratitude']], tab);
     if (tab === 'sleep') {
       var n = arr(X.sleepGuidelines).filter(function (g, i) { return care['sleep:' + i]; }).length;
-      return page(head('Sleep guidelines', 'Tick the guidelines you will follow this week. ' + n + ' chosen.', back) + tabs + PRIVACY +
-        '<ul class="skills">' + arr(X.sleepGuidelines).map(function (g, i) { return '<li class="skill">' + tick('map-tick', care['sleep:' + i], 'I will follow this', 'data-map="care" data-k="sleep:' + i + '"') + '<span class="skill__t">' + esc(g) + '</span></li>'; }).join('') + '</ul>' +
+      var TS = tlT(10) && tlT(10).sleepGuidelines;
+      return page(head('Sleep guidelines', 'Tick the guidelines you will follow this week. ' + n + ' chosen.', back) + tabs + langBar(10) + PRIVACY +
+        '<ul class="skills">' + arr(X.sleepGuidelines).map(function (g, i) { return '<li class="skill">' + tick('map-tick', care['sleep:' + i], 'I will follow this', 'data-map="care" data-k="sleep:' + i + '"') + '<span class="skill__t">' + dl(g, TS && TS[i]) + '</span></li>'; }).join('') + '</ul>' +
         '<p class="actions"><a class="btn" href="#/practice/pmr">Progressive muscle relaxation</a> <a class="btn" href="#/practice/mindful-bedtime">Mindful going to bed</a></p>');
     }
     if (tab === 'gratitude') {
       var d = /^\d{4}-\d{2}-\d{2}$/.test(date || '') ? date : isoToday(), G = mapGet('grat'), day = arr(G[d]), days = Object.keys(G).filter(function (k) { return arr(G[k]).some(function (x) { return x; }); }).sort().reverse();
-      return page(head('Gratitude log', 'Each evening, write three things you are grateful for. ' + plural(days.length, 'day') + ' logged.', back) + tabs + PRIVACY +
+      return page(head('Gratitude log', 'Each evening, write three things you are grateful for. ' + plural(days.length, 'day') + ' logged.', back) + tabs + langBar(10) + PRIVACY +
         '<p class="actions no-print"><a class="btn" href="#/selfcare/gratitude/' + isoShift(d, -1) + '" aria-label="Previous day">‹</a> <strong>' + esc(fmtDate(d)) + (d === isoToday() ? ' (today)' : '') + '</strong> ' + (d < isoToday() ? '<a class="btn" href="#/selfcare/gratitude/' + isoShift(d, 1) + '" aria-label="Next day">›</a>' : '') + '</p>' +
         '<div class="card">' + [0, 1, 2].map(function (i) { return '<div class="wsf"><label class="lbl" for="grat-' + i + '">' + (i + 1) + '. I am grateful for</label><input class="field" id="grat-' + i + '" data-grat="' + i + '" data-d="' + d + '" value="' + esc(day[i] || '') + '" autocomplete="off"></div>'; }).join('') + '<p class="muted" id="ws-saved" role="status" style="margin:0"></p></div>' +
-        '<h2>Other ways to practise gratitude</h2><div class="card">' + ul(X.gratitudePractices) + '</div>' +
+        '<h2>Other ways to practise gratitude</h2><div class="card">' + ulT(X.gratitudePractices, tlT(10) && tlT(10).gratitudePractices) + '</div>' +
         '<div class="callout callout--caution"><p class="callout__title">A caution from the book</p>Do not press gratitude on someone who is going through a hard time.</div>' +
         (days.length ? '<h2>Earlier entries</h2>' + days.slice(0, 14).map(function (k) { return '<div class="card" style="margin-bottom:10px"><p class="card__k"><a href="#/selfcare/gratitude/' + k + '">' + esc(fmtDate(k)) + '</a></p>' + ul(arr(G[k]).filter(function (x) { return x; })) + '</div>'; }).join('') : ''));
     }
@@ -1088,10 +1123,10 @@
   /* ---------- My staying-well plan (Conclusion) ---------- */
   TITLES.plan = 'My staying-well plan';
   VIEWS.plan = function () {
-    var X = ex(11), r = wsOne('plan'), filled = arr(X.planPrompts).filter(function (p, i) { return String(r['p' + i] || '').trim(); }).length;
-    return page(head('My staying-well plan', 'A written record of what keeps you well, the warning signs, and what you will do. From the Conclusion.', ['#/chapter/11', 'Conclusion']) + PRIVACY +
+    var X = ex(11), T11 = tlT(11), r = wsOne('plan'), filled = arr(X.planPrompts).filter(function (p, i) { return String(r['p' + i] || '').trim(); }).length;
+    return page(head('My staying-well plan', 'A written record of what keeps you well, the warning signs, and what you will do. From the Conclusion.', ['#/chapter/11', 'Conclusion']) + langBar(11) + PRIVACY +
       '<p class="muted no-print">' + filled + ' of ' + arr(X.planPrompts).length + ' parts written.</p>' +
-      wsFormHTML('plan', r, arr(X.planPrompts).map(function (p, i) { return { k: 'p' + i, label: (i + 1) + '. ' + p }; })) +
+      wsFormHTML('plan', r, arr(X.planPrompts).map(function (p, i) { var t = T11 && T11.planPrompts[i]; return t ? { k: 'p' + i, label: (i + 1) + '. ' + t, hint: p } : { k: 'p' + i, label: (i + 1) + '. ' + p }; })) +
       '<p class="actions no-print"><button type="button" class="btn btn--solid" data-act="print">Print</button> <a class="btn" href="#/goals/mine">My goals</a> <span class="muted" id="ws-saved" role="status"></span></p>' +
       '<h2>If you are still struggling</h2><div class="card">' + ul(X.ifStruggling) + '</div>' +
       '<div class="callout callout--caution"><p class="callout__title">Urgent help in the Philippines</p>NCMH Crisis Hotline 1553 (landline), 0917-899-8727 or 0919-057-1553, open 24 hours; emergency 911; or go to the nearest emergency room.</div>');
@@ -1102,6 +1137,7 @@
   main.addEventListener('click', function (e) {
     var el = e.target.closest ? e.target.closest('[data-act]') : null; if (!el) return;
     var act = el.getAttribute('data-act'), id = el.getAttribute('data-id'), ws = el.getAttribute('data-ws');
+    if (act === 'tl-on') { store.set('tlt', 'tl'); return; }
     if (act === 'list-done') { wsUpdate(ws, id, function (r) { r.done = !r.done; }); route({ keepScroll: true }); return; }
     if (act === 'list-del') { wsDelete(ws, id); route({ keepScroll: true }); return; }
     if (act === 'map-tick') { var mk = el.getAttribute('data-map'), m = mapGet(mk), k = el.getAttribute('data-k'); if (m[k]) delete m[k]; else m[k] = true; mapSet(mk, m); el.setAttribute('aria-pressed', String(!!m[k])); return; }
@@ -1118,10 +1154,11 @@
       var mins = radioVal('tm-min', 5), p;
       if (id === 'focus') { tmStart('focus', 'Focus session', [{ k: 'Focused work', text: 'One task, full attention, no interruptions until the timer rings.', secs: mins * 60 }], '<p>Take a short break, then start another session if you need one.</p>'); return; }
       p = byId(practices(), id); if (!p) return;
-      if (p.kind === 'sit') tmStart(p.id, p.name, [{ k: 'Settle', text: 'Sit comfortably, eyes closed or gaze lowered. Put the screen where you cannot see it. A chime will mark the end.', secs: 0 }, { k: 'Breath meditation', text: 'Feel each breath, all the way in and all the way out. When the mind drifts, guide it back without criticising yourself.', secs: mins * 60 }]);
+      var tsp = tlSteps(p), st = tsp && tsp.length === p.steps.length ? tsp : p.steps, sp = tlT(6) && tlT(6).sitPhases;
+      if (p.kind === 'sit') tmStart(p.id, p.name, [{ k: sp ? 'Maghanda' : 'Settle', text: sp ? sp.settle : 'Sit comfortably, eyes closed or gaze lowered. Put the screen where you cannot see it. A chime will mark the end.', secs: 0 }, { k: sp ? 'Meditasyon sa hininga' : 'Breath meditation', text: sp ? sp.breath : 'Feel each breath, all the way in and all the way out. When the mind drifts, guide it back without criticising yourself.', secs: mins * 60 }]);
       else if (p.kind === 'pmr') tmStart(p.id, p.name, pmrPhases(radioVal('tm-relax', 30), radioVal('tm-min', 3)));
-      else if (p.kind === 'manual') tmStart(p.id, p.name, p.steps.map(function (s, i) { return { k: 'Step ' + (i + 1), text: s, secs: 0 }; }));
-      else tmStart(p.id, p.name, p.steps.map(function (s, i) { return { k: 'Focus ' + (i + 1) + ' of ' + p.steps.length, text: s, secs: Math.max(10, Math.round(mins * 60 / p.steps.length)) }; }));
+      else if (p.kind === 'manual') tmStart(p.id, p.name, st.map(function (s, i) { return { k: (tsp ? 'Hakbang ' : 'Step ') + (i + 1), text: s, secs: 0 }; }));
+      else tmStart(p.id, p.name, st.map(function (s, i) { return { k: tsp ? 'Hakbang ' + (i + 1) + ' ng ' + st.length : 'Focus ' + (i + 1) + ' of ' + st.length, text: s, secs: Math.max(10, Math.round(mins * 60 / st.length)) }; }));
       var pl = document.getElementById('player'); if (pl) pl.scrollIntoView({ block: 'nearest' });
       return;
     }
@@ -1130,6 +1167,11 @@
     if (act === 'tm-next') { tmEnter(TM.i + 1); return; }
     if (act === 'tm-back') { tmEnter(TM.i - 1); return; }
     if (act === 'tm-end') { tmFinish(false); return; }
+  });
+  main.addEventListener('change', function (e) {
+    if (e.target.name !== 'tlt') return;
+    if (e.target.value === 'tl') store.set('tlt', 'tl'); else store.del('tlt');
+    tmStop(); route({ keepScroll: true });
   });
   main.addEventListener('input', function (e) {
     var gi = e.target.getAttribute && e.target.getAttribute('data-grat'); if (gi === null || gi === undefined) return;

@@ -12,11 +12,13 @@ def must(s, a, b, n=1):
 chs = [json.load(open(f, encoding='utf-8')) for f in sorted(glob.glob(W + '/content/out/ch*.json'))]
 chs.sort(key=lambda c: c['n'])
 chapters, cards, quiz, gloss, tech, tl = [], [], [], [], [], {}
-seen_terms = set(); nvig = 0
+seen_terms = set(); nvig = 0; ntl = 0
 for c in chs:
     n = c['n']
     vf = W + '/content/vig/v%02d.json' % n   # case vignettes are kept in their own files
     if os.path.exists(vf): c['extras']['vignettes'] = json.load(open(vf, encoding='utf-8')); nvig += len(c['extras']['vignettes'])
+    tf = W + '/content/tl/t%02d.json' % n   # Tagalog for the 1.1 tools (drafts), kept in their own files
+    if os.path.exists(tf): c['extras']['tl'] = json.load(open(tf, encoding='utf-8')); ntl += 1
     chapters.append({k: c[k] for k in ('n', 'title', 'short', 'pages', 'strapline', 'objectives', 'sections', 'highYield', 'cases', 'homework', 'extras')})
     for i, x in enumerate(c['cards']): cards.append({'id': 'c%d-%d' % (n, i + 1), 'ch': n, 'q': x['q'], 'a': x['a'], 'page': x['page']})
     for i, x in enumerate(c['quiz']): quiz.append({'id': 'q%d-%d' % (n, i + 1), 'ch': n, 'q': x['q'], 'options': x['options'], 'answer': x['answer'], 'why': x['why'], 'page': x['page']})
@@ -110,7 +112,7 @@ wr(R + '/css/app.css', css)
 about_extra = ("'<h2>About the content</h2><div class=\"card\"><ul class=\"prose\" style=\"margin:0;padding-left:1.2em\">' +\n"
  "        '<li>Every chapter guide, card and question is paraphrased from <em>Cognitive Behavioral Therapy Made Simple</em> (Seth J. Gillihan, 2018) and carries the book page so you can read the original.</li>' +\n"
  "        '<li>Practice sheets (thought records, chains, planners, ladders) stay on this device and are included in your backup. Do not enter patient names or identifying details.</li>' +\n"
- "        '<li>The Tagalog text is a draft pending Dr. Navarro’s review.</li>' +\n"
+ "        '<li>The Tagalog text, on the chapter pages and in the practice tools, is a draft pending Dr. Navarro’s review.</li>' +\n"
  "        '<li>The guided timers and worksheets are for learning the exercises yourself before you teach them. They are not a treatment programme.</li></ul></div>' +\n"
  "      '<h2>Urgent help</h2><div class=\"callout callout--caution\"><p class=\"callout__title\">This app is a study aid, not treatment</p>The book advises seeking professional help for severe symptoms or thoughts of self-harm. In the Philippines: NCMH Crisis Hotline 1553 (landline), 0917-899-8727 or 0919-057-1553, open 24 hours; emergency 911; or go to the nearest emergency room.</div>' +\n"
  "      '<h2>' + esc(t('about.tips')) + '</h2>")
@@ -123,6 +125,16 @@ wr(R + '/data/changelog.js', """/* What's new. Newest entry FIRST. version = sem
    Optional per item: href (an in-app '#/...' link) shown as "Open". Add an entry for every release,
    then bump APP_META.version, VERSION in sw.js, and "Latest version" in the footer / README. */
 window.APP_CHANGELOG = [
+  {
+    version: '1.2.0',
+    date: '2026-12-19',
+    title: 'The practice tools in Tagalog',
+    items: [
+      { type: 'feature', text: 'Tagalog for the practice tools (drafts for review): a Patient wording switch shows the goal checks and life-area questions, the guided practices, replies to permission-giving thoughts, “should” rewrites, calming phrases, muscle relaxation, sleep guidelines and the staying-well plan in Tagalog, with the English underneath.', href: '#/practice' },
+      { type: 'feature', text: 'The guided timers read their steps in Tagalog when Tagalog is on, so you can practise or lead an exercise in Filipino.', href: '#/practice/pmr' },
+      { type: 'update', text: 'Each chapter’s Tagalog page links to that chapter’s tools in Tagalog.', href: '#/tagalog' }
+    ]
+  },
   {
     version: '1.1.0',
     date: '2026-12-18',
@@ -161,4 +173,4 @@ window.APP_CHANGELOG = [
 ];
 """ % nvig)
 
-print('built: %d chapters, %d cards, %d quiz, %d glossary, %d strategies, %d vignettes' % (len(chapters), len(cards), len(quiz), len(gloss), len(tech), nvig))
+print('built: %d chapters, %d cards, %d quiz, %d glossary, %d strategies, %d vignettes, %d Tagalog tool sets' % (len(chapters), len(cards), len(quiz), len(gloss), len(tech), nvig, ntl))

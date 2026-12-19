@@ -1,0 +1,146 @@
+{
+ "practices": [
+  {
+   "id": "sitting-meditation",
+   "name": "Nakaupong meditation sa hininga",
+   "steps": [
+    "Pumili po ng oras sa araw kung kailan kayo gising at alerto.",
+    "Pumili po ng tahimik na lugar na walang istorbo. Ilagay ang phone at iba pang nakakagambala sa lugar na hindi ninyo maaabot.",
+    "Umupo po kung saan kayo komportable: sa sahig, sa upuan, o sa ibang lugar. Kung sa sahig, makakatulong ang kumot o yoga block sa ilalim ng balakang.",
+    "Ipikit po ang mga mata. O kaya, idilat pero nakababa ang tingin sa sahig, ilang talampakan sa harap ninyo.",
+    "Puwede po kayong sumabay sa isang recording. Kung wala, mag-set ng timer at ilagay ito kung saan hindi ninyo ito nakikita. Limang minuto ang magandang simula.",
+    "Damhin po ang paghinga. Samahan ninyo ang bawat buong paglanghap at bawat buong pagbuga.",
+    "Tuwing mapapansin ninyong lumilipad ang isip, gabayan po ito pabalik sa hininga, nang hindi pinupuna ang sarili.",
+    "Kung gusto ninyo ng gabay, may mga libreng app gaya ng Aura at Insight Timer na may ginagabayang meditation.",
+    "Gawin po ito nang magaan. Huwag hayaang maging isa na namang gawaing kailangang tapusin."
+   ]
+  },
+  {
+   "id": "mindful-yoga",
+   "name": "Yoga nang buong pansin",
+   "steps": [
+    "Pansinin po ang mga pakiramdam sa katawan sa bawat posisyon.",
+    "Sundan po ang hininga habang sumasabay ito sa inyong galaw.",
+    "Kung hindi komportable ang isang posisyon, sanayin po ang pagtanggap sa hindi komportableng pakiramdam.",
+    "Pumili po: manatili at huminga kasama ng hindi komportableng pakiramdam, o magpalit ng posisyon kung kailangan."
+   ]
+  },
+  {
+   "id": "accept-the-moment",
+   "name": "Pagtanggap sa mahirap na sandali",
+   "steps": [
+    "Huminga po nang isang beses para kumalma bago harapin ang mahirap na sandali.",
+    "Sa halip na isiping 'Ayoko talaga nito', sabihin po nang simple na ganito talaga ang sitwasyon ngayon.",
+    "Tingnan po kung ano talaga ang ibig sabihin nito: ano ang nasa harap ninyo, at ano ang maayos naman.",
+    "Panatilihin po ang inyong mga gusto, pero hawakan ang mga ito nang mas maluwag, nang hindi inaakalang may taong gumagawa ng mali.",
+    "Ituloy po ang inyong makatwirang plano, at tanggapin na hindi ninyo kontrolado ang kalalabasan."
+   ]
+  },
+  {
+   "id": "mindful-daily-activity",
+   "name": "Araw-araw nang buong pansin (6 na prinsipyo)",
+   "steps": [
+    "Ituon po ang pansin sa nasasagap ng mga pandama, at pati sa mga iniisip, damdamin at pakiramdam sa katawan.",
+    "Magbukas po sa kasalukuyan. Hayaan ang karanasan kung ano ito, sa halip na labanan ito.",
+    "Gamitin po ang isip ng baguhan, na parang ngayon lang ninyo ito ginawa o nakita. Bitawan ang mga nakapirming inaasahan.",
+    "Huwag pong magmadali sa susunod na gagawin. Hayaang sundan ng gawain ang sarili nitong natural na bilis.",
+    "Pansinin po kapag may humihila sa inyo na kapitan ang kaaya-aya at itaboy ang hindi.",
+    "Hayaan po ang mga iniisip na dumating at umalis bilang mga iniisip lang, nang hindi kayo nadadala o nakikipaglaban sa kanila."
+   ]
+  },
+  {
+   "id": "mindful-shower",
+   "name": "Pagligo nang buong pansin",
+   "steps": [
+    "Damhin po ang tubig sa inyong katawan.",
+    "Pakinggan po ang tunog ng tubig.",
+    "Pansinin po ang init ng hangin at ang singaw o halumigmig nito.",
+    "Damhin po ang inyong mga paa sa sahig ng banyo o ng bathtub.",
+    "Pansinin po ang amoy ng sabon o shampoo."
+   ]
+  },
+  {
+   "id": "mindful-grooming",
+   "name": "Buong pansin sa pag-aayos",
+   "steps": [
+    "Pumili po ng nakagawiang gawain, gaya ng pag-ahit, pagsusuklay, o pagsisipilyo.",
+    "Alalahanin po kung gaano kasarap sa pakiramdam na magawa ulit ang mga gawaing ito matapos ang panahong hindi ninyo ito magawa, halimbawa pagkatapos ng operasyon sa bibig.",
+    "Huwag pong magmadali. Gawin ito na parang unang beses pa lang ninyo itong ginagawa."
+   ]
+  },
+  {
+   "id": "mindful-outdoors",
+   "name": "Pananatili sa labas",
+   "steps": [
+    "Magkunwari po, o kilalanin na totoo naman, na bisita lang kayo sa planetang Daigdig.",
+    "Tingnan po ang langit, damhin ang hangin, pakinggan ang mga ibon at pagmasdan ang mga puno, na parang ngayon lang ninyo natagpuan ang kakaiba at kamangha-manghang lugar na ito."
+   ]
+  },
+  {
+   "id": "mindful-eating",
+   "name": "Pagkain nang buong pansin",
+   "steps": [
+    "Pansinin po ang kulay at bango ng inyong pagkain.",
+    "Pansinin po ang lasa at tekstura nito sa inyong bibig.",
+    "Pansinin po ang pakiramdam ng pagnguya at paglunok.",
+    "Namnamin po ito na parang ngayon lang kayo kumain sa buong buhay ninyo."
+   ]
+  },
+  {
+   "id": "mindful-reading",
+   "name": "Pagbabasa nang buong pansin",
+   "steps": [
+    "Pansinin po ang pakiramdam ng libro sa kamay, ang amoy nito, at ang bigat nito.",
+    "Pansinin po ang tekstura ng mga pahina at ang tunog nila kapag inililipat.",
+    "Damhin po ang pakiramdam ng unti-unting paglubog sa isang libro."
+   ]
+  },
+  {
+   "id": "mindful-listening",
+   "name": "Pakikinig nang buong pansin",
+   "steps": [
+    "Pansinin po ang mga mata ng kausap habang nagsasalita siya.",
+    "Pansinin po ang tono ng kanyang boses.",
+    "Pansinin po ang mga pagbabago sa kanyang damdamin.",
+    "Sanayin po ang pakikinig at pagtingin sa kanya na parang unang beses ninyo siyang naririnig at nakikita."
+   ]
+  },
+  {
+   "id": "mindful-bedtime",
+   "name": "Buong pansin bago matulog",
+   "steps": [
+    "Bitawan po ang mga nakaraang karanasan ninyo sa pagtulog, at magbukas sa anumang dala ng gabing ito.",
+    "Damhin po ang inyong katawan na dumidiin sa kutson, at ang kutson na sumasalo sa inyo.",
+    "Pansinin po ang inyong ulo sa unan, at ang kumot o kobre-kama sa ibabaw ninyo.",
+    "Pakinggan po ang mga tunog sa loob at sa labas ng kuwarto.",
+    "Damhin po ang hiningang pumapasok at lumalabas sa inyong katawan."
+   ]
+  },
+  {
+   "id": "mindful-walking",
+   "name": "Paglalakad nang buong pansin",
+   "steps": [
+    "Bigyan po ang inyong paglalakad ng mas maraming pansin at pagkamausisa kaysa karaniwan.",
+    "Pansinin po ang tigas ng lupa sa ilalim ng inyong mga paa.",
+    "Pansinin po ang mga galaw at trabaho ng mga kalamnan sa pagbabalanse at paglalakad, gaya ng pag-ugoy ng braso, pagtulak ng bawat paa, at ang mga kalamnan ng binti at ibabang likod.",
+    "Pansinin po ang mga tunog na gawa ninyo, gaya ng inyong hininga at yabag, at ang mga tunog sa paligid, gaya ng mga ibon, sasakyan at hangin sa mga puno.",
+    "Tingnan po ang mga tanawin sa paligid, pati ang mga bagay na maraming beses na ninyong nadaanan nang hindi napapansin.",
+    "Pansinin po ang mga amoy sa hangin, ang hangin sa inyong balat, at ang init ng araw.",
+    "Pansinin po ang liwanag, ang anggulo, lakas at mga kulay nito, at ang mga detalye ng langit."
+   ]
+  },
+  {
+   "id": "notice-the-mind",
+   "name": "Pagpansin sa ginagawa ng isip",
+   "steps": [
+    "Sa maghapon, obserbahan po kung ang isip ninyo ay nasa nakaraan, nasa kasalukuyan, o nasa hinaharap.",
+    "Obserbahan po kung bukas ang isip ninyo sa inyong karanasan, o lumalaban ito.",
+    "Obserbahan lang po. Hangga't kaya, bitawan ang paghusga sa ginagawa ng inyong isip."
+   ]
+  }
+ ],
+ "sitPhases": {
+  "settle": "Umupo po nang komportable, nakapikit o nakababa ang tingin. Ilagay ang screen kung saan hindi ninyo ito nakikita. Isang tunog ng kampanilya ang hudyat ng pagtatapos.",
+  "breath": "Damhin po ang bawat hininga, hanggang dulo ng paglanghap at hanggang dulo ng pagbuga. Kapag lumipad ang isip, gabayan po ito pabalik nang hindi pinupuna ang sarili."
+ }
+}

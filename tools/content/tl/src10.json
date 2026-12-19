@@ -1,0 +1,76 @@
+{
+ "pmr": {
+  "intro": "Progressive muscle relaxation is a way to reach deep relaxation. Sit in a quiet place with legs stretched out, heels on the floor and eyes closed, phone silenced. Working from the feet upwards, tense each major muscle group moderately for a few seconds, then let go all at once and really notice the shift from tense to relaxed. Stay relaxed for 30 to 60 seconds before moving to the next group.",
+  "groups": [
+   {
+    "area": "Lower legs",
+    "action": "One leg at a time, pull the toes up towards your head so the shin muscle tightens."
+   },
+   {
+    "area": "Thighs",
+    "action": "One leg at a time, tighten the quadriceps at the front of the thigh."
+   },
+   {
+    "area": "Glutes",
+    "action": "Clench the muscles of your seat."
+   },
+   {
+    "area": "Abdomen",
+    "action": "Brace the belly muscles, pulling the navel back towards the spine."
+   },
+   {
+    "area": "Breath",
+    "action": "Take a deep breath that expands the chest, hold it, then release the tension as you breathe out."
+   },
+   {
+    "area": "Upper arms",
+    "action": "One arm at a time, tighten the upper arm muscles."
+   },
+   {
+    "area": "Forearms and hands",
+    "action": "One arm at a time, clench a fist and pull it back towards the elbow so the hand, wrist and forearm all tighten."
+   },
+   {
+    "area": "Neck and upper back",
+    "action": "Hunch both shoulders up towards the ears."
+   },
+   {
+    "area": "Face and scalp",
+    "action": "Lift the eyebrows and screw the eyes shut at the same time (take out contact lenses first if needed)."
+   }
+  ],
+  "closing": "Take a few slow breaths to release any leftover tension. Then follow the breath and silently say a relaxing word on each out-breath for three to five minutes. Slowly return, wiggle fingers and toes, open your eyes and notice how you feel. Practise at least once a day, ideally twice. As you improve, shorten it by doing both legs or both arms together and only the groups where you hold tension; eventually a calming breath and your word can bring relaxation on cue.",
+  "phases": {
+   "ready": "Sit somewhere quiet with your legs stretched out, heels on the floor and eyes closed. Silence your phone. Tense each muscle group moderately, then let go all at once and notice the change.",
+   "release": "Let go all at once. Notice the shift from tense to relaxed.",
+   "breathe": "Take a few slow breaths to release what is left. Then follow the breath and silently say a relaxing word on each out-breath.",
+   "return": "Come back slowly. Wiggle your fingers and toes, open your eyes and notice how you feel."
+  }
+ },
+ "sleepGuidelines": [
+  "Aim for seven to nine hours a night (seven to eight for older adults); a minority need only six.",
+  "Track your sleep for two weeks to estimate how much you actually get.",
+  "If you are often sleepy in the day without a medical explanation, aim for more sleep.",
+  "Plan a specific bedtime based on your wake time and sleep goal.",
+  "Set an alarm to remind you to start your bedtime routine.",
+  "Go to bed and get up at the same time every day.",
+  "Plan to be in bed only for as long as you actually sleep.",
+  "Use the bed for sleep only (sex is the exception).",
+  "Get out of bed if you are struggling to sleep.",
+  "Challenge unhelpful thoughts about sleep, such as catastrophising about the next day.",
+  "Practise relaxation to counter insomnia-related tension and anxiety.",
+  "Use mindful awareness and acceptance to interrupt sleep worries and stop forcing sleep.",
+  "Limit caffeine, especially after lunchtime.",
+  "Keep the bedroom cool, dark and quiet, and keep electronics out.",
+  "Exercise regularly.",
+  "Avoid napping in general.",
+  "Follow a winding-down routine, such as gentle stretching, pleasure reading or herbal tea."
+ ],
+ "gratitudePractices": [
+  "Write down things you are grateful for each day (before bed may even improve sleep)",
+  "Spend a few minutes recalling things you are thankful for",
+  "Tell a person in your life that you are grateful to them",
+  "Write and deliver a letter expressing your gratitude to someone",
+  "Practise gratitude meditation"
+ ]
+}

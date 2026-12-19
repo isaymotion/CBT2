@@ -1,0 +1,36 @@
+{
+ "permissionThoughts": [
+  {
+   "thought": "I'll just check my messages for a minute first.",
+   "reply": "Checking messages usually turns into twenty minutes. I can check them after my first work block."
+  },
+  {
+   "thought": "I work better under pressure, so I'll start tomorrow night.",
+   "reply": "Last-minute work stresses me and the quality drops. Starting today gives me room to do it properly."
+  },
+  {
+   "thought": "I've had a long day; I deserve to rest before I start.",
+   "reply": "I can rest, but I'll feel more relaxed after doing even 25 minutes first, then the break will be guilt-free."
+  },
+  {
+   "thought": "I'm not in the right mood to write yet.",
+   "reply": "I probably won't be in a better mood later. Starting is what usually brings the mood."
+  },
+  {
+   "thought": "I should clean my desk before I can really focus.",
+   "reply": "Tidying is a way of avoiding the real task. The desk is fine as it is for now."
+  },
+  {
+   "thought": "There's plenty of time before the deadline.",
+   "reply": "That is what I told myself last time. If I start a small piece now, I protect myself from a last-minute rush."
+  },
+  {
+   "thought": "One more episode won't make a difference.",
+   "reply": "Shows are made to keep me watching. If I don't stop now, one episode becomes three."
+  },
+  {
+   "thought": "I'll do it once I've figured out exactly how.",
+   "reply": "Working out how is part of the task. I'll figure it out as I go once I begin."
+  }
+ ]
+}

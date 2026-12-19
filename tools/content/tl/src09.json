@@ -1,0 +1,51 @@
+{
+ "shoulds": [
+  {
+   "should": "My officemates should always reply to my messages right away.",
+   "rewrite": "I would like quick replies, but people have their own work. I can follow up later if it is urgent."
+  },
+  {
+   "should": "The jeepney driver shouldn't stop for so long to wait for passengers.",
+   "rewrite": "I wish he would go sooner, but this is how he earns. Next time I can leave a bit earlier."
+  },
+  {
+   "should": "My kids should know by now to put their things away.",
+   "rewrite": "I'd prefer they remembered, and I can keep reminding and teaching them calmly."
+  },
+  {
+   "should": "This form shouldn't be this complicated.",
+   "rewrite": "It is more complicated than I'd like. I can take it one section at a time or ask for help."
+  },
+  {
+   "should": "My partner should know what I need without my saying it.",
+   "rewrite": "It would be nice, but no one reads minds. I can tell my partner clearly what I need."
+  },
+  {
+   "should": "The pharmacy line shouldn't move this slowly.",
+   "rewrite": "I'd prefer a faster line, but waiting is annoying, not a violation. I can use the time to breathe."
+  },
+  {
+   "should": "People should agree with me when I'm clearly right.",
+   "rewrite": "I'd like agreement, but others can see things differently and life still goes on."
+  },
+  {
+   "should": "My boss shouldn't give feedback in front of others.",
+   "rewrite": "I'd prefer private feedback. I can calmly ask for that next time instead of fuming."
+  }
+ ],
+ "selfTalk": [
+  "Slow down. This can wait a few minutes.",
+  "Breathe in, breathe out. I don't have to react right now.",
+  "This is annoying, not a catastrophe.",
+  "I can handle this calmly.",
+  "What matters more here: winning or the relationship?",
+  "Let the wave pass before I say anything."
+ ],
+ "angerMeditation": [
+  "Start with a few moments of basic breath meditation (page 95). Feel the body and any sensations from toes to head.",
+  "Picture as vividly as you can the circumstances that made you angry, and open to the emotions they stir.",
+  "Notice where anger shows in the body, such as a tight jaw or a knot in the stomach. Breathe with these sensations, bring compassion, and make room for the emotion. Do not resist the feelings or criticise yourself for them.",
+  "Practise witnessing your experience, observing emotions without getting fully tangled in them. If being the observer is hard, that is fine. If you feel overwhelmed at any point, gently shift attention to the breath until anger's grip loosens.",
+  "Keep breathing with the sensations as long as you like, noticing how emotions change. When intensity eases, return to the breath before opening your eyes, and notice how you feel."
+ ]
+}

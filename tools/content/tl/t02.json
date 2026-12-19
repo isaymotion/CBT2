@@ -1,0 +1,96 @@
+{
+ "checks": [
+  "Nakaka-inspire po ba sa inyo ang goal na ito?",
+  "Malinaw po ba ninyong malalaman kapag naabot na ninyo ito?",
+  "Tama lang po ba ang hirap nito, hindi masyadong mahirap at hindi rin masyadong madali?"
+ ],
+ "principles": [
+  {
+   "id": "specific",
+   "name": "Maging tiyak",
+   "explain": "Isulat po ang goal sa paraang malalaman ninyo kapag naabot na ninyo ito. Gawin po itong kongkreto at nasusukat hangga't kaya ninyo."
+  },
+  {
+   "id": "gear",
+   "name": "Hanapin ang tamang antas",
+   "explain": "Ilagay po ang goal sa pagitan ng sobrang hirap, na nakakawalang-gana, at sobrang dali, na nakakabagot. Ang pinakamainam ay goal na medyo humahamon sa inyo at kailangan ng tuloy-tuloy na pagsisikap."
+  },
+  {
+   "id": "care",
+   "name": "Pumili ng goal na mahalaga sa inyo",
+   "explain": "Maging malinaw po kayo sa dahilan ninyo sa goal at kung paano gaganda ang buhay ninyo kapag naabot na ninyo ito. Siguraduhin po na sa inyo talaga ito, at hindi kagustuhan ng ibang tao para sa inyo."
+  },
+  {
+   "id": "realistic",
+   "name": "Maging makatotohanan",
+   "explain": "Huwag po ninyong subukang baguhin ang lahat nang sabay-sabay. Magplano po ng kaya ninyong ituloy nang ilang buwan, panatilihin ang pamantayan ninyo habang mabait kayo sa sarili, at maging matiyaga habang unti-unti kayong gumagaling."
+  },
+  {
+   "id": "control",
+   "name": "Piliin ang kaya ninyong kontrolin",
+   "explain": "Sa mga relasyon, gumawa po ng goal tungkol sa gagawin ninyo, hindi tungkol sa kung paano dapat magbago ang ibang tao."
+  }
+ ],
+ "lifeAreas": [
+  {
+   "id": "relationships",
+   "name": "Mga relasyon",
+   "prompts": [
+    "Sa partner ninyo, ano po ang maganda ngayon, at ano ang mahirap?",
+    "Nakukuha po ba ng bawat isa sa inyo ang kailangan niya mula sa isa't isa?",
+    "Paano po ninyo hinaharap ang hindi pagkakasundo: iniiwasan ba ninyo ito kahit ano pa ang kapalit, o nawawala na ba sa kontrol ang mga pagtatalo ninyo?",
+    "Kontento po ba kayo sa pagiging malapit ninyo sa isa't isa (intimacy), at may sapat ba kayong oras na magkasama?",
+    "Sa bawat isa pa ninyong malapit na relasyon, ano po ang gusto ninyong baguhin, lalo na sa mga bagay na nasa inyong kamay?",
+    "Napalayo po ba kayo sa mga taong malapit sa inyo dahil sa anxiety, lungkot, o galit?"
+   ]
+  },
+  {
+   "id": "faith",
+   "name": "Pananampalataya at kahulugan",
+   "prompts": [
+    "Ano po ang pinahahalagahan ninyo nang higit sa lahat?",
+    "Tugma po ba ang araw-araw ninyo sa mga bagay na pinakamahalaga sa inyo?",
+    "Nararamdaman po ba ninyong kailangan ninyo ng mas malaking layunin sa buhay?",
+    "Isipin po ninyo ang sarili ninyo pagkalipas ng sampung taon: ano ang sana'y sasabihin tungkol sa inyo ng mga taong pinakamalapit sa inyo?"
+   ]
+  },
+  {
+   "id": "work",
+   "name": "Pag-aaral at trabaho",
+   "prompts": [
+    "Natutuwa po ba kayo sa trabaho o pag-aaral ninyo, at nagbibigay ba ito sa inyo ng pakiramdam na may layunin kayo?",
+    "Nakakaabala po ba sa trabaho ninyo ang anxiety, lungkot, o iba pang problema?",
+    "Tama lang po ba ang hamon: hindi nakakabagot, pero hindi rin sobra-sobra?"
+   ]
+  },
+  {
+   "id": "health",
+   "name": "Kalusugan ng katawan",
+   "prompts": [
+    "Pangkalahatan: kumusta po ang pakiramdam ng katawan ninyo nitong mga araw, at gumaganda ba ito, lumalala, o ganoon pa rin? May malubha po ba kayong sakit na inaalagaan, o may pagpapatingin ba sa doktor na matagal na dapat ninyong ginawa?",
+    "Paggalaw: gaano po kadalas ninyong iginagalaw ang katawan ninyo sa isang linggo? Dahil ba sa lungkot ay mas kaunti ang galaw ninyo, at lalo bang bumababa ang mood ninyo kapag hindi kayo gumagalaw?",
+    "Alak, sigarilyo, o ibang droga: ano po ang papel ng mga ito sa buhay ninyo? Ginagamit ba ninyo ang mga ito kapag mabigat ang nararamdaman ninyo, at gusto ba ninyong baguhin ang paggamit ninyo sa mga ito?",
+    "Pagkain: gaano po kayo kakuntento sa karaniwang kinakain ninyo? May nagmungkahi na ba sa inyo ng pagbabago, o may pagbabago bang paulit-ulit ninyong ipinagpapaliban?",
+    "Tulog: gaano po kahimbing ang tulog ninyo, at dahil ba sa pagpupuyat ay umaasa kayo sa kape para makaraos sa maghapon? May gusto po ba kayong baguhin?"
+   ]
+  },
+  {
+   "id": "home",
+   "name": "Mga gawain sa bahay",
+   "prompts": [
+    "May mga gawaing-bahay po bang natatambak?",
+    "Aling mga proyekto sa bahay po ang paulit-ulit ninyong ipinagpapaliban?",
+    "May pumipigil po ba sa inyo na makasabay sa mga ito?"
+   ]
+  },
+  {
+   "id": "leisure",
+   "name": "Libangan at pahinga",
+   "prompts": [
+    "Paano po ninyo pinakagustong gamitin ang bakanteng oras ninyo?",
+    "May natitira pa po bang oras para makapagpahinga pagkatapos ng trabaho at mga gawain?",
+    "Natabunan na po ba ng lungkot o pag-aalala ang mga paborito ninyong libangan?"
+   ]
+  }
+ ]
+}

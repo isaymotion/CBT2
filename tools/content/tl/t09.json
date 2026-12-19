@@ -1,0 +1,51 @@
+{
+ "shoulds": [
+  {
+   "should": "Dapat laging sumasagot agad sa mga message ko ang mga kaopisina ko.",
+   "rewrite": "Gusto ko sana ng mabilis na sagot, pero may sarili rin silang trabaho. Puwede ko silang balikan mamaya kung apurahan talaga."
+  },
+  {
+   "should": "Hindi dapat ganito katagal huminto ang jeepney driver para maghintay ng pasahero.",
+   "rewrite": "Sana umalis na siya agad, pero ganito siya kumikita. Sa susunod, puwede akong umalis nang medyo mas maaga."
+  },
+  {
+   "should": "Dapat alam na ng mga anak ko na iligpit ang mga gamit nila.",
+   "rewrite": "Mas gusto ko sanang naaalala nila, at puwede ko silang patuloy na paalalahanan at turuan nang mahinahon."
+  },
+  {
+   "should": "Hindi dapat ganito kakomplikado ang form na ito.",
+   "rewrite": "Mas komplikado ito kaysa gusto ko. Puwede ko itong sagutan nang paisa-isang bahagi, o humingi ng tulong."
+  },
+  {
+   "should": "Dapat alam ng partner ko ang kailangan ko kahit hindi ko sinasabi.",
+   "rewrite": "Maganda sana iyon, pero walang nakakabasa ng isip. Puwede kong sabihin nang malinaw sa partner ko ang kailangan ko."
+  },
+  {
+   "should": "Hindi dapat ganito kabagal ang pila sa botika.",
+   "rewrite": "Mas gusto ko sana ng mas mabilis na pila, pero nakakainis lang ang maghintay, hindi ako inaagrabyado. Puwede kong gamitin ang oras para huminga."
+  },
+  {
+   "should": "Dapat sumang-ayon sa akin ang mga tao kapag malinaw na tama ako.",
+   "rewrite": "Gusto ko sanang sumang-ayon sila, pero puwedeng iba ang tingin ng iba, at tuloy pa rin ang buhay."
+  },
+  {
+   "should": "Hindi dapat nagbibigay ng feedback ang boss ko sa harap ng ibang tao.",
+   "rewrite": "Mas gusto ko ng feedback nang sarilinan. Sa susunod, puwede ko itong hilingin nang mahinahon sa halip na mag-init ang ulo ko."
+  }
+ ],
+ "selfTalk": [
+  "Dahan-dahan lang. Puwedeng maghintay ito nang ilang minuto.",
+  "Hinga papasok, hinga palabas. Hindi ko kailangang mag-react ngayon din.",
+  "Nakakainis ito, pero hindi ito sakuna.",
+  "Kaya kong harapin ito nang mahinahon.",
+  "Ano ang mas mahalaga rito: manalo, o ang relasyon namin?",
+  "Hayaan ko munang lumipas ang alon bago ako magsalita."
+ ],
+ "angerMeditation": [
+  "Magsimula po sa ilang sandali ng simpleng breath meditation (pahina 95). Damhin ninyo ang katawan at anumang pakiramdam, mula sa mga daliri ng paa hanggang sa ulo.",
+  "Isipin ninyo nang malinaw hangga't kaya ang mga pangyayaring nagpagalit sa inyo. Buksan ninyo ang sarili sa mga damdaming ginigising nito.",
+  "Pansinin ninyo kung saan sa katawan lumalabas ang galit, gaya ng naninigas na panga o parang may buhol sa sikmura. Huminga po kasabay ng mga pakiramdam na ito. Bigyan ninyo ito ng malasakit, at bigyan ng puwang ang damdamin. Huwag ninyong labanan ang mga damdamin, at huwag pintasan ang sarili dahil dito.",
+  "Sanayin ninyo ang pagsaksi sa inyong karanasan: pagmasdan ang mga damdamin nang hindi tuluyang nagpapalamon sa mga ito. Kung mahirap maging tagamasid, ayos lang po iyon. Kung sa anumang oras ay nalulula na kayo, dahan-dahang ibaling ang pansin sa hininga hanggang lumuwag ang kapit ng galit.",
+  "Patuloy po kayong huminga kasabay ng mga pakiramdam hangga't gusto ninyo. Pansinin kung paano nagbabago ang mga damdamin. Kapag humupa na ang tindi, bumalik muna sa hininga bago dumilat, at pansinin ang inyong pakiramdam."
+ ]
+}

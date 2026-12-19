@@ -1,0 +1,76 @@
+{
+ "pmr": {
+  "intro": "Ang progressive muscle relaxation ay isang paraan para lubos na makapag-relax. Umupo po sa tahimik na lugar, nakaunat ang mga binti, nakalapat ang mga sakong sa sahig, nakapikit ang mga mata, at naka-silent ang phone. Mula sa paa pataas, higpitan nang katamtaman ang bawat malaking grupo ng kalamnan nang ilang segundo. Saka biglang bitawan at talagang pansinin ang pagbabago mula sa paninigas tungo sa pagluwag. Manatiling relax nang 30 hanggang 60 segundo bago lumipat sa susunod na grupo.",
+  "groups": [
+   {
+    "area": "Ibabang binti",
+    "action": "Isa-isahin ang binti. Hilahin ang mga daliri ng paa pataas papunta sa ulo para humigpit ang kalamnan sa lulod."
+   },
+   {
+    "area": "Hita",
+    "action": "Isa-isahin ang binti. Higpitan ang kalamnan sa harap ng hita."
+   },
+   {
+    "area": "Puwitan",
+    "action": "Higpitan ang mga kalamnan ng inyong puwitan."
+   },
+   {
+    "area": "Tiyan",
+    "action": "Higpitan ang mga kalamnan ng tiyan, na parang hinihila ang pusod paatras papunta sa gulugod."
+   },
+   {
+    "area": "Hininga",
+    "action": "Huminga po nang malalim hanggang lumaki ang dibdib, at pigilan ito. Saka bitawan ang tensiyon habang humihinga palabas."
+   },
+   {
+    "area": "Itaas na braso",
+    "action": "Isa-isahin ang braso. Higpitan ang mga kalamnan ng itaas na braso."
+   },
+   {
+    "area": "Bisig at kamay",
+    "action": "Isa-isahin ang braso. Ikuyom ang kamao at ibaluktot ito pabalik papunta sa siko, para humigpit ang kamay, pulso at bisig."
+   },
+   {
+    "area": "Leeg at itaas na likod",
+    "action": "Itaas ang dalawang balikat papunta sa mga tainga."
+   },
+   {
+    "area": "Mukha at anit",
+    "action": "Itaas ang mga kilay at sabay na ipikit nang mariin ang mga mata (alisin muna ang contact lens kung kailangan)."
+   }
+  ],
+  "closing": "Huminga po nang ilang beses nang mabagal para mabitawan ang natitirang tensiyon. Pagkatapos, sundan ang inyong hininga at tahimik na sabihin ang isang nakaka-relax na salita sa bawat paghinga palabas, sa loob ng tatlo hanggang limang minuto. Dahan-dahang bumalik, igalaw ang mga daliri ng kamay at paa, dumilat, at pansinin ang inyong pakiramdam. Gawin ito kahit isang beses sa isang araw, mas mabuti kung dalawang beses. Habang humuhusay kayo, paikliin ito: sabay na gawin ang dalawang binti o ang dalawang braso, at ang mga grupo lang kung saan kayo nag-iipon ng tensiyon. Kalaunan, isang nakakakalmang hininga at ang inyong salita lang ay sapat na para mag-relax kayo kapag kailangan.",
+  "phases": {
+   "ready": "Umupo po sa tahimik na lugar. Iunat ang mga binti, ilapat ang mga sakong sa sahig, at pumikit. I-silent ang inyong phone. Higpitan nang katamtaman ang bawat grupo ng kalamnan, saka biglang bitawan at pansinin ang pagbabago.",
+   "release": "Biglang bitawan po. Pansinin ang pagbabago mula sa paninigas tungo sa pagluwag.",
+   "breathe": "Huminga po nang ilang beses nang mabagal para mabitawan ang natitira. Pagkatapos, sundan ang hininga at tahimik na sabihin ang isang nakaka-relax na salita sa bawat paghinga palabas.",
+   "return": "Dahan-dahan po kayong bumalik. Igalaw ang mga daliri ng kamay at paa, dumilat, at pansinin ang inyong pakiramdam."
+  }
+ },
+ "sleepGuidelines": [
+  "Sikaping matulog nang pito hanggang siyam na oras gabi-gabi (pito hanggang walo para sa nakatatanda); iilan lang ang sapat na ang anim na oras.",
+  "Itala ang inyong tulog sa loob ng dalawang linggo para matantiya kung gaano karami talaga ang tulog ninyo.",
+  "Kung madalas kayong inaantok sa araw at walang medikal na paliwanag, sikaping matulog nang mas mahaba.",
+  "Magtakda ng tiyak na oras ng pagtulog batay sa oras ng inyong paggising at sa goal ninyong haba ng tulog.",
+  "Mag-set ng alarm na magpapaalala sa inyong simulan ang routine ninyo bago matulog.",
+  "Matulog at gumising sa parehong oras araw-araw.",
+  "Planuhing nasa kama lang kayo nang kasinghaba ng oras na talagang natutulog kayo.",
+  "Gamitin lang ang kama sa pagtulog (maliban sa pakikipagtalik).",
+  "Bumangon muna sa kama kung nahihirapan kayong makatulog.",
+  "Hamunin ang mga hindi nakakatulong na iniisip tungkol sa tulog, gaya ng pag-iisip na magiging sakuna ang susunod na araw.",
+  "Magsanay ng relaxation para labanan ang tensiyon at anxiety na kaugnay ng insomnia.",
+  "Gamitin ang mindful na pagpansin at pagtanggap para maputol ang pag-aalala tungkol sa tulog at tumigil sa pagpilit na makatulog.",
+  "Bawasan ang caffeine, lalo na pagkatapos ng tanghalian.",
+  "Panatilihing presko, madilim at tahimik ang kuwarto, at huwag ilagay doon ang mga gadget.",
+  "Mag-exercise nang regular.",
+  "Sa pangkalahatan, iwasan ang pag-idlip.",
+  "Magkaroon ng routine ng pagpapahinga bago matulog, gaya ng banayad na pag-stretch, pagbabasa para malibang, o pag-inom ng herbal tea."
+ ],
+ "gratitudePractices": [
+  "Isulat araw-araw ang mga bagay na ipinagpapasalamat ninyo (kung gagawin bago matulog, baka makatulong pa ito sa tulog)",
+  "Maglaan ng ilang minuto para alalahanin ang mga bagay na ipinagpapasalamat ninyo",
+  "Sabihin sa isang tao sa buhay ninyo na nagpapasalamat kayo sa kanya",
+  "Sumulat ng liham ng pasasalamat para sa isang tao at iabot ito sa kanya",
+  "Magsanay ng meditation ng pasasalamat"
+ ]
+}
