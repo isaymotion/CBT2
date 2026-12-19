@@ -6,7 +6,7 @@ A study app for psychiatry residents: learn the ten strategies of *Cognitive Beh
 
 Study content is drawn only from the book, paraphrased, with book page numbers. Tagalog text is a draft pending Dr. Navarro's review.
 
-## Features (1.1.0)
+## Features (1.2.0)
 
 - **Chapters**: study guides for Chapters 1 to 10 and the Conclusion, with objectives, high-yield points, the book's cases, strategies, homework and a section list (beside the text on wide screens, a "Jump to a section" bar on phones).
 - **Flashcards** with spaced repetition (SM-2), **Quiz** (ten questions a round, per chapter or all), **High-yield** page, **Glossary** with tap-to-define terms.
@@ -21,10 +21,10 @@ Study content is drawn only from the book, paraphrased, with book page numbers. 
 - **Case vignettes**: 49 short cases across all chapters; choose the strategy that fits best.
 - **Self-care and gratitude** (Chapter 10): self-care review, sleep guidelines, stress plan and gratitude log. **My staying-well plan** (Conclusion), printable.
 - **Homework checklist** for every chapter and **Tagalog** teaching points and phrases for every chapter.
+- **Tagalog for the practice tools** (1.2.0): a Patient wording switch shows the goal checks, guided practice steps, permission-giving thoughts, "should" rewrites, calming phrases, muscle relaxation, sleep guidelines and the staying-well plan in Tagalog with the English underneath; the guided timers can read their steps in Tagalog.
 - Shared isaymotion shell: search (`/`), back and forward buttons, light, dark or match-device theme, text size, colour themes, What's new, backup (export, import, undo), offline copy.
 - Practice sheets and progress are saved in the browser on each device only. No accounts, servers or tracking.
 
-Planned for 1.1: goal-setting workshop, anger and procrastination toolkits, guided practice timers, case vignettes, self-care review and gratitude log, staying-well plan.
 
 ## Files to upload
 

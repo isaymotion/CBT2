@@ -561,3 +561,11 @@ a.filter[aria-pressed="true"]{background:var(--ink);color:var(--paper);border-co
 .iv .card__k{margin:10px 0 6px}
 textarea.field{overflow:hidden;resize:none}
 @media print{.player,details.iv:not([open]){display:none}.skill__b{border-color:#999}}
+
+/* 1.2: Tagalog patient wording for the practice tools */
+.tl-switch{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin:0 0 16px}
+.tl-switch .lbl{margin:0}
+.tl-switch .seg{margin:0}
+.tl-en{display:block;margin-top:2px;font-size:.86em;color:var(--ink-2);font-weight:400}
+summary .tl-en{display:block}
+.steps .tl-en,.tight .tl-en{margin-bottom:4px}

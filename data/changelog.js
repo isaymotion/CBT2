@@ -4,6 +4,16 @@
    then bump APP_META.version, VERSION in sw.js, and "Latest version" in the footer / README. */
 window.APP_CHANGELOG = [
   {
+    version: '1.2.0',
+    date: '2026-12-19',
+    title: 'The practice tools in Tagalog',
+    items: [
+      { type: 'feature', text: 'Tagalog for the practice tools (drafts for review): a Patient wording switch shows the goal checks and life-area questions, the guided practices, replies to permission-giving thoughts, “should” rewrites, calming phrases, muscle relaxation, sleep guidelines and the staying-well plan in Tagalog, with the English underneath.', href: '#/practice' },
+      { type: 'feature', text: 'The guided timers read their steps in Tagalog when Tagalog is on, so you can practise or lead an exercise in Filipino.', href: '#/practice/pmr' },
+      { type: 'update', text: 'Each chapter’s Tagalog page links to that chapter’s tools in Tagalog.', href: '#/tagalog' }
+    ]
+  },
+  {
     version: '1.1.0',
     date: '2026-12-18',
     title: 'Ten new practice tools',
