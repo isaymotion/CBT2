@@ -1,10 +1,9 @@
-# CBT Made Simple: handoff (updated 19 Dec 2026, after building release 1.2.0)
+# CBT Made Simple: handoff (updated 22 Dec 2026, release 1.2.0 live)
 
 ## 0. Read this first: publish state
-- **1.1.0 is live** on `main` (commit `a1070c4`). GitHub Pages is on (Dr. Navarro confirmed 19 Dec 2026): https://isaymotion.github.io/CBT2/
-- **1.2.0 is committed locally, not pushed** (19 Dec 2026): `main` commit `12cf336` and a matching `dev-tools` commit holding these tools and this file. Push only after she says yes. If she has said yes, both are on GitHub and the clone commands in section 5 get 1.2.0.
-- **If the push did not happen**, the new chat's clone gives 1.1.0. Ask her to attach `cbt2-1.2.0.bundle` (sent in the 19 Dec chat), then: `git clone -b main cbt2-1.2.0.bundle /home/claude/cbt2` and `git clone -b dev-tools cbt2-1.2.0.bundle /home/claude/cbt2-tools`.
-- A new chat may need the repo added to the session with push access before `git push` works. Ask her before every push.
+- **1.2.0 is live** on `main` (commit `12cf336`, pushed 22 Dec 2026); the matching tools and this file are on `dev-tools`. GitHub Pages is on: https://isaymotion.github.io/CBT2/
+- **Standing rule from Dr. Navarro (22 Dec 2026): push to `main` after every update, without asking.** Push `dev-tools` with it so the tools and this file stay in step. Still run every test and the design check before pushing.
+- A new chat needs the repo added to the session with push access (`add_repo`, access "push") before `git push` works. If a push is blocked, commit locally, hand her a git bundle, and say so.
 
 ## 1. Project and audience
 - A GitHub Pages study app for psychiatry residents at Mariveles Mental Wellness and General Hospital, built by Dr. Isabella Navarro. Residents learn CBT chapter by chapter from Seth J. Gillihan, *Cognitive Behavioral Therapy Made Simple* (2018), practise each skill, and teach it to patients in English or Tagalog.
@@ -20,7 +19,7 @@
 - Worksheets save on the device only and carry the "no patient identifiers" note. Timers and worksheets are for the resident's own learning, not a treatment programme.
 - Never commit book text (`content/src/`) or the PDF.
 - Her preference: use subagents (Sonnet/Opus) for simpler tasks; keep design, clinical content decisions and final review yourself. Run at most two or three writers at once (seven Opus writers hit her 5-hour limit).
-- Every release: changelog entry (in `build.py`), `version` in `data/app-meta.js`, `VERSION` in `sw.js`, README features, then `make_offline_list.py`, `check_design.py --browser`, delete `_qa/`. Ask her before pushing.
+- Every release: changelog entry (in `build.py`), `version` in `data/app-meta.js`, `VERSION` in `sw.js`, README features, then `make_offline_list.py`, `check_design.py --browser`, delete `_qa/`. Then push `main` and `dev-tools` (her standing rule).
 
 ## 3. Architecture and data formats
 Published files (`main`): `index.html`, `css/app.css`, `js/app.js`, `js/skins.js`, `js/offline.js`, `data/{app-meta,changelog,hospital,strings,chapters,cards,quiz,glossary,techniques,tagalog}.js`, `icons/`, `manifest.webmanifest`, `offline-files.json`, `sw.js`, `README.md`, `.nojekyll`.
@@ -64,8 +63,8 @@ Storage keys from 1.1: `ws:goal, ws:goalnotes, ws:task, ws:anger, ws:angertrig, 
 3. Add the changelog entry inside `build.py`; bump `data/app-meta.js`, `sw.js` and the README features heading in the repo.
 4. `python3 build.py`, then `node --check <repo>/js/app.js`.
 5. `python3 func.py` (expect all PASS, `PAGE ERRORS: []`) and `python3 smoke.py` (no `<-- CHECK`, `ERRORS: []`). Add tests for new tools to `func.py` and routes to `smoke.py`.
-6. `make_offline_list.py`, `check_design.py --browser` (must print PASS), delete `_qa/`, commit; push `main` after she agrees.
-7. Copy changed tools back to `dev-tools` (`tools/` = base, build.py, content, extra.css, func.py, icon-source.png, smoke.py, split_book.py, study.js; not `shots/`), update this file and the project doc `claude/handoff.md`.
+6. `make_offline_list.py`, `check_design.py --browser` (must print PASS), delete `_qa/`, commit, push `main`.
+7. Copy changed tools back to `dev-tools`, commit and push it, (`tools/` = base, build.py, content, extra.css, func.py, icon-source.png, smoke.py, split_book.py, study.js; not `shots/`), update this file and the project doc `claude/handoff.md`.
 
 New content follows three passes: writer draft (briefs: `content/SCHEMA.md`, `content/VIGNETTES.md`, `content/TL_TOOLS.md`), the writer's own recheck, then an independent checker (`content/AUDIT.md`, `content/VIG_AUDIT.md`; for Tagalog, a checker briefed with TL_TOOLS.md); finish with `NG=13 python3 content/copycheck.py` (run inside `content/`) for English content and your own read of every new item.
 
@@ -89,7 +88,7 @@ Only if the book text is needed: `python3 split_book.py <PDF>` writes `content/s
 | Chapter guides 1 to 10 + Conclusion | Done: 302 cards, 184 quiz, 127 glossary, 137 strategies |
 | Release 1.0 and 1.1.0 tools | Done, live |
 | GitHub Pages | On (confirmed 19 Dec 2026) |
-| Release 1.2.0: Tagalog patient wording for the 1.1 tools (220 strings, 3 writers + independent checker + own read), Patient wording switch, Tagalog guided timers, tool links on each Tagalog chapter page | Built and tested, committed locally; push awaiting her yes |
+| Release 1.2.0: Tagalog patient wording for the 1.1 tools (220 strings, 3 writers + independent checker + own read), Patient wording switch, Tagalog guided timers, tool links on each Tagalog chapter page | Live on `main` (pushed 22 Dec 2026) |
 | Review pack of the 10 practice goals and 49 vignettes, with a Verdict column (Keep / Change wording / Change answer / Drop) and Notes | Done, Claude Doc: https://claude.ai/artifact/3Ur3ArVmmh3NLgZRqHyBpt . Her verdicts pending |
 | Tagalog review (chapter pages and 1.2 tools) | Pending (hers) |
 | Urgent-help numbers (NCMH 1553, 0917-899-8727, 0919-057-1553, 911) on About and on the staying-well plan | Pending her confirmation |
@@ -98,14 +97,13 @@ Tagalog wording worth her eye: "biglang bitawan" (let go all at once, PMR); "pre
 Vignettes: v1-1 and v7-2 both use the name Marites.
 
 ## 7. Next steps
-1. Ask her to push 1.2.0 (`main` and `dev-tools`) if not done.
-2. When she fills the review doc's verdicts: read the doc (Claude Docs `read` with its link), apply the changes to `content/vig/vNN.json` and `content/out/ch02.json` (`goalDrill`), and release 1.2.1 (fixes). Likewise for her Tagalog corrections (`content/tl/tNN.json`).
-3. Remaining candidates, none approved yet: an install message and preview video (skills `app-install-message`, `app-preview-video`; Pages is now on, so both can use the live site); adding CBT Made Simple to the cross-book Topic Review.
-4. Next version numbers: 1.2.1 for fixes, 1.3.0 for new features; cache `cbt2-<version>`.
+1. When she fills the review doc's verdicts: read the doc (Claude Docs `read` with its link), apply the changes to `content/vig/vNN.json` and `content/out/ch02.json` (`goalDrill`), and release 1.2.1 (fixes). Likewise for her Tagalog corrections (`content/tl/tNN.json`).
+2. Remaining candidates, none approved yet: an install message and preview video (skills `app-install-message`, `app-preview-video`; Pages is now on, so both can use the live site); adding CBT Made Simple to the cross-book Topic Review.
+3. Next version numbers: 1.2.1 for fixes, 1.3.0 for new features; cache `cbt2-<version>`.
 Open question she has not answered: audience tone for worksheets (assumed: residents practising on themselves or made-up cases).
 
 ## 8. Pitfalls learned
-- Pushing to GitHub from the chat can be blocked until she approves in that chat. Commit locally, hand her a bundle or zips, and ask.
+- Pushing can be blocked until the repo is added with push access. Fall back to a git bundle (clones from `--depth 1` must be unshallowed first: `git fetch --unshallow origin`).
 - GitHub API calls through `gh` are blocked; Pages cannot be checked or enabled from here. Git clone works.
 - `curl` to outside sites is blocked; fonts fall back in test screenshots, which is fine. `rsync` is not installed; use `cp`.
 - Playwright: confirm dialogs need a `dialog` handler that accepts; styled radio buttons need `check(..., force=True)`; `innerText` returns uppercase for labels styled in capitals (timer phase labels too), so compare in lower case.
@@ -120,4 +118,3 @@ Open question she has not answered: audience tone for worksheets (assumed: resid
 
 ## 9. Files to re-attach
 - The book PDF. Needed only to write or re-check content against the book. Not needed to build screens from existing `extras` or to edit Tagalog.
-- `cbt2-1.2.0.bundle`, only if 1.2.0 was not pushed (section 0).
