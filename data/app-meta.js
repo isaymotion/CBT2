@@ -3,7 +3,7 @@ window.APP_META = {
   name: 'CBT Made Simple',
   short: 'CBT Simple',
   tagline: 'Ten CBT strategies, chapter by chapter',
-  version: '1.2.2',
+  version: '1.3.0',
   repo: 'cbt2',
   attribution: 'App created by Isabella Navarro, MD. Latest version December 2026. isaymotion@gmail.com'
 };
