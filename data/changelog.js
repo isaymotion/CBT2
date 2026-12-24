@@ -12,6 +12,14 @@ window.APP_CHANGELOG = [
     ]
   },
   {
+    version: '1.3.1',
+    date: '2026-12-24',
+    title: 'Daily log fits the phone screen',
+    items: [
+      { type: 'correction', text: 'Activation planner: the Daily log page was slightly wider than a phone screen once it had entries, so the page could slide sideways. It now fits.', href: '#/activate/log' }
+    ]
+  },
+  {
     version: '1.3.0',
     date: '2026-12-23',
     title: 'Full screen from the sidebar button',
