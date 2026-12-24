@@ -19,9 +19,12 @@ Study content is drawn only from the book, paraphrased, with book page numbers. 
 - **Stay on task** (Chapter 7): drivers of procrastination, replies to permission-giving thoughts, a to-do list with priority and due date, and a 25-minute focus timer.
 - **Anger toolkit** (Chapter 9): the anger model, "should" rewrites, calming phrases, triggers, and an anger diagram with a plan in advance.
 - **Case vignettes**: 49 short cases across all chapters; choose the strategy that fits best.
-- **Self-care and gratitude** (Chapter 10): self-care review, sleep guidelines, stress plan and gratitude log. **My staying-well plan** (Conclusion), printable.
+- **Self-care and gratitude** (Chapter 10): self-care review, sleep guidelines, stress plan and gratitude log. **My staying-well plan** (Conclusion), saved as a PDF, filled in or blank.
 - **Homework checklist** for every chapter and **Tagalog** teaching points and phrases for every chapter.
 - **Tagalog for the practice tools** (1.2.0): a Patient wording switch shows the goal checks, guided practice steps, permission-giving thoughts, "should" rewrites, calming phrases, muscle relaxation, sleep guidelines and the staying-well plan in Tagalog with the English underneath; the guided timers can read their steps in Tagalog.
+- **High-yield tools** (1.5.0): **Hide key facts** turns each bold fact into a blank to tap; **Create PDF** (`#/hy-pdf`) saves one chapter or all chapters as an answer key or fill-in worksheet, A4 or Letter. The key facts are the `**bold**` words in the high-yield points of `data/chapters.js`. `js/study-tools.js` holds both; `js/pdf.js` and `js/pdf-fonts.js` (from the Stahl app, no dependencies) write the file.
+- **Present mode** (1.5.0): `#/c/<chapter>/present`, a chapter as slides in three lengths, with notes, a time limit, a presenter window and PowerPoint export. The engine (`js/present.js`, `css/present.css`, `js/present-pptx.js`, `js/pptxgen.js`) is shared with Stahl, Kaplan and DSM-5-TR; `talk()` in `js/app.js` turns the chapter data into what it reads, so slides always match the notes.
+- **Listen** (1.5.0): reads a chapter or the high-yield points aloud with the device voice. The player is the shared [isabella-voice](https://github.com/isaymotion/isabella-voice) one; `js/listen.js` only turns this app's content into text. Without the player the app works as before, with no Listen buttons.
 - **How to Use** (menu > How to Use): short guides to each part of the app, with a guided tour on the real screens. The words and steps are in `data/howto.js`; `js/tour.js` is the shared engine and is the same file in every app.
 - Shared isaymotion shell: search (`/`), back and forward buttons, light, dark or match-device theme, text size, colour themes, What's new, backup (export, import, undo), offline copy.
 - Practice sheets and progress are saved in the browser on each device only. No accounts, servers or tracking.
@@ -37,6 +40,11 @@ README.md
 index.html              App shell (top bar, sidebar menu, footer, bottom tabs)
 css/app.css             Styles (light and dark themes)
 js/app.js               Router, menu, all screens, search, theme, backup
+js/study-tools.js        High-yield tools and PDF pages
+js/pdf.js, pdf-fonts.js  PDF writer and its fonts
+js/listen.js             Text for the shared read-aloud player
+js/present.js            Present mode engine (with present-pptx.js and pptxgen.js for PowerPoint)
+css/present.css          Present mode styles
 js/skins.js             Shared colour themes
 js/offline.js           Shared Offline copy panel
 data/app-meta.js        App name, version, attribution, links to the other apps

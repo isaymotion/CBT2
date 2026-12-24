@@ -491,6 +491,7 @@
     html += '<div class="nav-group nav-group--more"><ul>' +
       '<li><button type="button" class="nav-item" data-more="display"><span class="nav-item__aa" aria-hidden="true">A<small>A</small></span><span>' + esc(t('more.display')) + '</span></button></li>' +
       '<li><button type="button" class="nav-item" data-more="backup"><svg class="nav-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v11m0 0l-4-4m4 4l4-4M5 15v3a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>' + esc(t('more.backup')) + '</span></button></li>' +
+      (window.IsabellaVoice ? '<li><button type="button" class="nav-item" data-more="voice">' + icon('sound') + '<span>' + esc(t('more.voice')) + '</span></button></li>' : '') +
       '</ul></div>';
     document.getElementById('sidenav-body').innerHTML = html;
     var tabs = document.querySelectorAll('.tabbar [data-tab]');
@@ -617,7 +618,7 @@
   window.addEventListener('hashchange', function () { if (document.body.classList.contains('search-open')) closeSearch(); });
   qInput.addEventListener('blur', function () { setTimeout(closeSuggest, 120); });
   document.addEventListener('keydown', function (e) {
-    if (e.key === '/' && !e.ctrlKey && !e.metaKey && !e.altKey && !(e.target.matches && e.target.matches('input, textarea, select'))) { e.preventDefault(); window.openSearch(); qInput.select(); }
+    if (e.key === '/' && !document.body.classList.contains('is-teaching') && !e.ctrlKey && !e.metaKey && !e.altKey && !(e.target.matches && e.target.matches('input, textarea, select'))) { e.preventDefault(); window.openSearch(); qInput.select(); }
   });
 
   /* ===== Views ===== */
@@ -926,6 +927,76 @@
   });
   window.addEventListener('hashchange', stopSpy);
 
+  /* ---------- High-yield tools, PDFs, Listen and Present mode ----------
+     js/study-tools.js (high-yield and PDFs), js/listen.js and js/present.js read this object. Slides, PDFs and the voice are all
+     built from data/*.js, so a correction there appears everywhere. */
+  ICONS.sound = '<path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5zM15 9a4.2 4.2 0 0 1 0 6M17.6 6.5a7.8 7.8 0 0 1 0 11"/>';
+  function plain(s) { return String(s == null ? '' : s).replace(/\*\*/g, ''); }
+  function listenSlot(key) { var A = window.SP && window.SP._app; return '<span class="listen-slot no-print" data-listen-slot="' + esc(key) + '">' + (A && A.listenHTML ? A.listenHTML(key) : '') + '</span>'; }
+  function talkBtns(c) { return ' <a class="btn" href="#/c/' + c.n + '/present">Present</a> ' + listenSlot('ch' + c.n + '/guide') + ' <a class="btn" href="#/hy-pdf/' + c.n + '">High-yield PDF</a>'; }
+  /* Blocks of a talk, drawn with this app's own classes. Types are the ones js/present.js knows. */
+  function talkBlock(b) {
+    if (b.type === 'list') return (b.title ? '<h3>' + fmtB(b.title) + '</h3>' : '') + (b.ordered ? '<ol>' : '<ul>') + b.items.map(function (x) { return '<li>' + fmtB(x) + '</li>'; }).join('') + (b.ordered ? '</ol>' : '</ul>');
+    if (b.type === 'defs') return '<dl class="defs">' + b.items.map(function (d) { return '<dt>' + fmtB(d[0]) + '</dt><dd>' + fmtB(d[1]) + '</dd>'; }).join('') + '</dl>';
+    if (b.type === 'callout') return '<div class="callout callout--' + esc(b.style || b.kind) + '"><p class="callout__title">' + esc(b.title || '') + '</p><p>' + fmtB(b.text) + '</p></div>';
+    if (b.type === 'table') return '<div class="table-wrap"><table>' + (b.head ? '<thead><tr>' + b.head.map(function (h) { return '<th scope="col">' + esc(h) + '</th>'; }).join('') + '</tr></thead>' : '') + '<tbody>' + b.rows.map(function (r) { return '<tr>' + r.map(function (x) { return '<td>' + fmtB(x) + '</td>'; }).join('') + '</tr>'; }).join('') + '</tbody></table></div>';
+    return '';
+  }
+  function fmtB(s) { return esc(s).replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>'); }
+  /* The section a book page belongs to: the last one that starts before it, and still covers it if possible. */
+  function secFor(sections, page, range) {
+    var hit = null, loose = sections[0];
+    sections.forEach(function (x) { var r = String(range(x) || '').split('-').map(Number); if (!r[0] || r[0] > page) return; loose = x; if ((r[1] || r[0]) >= page) hit = x; });
+    return hit || loose;
+  }
+  /* Flashcards as questions for the room, spread over the chapter by page. */
+  function talkChecks(sections, cards, range, pageOf) {
+    var out = {};
+    cards.forEach(function (k) { if (!pageOf(k)) return; var id = secFor(sections, pageOf(k), range).id; (out[id] = out[id] || []).push({ q: k.q, a: k.a, h: 'Recall question' }); });
+    return out;
+  }
+  var jumpTo = null;   // a section to scroll to after leaving a talk
+  function landing() { if (!jumpTo) return; var id = jumpTo; jumpTo = null; setTimeout(function () { var el = document.getElementById(id); if (el) el.scrollIntoView({ block: 'start' }); }, 60); }
+  function hySections(c) {   // high-yield points under the heading of the section their page belongs to
+    var out = [], at = null;
+    arr(c.highYield).forEach(function (h) {
+      var hit = secFor(c.sections, h.page, function (x) { return x.pages; });
+      if (at !== hit) { var old = out.filter(function (o) { return o.topic === hit.title; })[0]; if (old) { old.items.push(h); return; } out.push({ topic: hit.title, items: [] }); at = hit; }
+      out[out.length - 1].items.push(h);
+    });
+    return out;
+  }
+  function talk(n) {   // one chapter in the shape js/present.js reads
+    var c = chOf(n); if (!c) return null;
+    var ts = TECH.filter(function (x) { return x.ch === c.n; }), secs = c.sections.map(function (x) {
+      return { id: x.id, title: x.title, pages: x.pages, blocks: x.blocks.map(function (b) {
+        if (b.t === 'p') return { type: 'p', text: b.text };
+        if (b.t === 'callout') return { type: 'callout', kind: b.kind || 'key', title: b.title, text: b.text };
+        if (b.t === 'table') return { type: 'table', head: b.head, rows: b.rows };
+        return { type: 'list', ordered: b.t === 'steps', items: b.items };
+      }) };
+    }), parts = [{ title: 'Study guide', sections: secs }];
+    if (arr(c.cases).length) parts.push({ title: 'Cases', sections: [{ id: 'x-cases', title: 'Cases in this chapter', blocks: c.cases.map(function (v) { return { type: 'case', title: v.name, text: v.summary, point: v.lesson }; }) }] });
+    if (ts.length) parts.push({ title: 'Strategies', sections: [{ id: 'x-tech', title: 'Strategies in this chapter', blocks: [{ type: 'defs', items: ts.map(function (x) { return [x.name, x.what]; }) }] }] });
+    return {
+      id: String(c.n), number: c.n, label: chLabel(c), title: c.title, short: c.short, pages: c.pages,
+      guide: { intro: c.strapline, objectives: arr(c.objectives).map(function (o) { o = String(o).replace(/^After this chapter,? you can\s*/i, ''); return o.charAt(0).toUpperCase() + o.slice(1); }), parts: parts },
+      highYield: hySections(c).map(function (g) { return { topic: g.topic, items: g.items.map(function (h) { return h.text; }) }; }),
+      cases: arr(ex(c.n).vignettes).map(function (v) { return { tag: 'Which strategy?', q: v.q, choices: v.options, answer: v.answer, why: v.why }; }),
+      learning: { checks: talkChecks(secs, CARDS.filter(function (k) { return k.ch === c.n; }), function (x) { return x.pages; }, function (k) { return k.page; }) }
+    };
+  }
+  window.SP = { _app: {
+    APP: APP_NAME, APP_NAME: APP_NAME, BOOK: BOOK, ATTRIBUTION: ATTRIBUTION, store: store, esc: esc, plain: plain, plural: plural, main: main, head: head, fmt: fmtB, blockHTML: talkBlock, LETTERS: 'ABCDEF', buildNav: buildNav,
+    present: { short: ['callout:key'], leadTable: true, standard: ['table', 'list', 'defs', 'case', 'callout:key', 'callout:caution', 'callout:example'],
+      foot: 'Paraphrased study aid. Check the book for the author’s own words.', end: 'An independent study aid. Not affiliated with or endorsed by the author or publisher.' },
+    guideHash: function (ch, sec) { jumpTo = sec ? 's-' + sec : null; return '#/chapter/' + ch.id; },
+    CH: CH, chOf: chOf, talk: talk, chTitle: chName, hy: function (c) { return arr(c.highYield); }, hyTopics: hySections, hyHref: '#/highyield', listenSlot: listenSlot, voiceApp: 'cbt2',
+    srcLine: function (c) { return 'CBT Made Simple (Gillihan, 2018)' + (c ? ', pp. ' + c.pages : ''); }, chFile: function (c) { return c.n === 11 ? 'conclusion' : 'ch' + c.n; }, file: 'CBT-Made-Simple', color: '#6E501C',
+    note: 'An independent study aid for psychiatry residents built from Cognitive Behavioral Therapy Made Simple (Gillihan, 2018). Not affiliated with or endorsed by the author or publisher. Not a substitute for the source book or for clinical judgment.'
+  } };
+  var ST = window.StudyTools(window.SP._app);
+
   /* ---------- Chapters ---------- */
   TITLES.chapters = 'Chapters';
   VIEWS.chapters = function () {
@@ -966,14 +1037,14 @@
     return page(head(chName(c), 'Book pages ' + c.pages, ['#/chapters', 'Chapters']) +
       '<p class="lead">' + esc(c.strapline) + '</p>' +
       '<p class="actions"><a class="btn btn--solid" href="#/review/' + c.n + '">Flashcards (' + k.total + ')</a> <a class="btn" href="#/quiz/' + c.n + '">Quiz (' + qn + ')</a> ' + (TL[c.n] ? '<a class="btn" href="#/tagalog/' + c.n + '">Tagalog</a> ' : '') +
-        '<button type="button" class="btn" data-act="read" data-n="' + c.n + '" aria-pressed="' + (!!read[c.n]) + '">' + (read[c.n] ? 'Marked as read' : 'Mark as read') + '</button></p>' +
+        '<button type="button" class="btn" data-act="read" data-n="' + c.n + '" aria-pressed="' + (!!read[c.n]) + '">' + (read[c.n] ? 'Marked as read' : 'Mark as read') + '</button>' + talkBtns(c) + '</p>' +
       (tools.length ? '<div class="chips" style="margin-bottom:18px">' + tools.map(function (x) { return '<a class="chip" href="' + x[0] + '">' + esc(x[1]) + '</a>'; }).join('') + '</div>' : '') +
       (arr(c.objectives).length ? '<div class="callout callout--good"><p class="callout__title">After this chapter you can</p><ul class="tight">' + c.objectives.map(function (o) { return '<li>' + esc(String(o).replace(/^After this chapter,? you can\s*/i, '')) + '</li>'; }).join('') + '</ul></div>' : '') +
       '<div class="callout"><p class="callout__title">High-yield</p><ul class="tight">' + arr(c.highYield).map(function (h) { return '<li>' + fmt(h.text) + pg(h.page) + '</li>'; }).join('') + '</ul></div>' +
       secBlock(entries, inner) +
       '<p class="actions">' + (chOf(c.n - 1) ? '<a class="btn" href="#/chapter/' + (c.n - 1) + '">‹ ' + esc(chLabel(chOf(c.n - 1))) + '</a> ' : '') + (chOf(c.n + 1) ? '<a class="btn" href="#/chapter/' + (c.n + 1) + '">' + esc(chLabel(chOf(c.n + 1))) + ' ›</a>' : '') + '</p>');
   };
-  AFTER.chapter = function () { startSpy(); };
+  AFTER.chapter = function () { startSpy(); landing(); };
   var CH_TOOLS = {
     3: [['#/activate', 'Activation planner']],
     4: [['#/errors', 'Thinking error drill'], ['#/record', 'Thought record trainer'], ['#/arrow', 'Downward arrow']],
@@ -1152,10 +1223,14 @@
   /* ---------- High-yield and glossary ---------- */
   TITLES.highyield = 'High-yield';
   VIEWS.highyield = function () {
-    return page(head('High-yield', 'The must-know points of each chapter on one page.') + CH.map(function (c) {
-      return '<h2><a href="#/chapter/' + c.n + '">' + esc(chName(c)) + '</a></h2><div class="card"><ul class="tight">' + arr(c.highYield).map(function (h) { return '<li>' + fmt(h.text) + pg(h.page) + '</li>'; }).join('') + '</ul></div>';
-    }).join(''));
+    return page(head('High-yield', 'The must-know points of each chapter on one page.') + '<div class="hy-page">' + ST.hyTools() + CH.map(function (c) {
+      return '<h2><a href="#/chapter/' + c.n + '">' + esc(chName(c)) + '</a><a class="hy-pdf no-print" href="#/hy-pdf/' + c.n + '" aria-label="PDF of ' + esc(chLabel(c)) + '">PDF</a></h2><div class="card"><ul class="tight hy-list">' + arr(c.highYield).map(function (h) { return '<li>' + fmt(h.text) + pg(h.page) + '</li>'; }).join('') + '</ul></div>';
+    }).join('') + '</div>');
   };
+  AFTER.highyield = function () { ST.hyWire(); };
+  TITLES['hy-pdf'] = 'High-yield PDF';
+  VIEWS['hy-pdf'] = function (n) { return ST.pdfView(n) || missingView(); };
+  AFTER['hy-pdf'] = function () { ST.pdfWire(); };
   TITLES.glossary = 'Glossary';
   VIEWS.glossary = function () {
     var list = GLOSS.slice().sort(function (a, b) { return a.term.toLowerCase() < b.term.toLowerCase() ? -1 : 1; });
@@ -1480,7 +1555,7 @@
     nav('#/highyield').meta = 'Must-know points';
     nav('#/glossary').meta = function () { return GLOSS.length + ' terms'; };
     CH.forEach(function (c) {
-      SEARCH_INDEX.push({ title: chName(c), text: c.strapline + ' ' + arr(c.highYield).map(function (h) { return h.text; }).join(' '), href: '#/chapter/' + c.n, kind: 'Chapter' });
+      SEARCH_INDEX.push({ title: chName(c), text: c.strapline + ' ' + arr(c.highYield).map(function (h) { return plain(h.text); }).join(' '), href: '#/chapter/' + c.n, kind: 'Chapter' });
       arr(c.sections).forEach(function (s) { SEARCH_INDEX.push({ title: s.title, text: arr(s.blocks).map(blockText).join(' ').replace(/\*\*/g, ''), href: '#/chapter/' + c.n, kind: chTag(c.n) }); });
       arr(c.cases).forEach(function (v) { SEARCH_INDEX.push({ title: 'Case: ' + v.name, text: v.summary + ' ' + v.lesson, href: '#/chapter/' + c.n, kind: chTag(c.n) }); });
       if (TL[c.n]) SEARCH_INDEX.push({ title: TL[c.n].title, text: arr(TL[c.n].points).join(' '), href: '#/tagalog/' + c.n, kind: 'Tagalog' });
@@ -1852,17 +1927,29 @@
   };
 
   /* ---------- My staying-well plan (Conclusion) ---------- */
+  var URGENT = 'NCMH Crisis Hotline 1553 (landline), 0917-899-8727 or 0919-057-1553, open 24 hours; emergency 911; or go to the nearest emergency room.';
   TITLES.plan = 'My staying-well plan';
   VIEWS.plan = function () {
     var X = ex(11), T11 = tlT(11), r = wsOne('plan'), filled = arr(X.planPrompts).filter(function (p, i) { return String(r['p' + i] || '').trim(); }).length;
     return page(head('My staying-well plan', 'A written record of what keeps you well, the warning signs, and what you will do. From the Conclusion.', ['#/chapter/11', 'Conclusion']) + langBar(11) + PRIVACY +
       '<p class="muted no-print">' + filled + ' of ' + arr(X.planPrompts).length + ' parts written.</p>' +
       wsFormHTML('plan', r, arr(X.planPrompts).map(function (p, i) { var t = T11 && T11.planPrompts[i]; return t ? { k: 'p' + i, label: (i + 1) + '. ' + t, hint: p } : { k: 'p' + i, label: (i + 1) + '. ' + p }; })) +
-      '<p class="actions no-print"><button type="button" class="btn btn--solid" data-act="print">Print</button> <a class="btn" href="#/goals/mine">My goals</a> <span class="muted" id="ws-saved" role="status"></span></p>' +
+      '<p class="actions no-print"><a class="btn" href="#/goals/mine">My goals</a> <span class="muted" id="ws-saved" role="status"></span></p>' +
+      '<h2 class="no-print">Save it as a PDF</h2><div class="pdfbox no-print">' + ST.seg('Contents', 'plan-blank', [['0', 'What I wrote'], ['1', 'Blank form']], filled ? '0' : '1') + ST.paperSeg() + ST.goRow('Save PDF') + '</div>' +
       '<h2>If you are still struggling</h2><div class="card">' + ul(X.ifStruggling) + '</div>' +
-      '<div class="callout callout--caution"><p class="callout__title">Urgent help in the Philippines</p>NCMH Crisis Hotline 1553 (landline), 0917-899-8727 or 0919-057-1553, open 24 hours; emergency 911; or go to the nearest emergency room.</div>');
+      '<div class="callout callout--caution"><p class="callout__title">Urgent help in the Philippines</p>' + URGENT + '</div>');
   };
-  AFTER.plan = growAll; AFTER.selfcare = growAll; AFTER.record = growAll; AFTER.arrow = growAll;
+  /* The PDF follows the Patient wording switch: Tagalog first, English under it, when Tagalog is on. */
+  function planSheet(blank) {
+    var X = ex(11), T11 = tlT(11), r = wsOne('plan');
+    return { name: 'My-staying-well-plan' + (blank ? '-blank' : ''), spec: {
+      title: 'My staying-well plan', kicker: 'Keeping it going', heading: T11 ? ['Plano para manatiling maayos', 'My staying-well plan'] : 'My staying-well plan', lead: 'What keeps me well, the warning signs, and what I will do.', maxPages: T11 ? 3 : 2,
+      blocks: arr(X.planPrompts).map(function (p, i) { var t = T11 && T11.planPrompts[i]; return { t: 'field', label: t ? [(i + 1) + '. ' + t, p] : (i + 1) + '. ' + p, value: blank ? '' : r['p' + i], lines: 2 }; })
+        .concat([{ t: 'h', x: 'If you are still struggling' }, { t: 'items', items: arr(X.ifStruggling).map(function (x) { return { h: '', d: x }; }) }, { t: 'box', h: 'Urgent help in the Philippines', x: URGENT }])
+    } };
+  }
+  AFTER.plan = function () { growAll(); ST.wire(function () { return planSheet(ST.val('plan-blank') === '1'); }); };
+  AFTER.selfcare = growAll; AFTER.record = growAll; AFTER.arrow = growAll;
 
   /* ---------- Clicks and inputs for the 1.1 screens ---------- */
   main.addEventListener('click', function (e) {
@@ -1950,7 +2037,10 @@
     for (var i = 0; i < NAV.length; i++) if (NAV[i].href === '#/' + key) return navLabel(NAV[i]);
     return key;
   }
+  var view = { key: null, cleanup: null };   // the present engine (js/present.js) sets a cleanup for its keys and clock
   function setView(key, html, title) {
+    if (view.cleanup) { var bye = view.cleanup; view.cleanup = null; bye(); }
+    view.key = key;
     main.innerHTML = html;
     document.title = title ? title + ' — ' + APP_NAME : APP_NAME;
     buildNav();
@@ -1967,6 +2057,10 @@
       fromHistory = false;
     }
     var html, title, args = p.slice(1);
+    if (key === 'c' && args[1] === 'present' && window.SP.chapterRoutes) {   // Present mode: #/c/<chapter>/present[/slide]
+      var talkCh = talk(args[0]);
+      if (talkCh) { if (view.key && view.key.indexOf('present:') === 0) view.key = null; window.SP.chapterRoutes.present(talkCh, args[2]); return; }
+    }
     if (key !== 'missing' && Object.prototype.hasOwnProperty.call(VIEWS, key) && typeof VIEWS[key] === 'function') {
       html = VIEWS[key].apply(null, args); title = titleFor(key);
     } else {
@@ -2149,6 +2243,8 @@
     if (panel && !panel.hidden) { panel.hidden = true; var tb = document.getElementById('textSizeBtn'); if (tb) tb.setAttribute('aria-expanded', 'false'); }
     route({ keepScroll: true });   // re-render the current view and the menu in the new language
   }
+
+  window.SP._app.setView = setView; window.SP._app.view = view; window.SP._app.route = route;
 
   /* ===== Start ===== */
   applyStatic();
