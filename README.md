@@ -22,6 +22,7 @@ Study content is drawn only from the book, paraphrased, with book page numbers. 
 - **Self-care and gratitude** (Chapter 10): self-care review, sleep guidelines, stress plan and gratitude log. **My staying-well plan** (Conclusion), printable.
 - **Homework checklist** for every chapter and **Tagalog** teaching points and phrases for every chapter.
 - **Tagalog for the practice tools** (1.2.0): a Patient wording switch shows the goal checks, guided practice steps, permission-giving thoughts, "should" rewrites, calming phrases, muscle relaxation, sleep guidelines and the staying-well plan in Tagalog with the English underneath; the guided timers can read their steps in Tagalog.
+- **How to Use** (menu > How to Use): short guides to each part of the app, with a guided tour on the real screens. The words and steps are in `data/howto.js`; `js/tour.js` is the shared engine and is the same file in every app.
 - Shared isaymotion shell: search (`/`), back and forward buttons, light, dark or match-device theme, text size, colour themes, What's new, backup (export, import, undo), offline copy.
 - Practice sheets and progress are saved in the browser on each device only. No accounts, servers or tracking.
 
